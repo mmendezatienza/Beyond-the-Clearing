@@ -1,0 +1,249 @@
+NOTA DE INVESTIGACIÓN — CURIOSITY RUN, 27 DE NOVIEMBRE DE 2026
+Ejercicio conceptual y econométrico; no constituye una revisión del manuscrito.
+
+La señal aprovechable sigue siendo una asociación regional entre pérdida anual
+sin incendio en celdas de entorno maderero y homicidio. Los nuevos controles de
+trayectorias observables la conservan. En PPML, las comparaciones dentro de parejas
+vecinas la vuelven pequeña e imprecisa y absorben gran parte de la variación regional.
+Las rutas de permisos, PSA y capturas no acreditan todavía una asignación exógena
+que permita interpretar el coeficiente del bosque como causal, en ningún sentido.
+
+1. ALCANCE Y REGISTRO
+
+Se registró el plan antes de estimar estos modelos, después de conocer los
+resultados de etapas anteriores. Por tanto, sigue siendo una exploración, no
+una prueba confirmatoria prerregistrada. Las extensiones de PSA y controles
+flexibles fueron adaptativas y están identificadas como tales en sus scripts.
+
+Se conservaron 24 contrastes PPML de parejas, ocho con perfiles históricos por
+año, 28 contrastes posteriores a exposición a remociones y 32 filas PSA de escala
+y resultados forestales. Una fila PSA es mecánicamente constante y no tiene
+prueba estadística: son 91 contrastes objetivo evaluables. Se añaden al registro 16
+proyecciones lineales para sensibilidad (107 contrastes evaluables en total),
+bloques de covariables, 56 pruebas de anticipaciones
+y cuatro contrastes entre estimadores con las mismas observaciones. Son ejercicios
+correlacionados sobre los mismos fenómenos, no replicaciones independientes.
+
+Todos los resultados se conservan en exploration_register.csv y archivos
+específicos. Se reportan ajustes BH/BY por familia y globales como diagnósticos
+de multiplicidad. Un p pequeño en esta exploración no verifica identificación.
+
+2. PAREJAS DE MUNICIPIOS Y SHOCKS LOCALES COMPARTIDOS
+
+Se formaron 1,218 parejas disjuntas de municipios contiguos dentro del mismo
+estado: 2,436 municipios, 32 estados y 20 sin pareja. El emparejamiento maximiza
+el número de parejas y minimiza distancia en log población 2010, log superficie
+y dosel 2000 estandarizados. No usa homicidio, pérdida posterior ni clasificación
+retrospectiva de motores de pérdida. Las parejas congeladas están en
+municipal_pairs.csv.
+
+Se compararon efectos municipio y estado-año con efectos municipio y pareja-año,
+con/sin tendencias municipales, para 2018–2025 y 2011–2025. Se incluyen pérdida
+local y vecina y componentes de incendios; la versión desagregada distingue
+entorno maderero, otras pérdidas sin incendio e incendio, local y vecino.
+
+Para 0.01 puntos porcentuales adicionales de pérdida maderera vecina rezagada,
+periodo reciente:
+  Homicidio: estado-año +2.45%; pareja-año +0.21%, IC95% −2.05 a +2.52, p score .908.
+  Arma de fuego: estado-año +3.54%; pareja-año +0.87%, IC95% −2.15 a +3.98, p .629.
+  Pareja-año y tendencias: +0.67% y +2.24%, respectivamente; ambos imprecisos.
+Los modelos de todo el periodo tampoco generan una señal estable dentro de pareja.
+
+Se reestimaron las referencias estado-año en exactamente las filas retenidas
+por el modelo fino. El coeficiente maderero sigue siendo +2.44% y +3.56%:
+el cambio de observaciones por separación PPML no explica la atenuación.
+
+Manteniendo fijos muestra y pesos de media PPML, pareja-año retiene 19.2% de la
+variación residual maderera para homicidio y 18.0% para arma de fuego. Con tendencias
+retiene 13.9% y 12.4%. El control fino elimina gran parte de la exposición común.
+
+No basta comparar significancia/no significancia para afirmar que coeficientes
+difieren. La covarianza conjunta por estado, con muestra común, da p Wald .110
+para el cambio maderero en homicidio y .042 en arma de fuego; son contrastes
+exploratorios y la interpretación sigue limitada por el cambio de estimando.
+Los controles finos pueden absorber confusores regionales y efectos realmente
+compartidos por los vecinos. No prueban por sí solos ausencia de un efecto regional.
+
+3. CONTROLES MÁS FLEXIBLES PARA TRAYECTORIAS OBSERVADAS
+
+En 2018–2025 se añadieron interacciones anuales de dosel inicial, log población
+2010 y manufacturas no madereras de DENUE 2016. Se mantuvieron municipio,
+estado-año, población como offset y las seis exposiciones forestales.
+
+Incremento de 0.01 pp de pérdida maderera vecina:
+  Homicidio, perfiles × año: +2.71%, p score .00205.
+  Arma de fuego, perfiles × año: +3.95%, p .00420.
+  Homicidio, perfiles × año y tendencias municipales: +1.98%, p .06915.
+  Arma de fuego, perfiles × año y tendencias: +3.16%, p .03660.
+En la última especificación, IC95% de estado-cluster t: +0.93% a +5.44%.
+Su q BH dentro de las ocho comparaciones nuevas es .05856; el de homicidio con
+tendencias es .09220. En el registro global de 107 contrastes exploratorios,
+los q BH correspondientes son .14782 y .23858; ese registro combina familias y
+estimandos distintos y se conserva como un diagnóstico adicional.
+Los intervalos t y los p score usan aproximaciones distintas
+y pueden dar decisiones distintas cerca del umbral.
+
+La asociación de pérdida sin incendio agregada, por incremento de 0.1 pp, permanece
+en +5.52%/+6.57% con perfiles-año, pero pasa a +1.22%/+0.67% e imprecisión al
+agregar tendencias. El componente maderero concentra una señal más persistente.
+
+Esto reduce una explicación basada únicamente en las tres trayectorias observadas.
+No elimina shocks de mercados criminales, infraestructura, gobernanza o economías
+extractivas locales no medidos. Las celdas madereras se clasifican retrospectivamente
+y también pueden contener aprovechamiento legal/plantaciones. El resultado no mide
+tala ilegal ni cambio neto de dosel.
+
+4. REMOCIONES DE LÍDERES: RUTA INVERSA Y AUDITORÍA DE COMPARABILIDAD
+
+Se descargó el paquete público de Esberg. Se enlazaron 2,438 municipios con historia
+observada 2009–2020 al universo analítico. Se excluyeron siete municipios de código
+fuente desconocido y 18 municipios analíticos sin historia fuente; nunca se
+clasificaron los desconocidos como no tratados.
+
+Las exposiciones se construyen a partir de la presencia del grupo afectado y
+remociones de líderes. Se estimaron ventanas de −3 a +3 respecto de la primera
+exposición observada, con controles nunca o todavía no expuestos hasta +3.
+Se utilizan efectos municipio-cohorte y estado-cohorte-año, ponderación de
+controles dentro de estratos, dos definiciones fuente, presencia criminal previa,
+firmas de los nueve grandes grupos y exclusión de vecinos como control.
+
+Los resultados forestales admiten cohortes 2011–2017; las tasas de mortalidad,
+disponibles desde 2010, cohortes 2013–2017. El contraste post es el promedio de
+años +1 a +3; el año de exposición se estima por separado.
+
+Definición basada en presencia del año previo:
+  Todos los controles comparables por estado: pérdida no-incendio −.0085 pp
+  (p por estado .423); homicidio −9.43/100,000 (p .0625).
+  Presencia criminal previa en ambos grupos: pérdida −.0369 pp (p .135);
+  homicidio +4.23/100,000 (p .727; IC95% −13.87 a +22.32).
+  Misma firma criminal previa: pérdida −.0382 pp (p .241);
+  homicidio −5.59/100,000 (p .676; IC95% −36.67 a +25.49).
+
+La comparación amplia de mortalidad tiene 197 municipios tratados-cohorte;
+exigir presencia previa deja 41 y la firma exacta deja 20. La pérdida forestal
+con presencia previa conserva 118 tratados-cohorte, en más cohortes. No rechazar
+anticipaciones con estas muestras no demuestra tendencias equivalentes.
+
+La inferencia depende de la agrupación: para pérdida con controles amplios,
+p por cohorte es .015625 frente a .423 por estado; su q BH de cohorte es .4375.
+La agrupación por cohorte sola ignora otras dependencias de municipios repetidos.
+Se conservan ambas y la varianza de doble agrupación, sin elegir la más favorable.
+No se dispone de identificadores de las 44 remociones para resolver la dependencia
+al nivel correcto de cada evento/grupo. Ninguno de los 28 contrastes posteriores
+alcanza q BH .05 usando los p score por estado.
+
+La selección de capturas, presencia reconstruida de prensa, remociones repetidas,
+alcance transnacional de la fuente y falta de contrafactuales de operaciones
+fallidas impiden tratar este ejercicio como experimento. Además, una captura
+puede alterar mercados forestales por vías distintas del homicidio. Aun una
+remoción exógena identificaría primero una respuesta a la política de seguridad,
+no automáticamente el efecto de una unidad adicional de violencia.
+
+5. PSA: NUEVA EVIDENCIA DE ESCALA Y RESPUESTA FORESTAL
+
+Se reutilizó el enlace depurado del piloto anterior, sin presentarlo como descarga
+nueva. Se añadieron pérdida sin incendio y pérdida de entorno maderero, local y
+vecina, como cambio de media anual 2015–2019 frente a 2009–2013.
+
+Dentro de cinco puntos del corte hay 880 solicitudes de 279 municipios. El 74.0%
+de las 480 solicitudes bajo el umbral comparte municipio con otra solicitud
+aprobada de la cohorte enlazada. Un rechazo individual no equivale a municipio
+sin programa. Sólo se observan estas solicitudes, no todos los pagos ni cohortes.
+Los nuevos resultados forestales cubren 870 solicitudes de 274 municipios al
+restringirlos al universo geográfico común del análisis forestal reciente.
+
+Sí cambia la exposición al cruzar el umbral: participación +.882 y superficie
+aprobada municipal enlazada +1.57 pp (p score por estado .0033). No hay un salto
+detectable en el área de otras solicitudes, lo cual es un diagnóstico favorable,
+sin resolver por sí solo la validez de la asignación.
+Hay nueve aprobaciones enlazadas sin superficie documentada. Se conservaron
+como desconocidas: no se sustituyen por cero ni se declara completo el total
+municipal si contiene alguna. El contraste de área total utiliza 835 solicitudes
+de 273 municipios con superficie documentada, no las 880 de participación.
+
+Pérdida sin incendio local: diferencia −.01195 pp, IC95% −.03571 a +.01180,
+p score municipal .320. Con igual peso municipal: −.00076 pp, p .972.
+Pérdida maderera local: −.00363 pp, p .07385; con igual peso municipal −.00726,
+p .1006. La muestra de una solicitud es muy imprecisa.
+
+Al excluir |puntaje centrado| ≤ .25 aparecen reducciones de pérdida local sin
+incendio (−.06584 pp), vecina sin incendio (−.03524) y maderera local (−.00546).
+Sus q BH dentro de las 16 comparaciones forestales son aproximadamente .0523.
+Por estado, los p correspondientes son .03585, .1647 y .0559. Es una pista
+para auditar el mecanismo de desempate, no una licencia para seleccionar sólo
+la ventana que funciona. El donut exige extrapolar a un corte sin observaciones
+inmediatas; los puntajes y prioridades de desempate siguen sin documentarse
+completamente a nivel de solicitud.
+
+Incluso con asignación válida, PSA puede modificar ingreso, organización social
+y vigilancia además del bosque. Serviría primero para evaluar una política de
+conservación y violencia, no como instrumento automáticamente válido del dosel.
+
+6. ¿CUÁNTA CONFUSIÓN OMITIDA HARÍA FALTA?
+
+Como diagnóstico separado, se usan tasas lineales sin ponderar, con municipio,
+estado-año, otras exposiciones y log población. La asociación maderera reciente
+es aproximadamente +.339 homicidios y +.342 homicidios con arma por 100,000
+por incremento de .01 pp.
+
+Un confusor con igual fuerza parcial respecto de exposición y resultado necesitaría
+explicar aproximadamente 1.18% y 1.40%, respectivamente, de la variación residual
+relevante para llevar cada estimación puntual a cero en la dirección desfavorable.
+Es una cota de sesgo para proyecciones lineales, no un resultado para PPML ni una
+afirmación de que ese confusor existe. Tampoco es un umbral de significancia.
+
+En la proyección lineal sin ponderar, los coeficientes con pareja-año no se
+atenúan como en PPML: +.300 homicidios y +.387 con arma por 100,000 por .01 pp.
+Los intervalos t apenas incluyen/excluyen cero (p nominales .049 y .055) y ambos
+incluyen cero al añadir tendencias. Se conservan también los p score por estado
+y ajustes por las 16 comparaciones lineales: para pareja-año sin tendencias,
+p score es .07785 en homicidio y .03525 en arma de fuego, con q BH .2076 y .1989.
+Estos modelos usan tasas, pesos
+iguales y todos los municipios, a diferencia de PPML; la discrepancia hace que
+la conclusión dentro de pareja dependa de especificación y ponderación.
+
+El bloque conjunto de las tres trayectorias observadas implica un sesgo máximo
+calibrado de cerca de 22% y 19% del estimado; su inclusión efectiva apenas cambia
+la proyección maderera. La comparación con covariables conocidas es favorable,
+pero no agota la fuerza posible de shocks criminales omitidos.
+
+7. CALENDARIOS Y QUÉ SE NECESITARÍA PARA UNA IDENTIFICACIÓN DISTINTA
+
+Se localizó la capa oficial 2013–2025 de autorizaciones apoyadas por CONAFOR y
+catálogos de permisos vigentes. Se recuperaron metadatos, no una tabla validada
+de calendarios originales anuales. Las descargas de IDEFOR fallaron; un servicio
+SEMARNAT devuelve error. Ver SOURCE_AUDIT.txt. No se afirma inexistencia de datos.
+
+El trámite oficial SEMARNAT-03-013 permite adelantar o modificar calendarios por
+motivos económicos y otros. Hacen falta planes originales fijados antes del
+resultado, localización, anualidades, revisiones y ejecución. Permisos vigentes
+en 2021 o año de vencimiento no equivalen a variación exógena de corta.
+
+La distinción conceptual decisiva es entre pérdida física y actividad económica
+forestal. Un calendario podría alterar madera, empleo, transporte y rentas que
+afectan violencia incluso sin un cambio equivalente de dosel. El estimando más
+plausible sería actividad forestal programada → violencia. Atribuirlo exclusivamente
+al dosel requeriría un argumento adicional de exclusión.
+
+Las siguientes mejoras de identificación dependen de asignación/documentación,
+no de sustituir PPML por una técnica más compleja. Machine learning podría ayudar
+a construir comparaciones o modelos auxiliares si hubiese soporte suficiente;
+no crea exogeneidad, una exclusión válida o eventos independientes.
+
+8. VERIFICACIÓN Y ESTADO DEL PAPER
+
+La regresión lineal absorbida se cotejó con WLS explícito de statsmodels usando
+una base de efectos fijos de rango completo, con/sin pendientes y pesos. Errores
+en coeficientes < 2e−15 y covarianzas < 1e−17. La prueba score coincide con la
+formulación explícita. Se verificó la identidad de sesgo por confusor simulado.
+
+Los modelos PPML usan el estimador previamente validado, aquí congelado como
+estimator.py; comprueba separación, convergencia y momentos estructurales/de
+efectos/pedientes. Las interacciones perfil-año con pendientes omiten dos fechas
+por perfil para evitar la redundancia lineal exacta. No se interpreta una falla
+de rango o de convergencia como resultado sustantivo.
+
+Los seis archivos del paper y su paquete se cotejaron por SHA-256 contra el
+estado inicial de esta corrida. Permanecen idénticos. No se incorporó ningún
+resultado, cita, gráfica o tabla nuevos al manuscrito. Todo este trabajo está
+en curiosity_causal_20261127.

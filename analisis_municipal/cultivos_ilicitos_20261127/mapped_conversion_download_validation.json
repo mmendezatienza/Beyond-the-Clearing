@@ -1,0 +1,14 @@
+{
+  "municipalities": 885,
+  "rows": 11505,
+  "years": [
+    2010,
+    2022
+  ],
+  "key_unique": true,
+  "balanced": true,
+  "maximum_relative_area_rounding_range": 6.800290257474298e-11,
+  "area_normalization": "Shared within-municipality median area; raw replies retained unchanged.",
+  "support": "Union of both original-reply and curated outcome-positive units; all-zero outcome units would be absorbed/separated in municipality-FE PPML.",
+  "measurement": "Explicit classified forest to annual crops, without crop identity. All causes; fire-loss covariates are included in the models."
+}

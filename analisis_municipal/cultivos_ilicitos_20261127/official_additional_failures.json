@@ -1,0 +1,8 @@
+[
+  {
+    "outcome": "raw_cannabis_ha",
+    "model": "spatial",
+    "trend": true,
+    "error": "RuntimeError('PPML convergence failed: original_spatial_trends raw_cannabis_ha')"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Respuestas_autoridades.zip",
+    "url": "https://www.mucd.org.mx/wp-content/uploads/2023/06/Respuestas_autoridades.zip",
+    "status": 200,
+    "bytes": 25884806,
+    "sha256": "e17ceca2fe3d42843d71b7b4145bb49fdae2726c09d53501e8482282bb0e41ec",
+    "contents": [
+      {
+        "name": "Respuestas autoridades/0001700006421_FGR/",
+        "size": 0
+      },
+      {
+        "name": "Respuestas autoridades/0001700006421_FGR/Anexo 6421.pdf",
+        "size": 3567125
+      },
+      {
+        "name": "Respuestas autoridades/0001700006421_FGR/Respuesta 6421.pdf",
+        "size": 510028
+      },
+      {
+        "name": "Respuestas autoridades/0413100015520_PF/",
+        "size": 0
+      },
+      {
+        "name": "Respuestas autoridades/0413100015520_PF/0413100015520 - PF.pdf",
+        "size": 512219
+      },
+      {
+        "name": "Respuestas autoridades/0413100015520_PF/0413100015520_PF_anexo.xlsx",
+        "size": 966288
+      },
+      {
+        "name": "Respuestas autoridades/330026423000179_SEDENA/",
+        "size": 0
+      },
+      {
+        "name": "Respuestas autoridades/330026423000179_SEDENA/~$330026423000179.xlsx",
+        "size": 165
+      },
+      {
+        "name": "Respuestas autoridades/330026423000179_SEDENA/330026423000179.pdf",
+        "size": 136588
+      },
+      {
+        "name": "Respuestas autoridades/330026423000179_SEDENA/ANEXO FOLIO 330026423000179.xlsx",
+        "size": 6636986
+      },
+      {
+        "name": "Respuestas autoridades/330026623000117_SEMAR/",
+        "size": 0
+      },
+      {
+        "name": "Respuestas autoridades/330026623000117_SEMAR/330026623000117.pdf",
+        "size": 288109
+      },
+      {
+        "name": "Respuestas autoridades/330026623000117_SEMAR/ANEXO 1.xlsx",
+        "size": 171418
+      },
+      {
+        "name": "Respuestas autoridades/330026623000117_SEMAR/OF. 117.pdf",
+        "size": 10908137
+      },
+      {
+        "name": "Respuestas autoridades/332259822000079_GN/",
+        "size": 0
+      },
+      {
+        "name": "Respuestas autoridades/332259822000079_GN/Anexo I- 332259822000079_solicitante.xlsx",
+        "size": 440896
+      },
+      {
+        "name": "Respuestas autoridades/332259822000079_GN/Anexo II-332259822000079_solicitante.xlsx",
+        "size": 322408
+      },
+      {
+        "name": "Respuestas autoridades/332259822000079_GN/RESP_22_079_GN.pdf",
+        "size": 2623003
+      }
+    ]
+  },
+  {
+    "name": "tamariz2023_fulltext.xml",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9938696/fullTextXML",
+    "status": 200,
+    "bytes": 172321,
+    "sha256": "65b47b6250e871a9cc603f2ac5ba82e7a4f7f0efc46239a5b328924ddc3993e3"
+  }
+]

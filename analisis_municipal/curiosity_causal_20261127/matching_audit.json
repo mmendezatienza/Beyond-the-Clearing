@@ -1,0 +1,10 @@
+{
+  "pairs": 1218,
+  "municipalities": 2436,
+  "unmatched": 20,
+  "states": 32,
+  "cost_median": 0.48531480135244953,
+  "cost_p95": 3.0866321639396603,
+  "criteria": "Maximum cardinality minimum standardized squared-distance matching along same-state queen edges, using log population in 2010, log fixed land area, and canopy cover in 2000. No violence outcomes, future loss or retrospective driver labels enter matching.",
+  "interpretation": "Pair-year effects absorb shocks shared by each matched adjacent pair. This strengthens conditional comparisons without creating exogenous treatment assignment."
+}

@@ -1,0 +1,3 @@
+Table B2 Direct coefficient contrasts
+
+Raw slope differences per full percentage point. Period contrasts fully interact all slopes and municipal effects with period. Other contrasts are exact reparameterizations of the six-exposure model. Equal pp changes in local and neighboring exposure refer to different land areas. Transformed interactions are ratios of rate ratios, not changes in homicide percentages. Logging trend and period-difference tests do not pass their 12-contrast BH family at 5%.

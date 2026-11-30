@@ -1,0 +1,11 @@
+# Python 3.12; estimation and figures, recorded from the analysis environment
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+geopandas==1.2.0
+shapely==2.2.0
+pyproj==3.8.0
+networkx==3.7
+threadpoolctl==3.8.0

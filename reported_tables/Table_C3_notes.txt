@@ -1,0 +1,3 @@
+Table C3 Spatial covariance sensitivity
+
+Normal-reference 95% intervals for the percent association per +0.01 pp of neighboring logging-setting loss. Municipal scores are aggregated across time; a positive-semidefinite Gaussian kernel on geographic chord distance permits cross-municipality dependence. Point estimates equal the corresponding Table 2 transformations.

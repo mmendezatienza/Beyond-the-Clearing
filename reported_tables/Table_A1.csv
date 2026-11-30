@@ -1,0 +1,8 @@
+﻿Source,Construction,Interpretation
+Hansen GFC v1.13,"Gross annual loss, 2001–2025; baseline canopy ≥30%.",First mapped loss; includes temporary harvest.
+GLAD annual fire layer,Annual attribution through 2025; identical mask across models.,Residual non-fire loss has several causes.
+WRI–DeepMind v1.3,"Dominant setting, 2001–2025, intersected with annual loss and fire.","Retrospective 1-km classification, not event legality."
+INEGI EDR,"Registered deaths, 2010–2025; occurrence audit 2020–2024.",Death place can differ from injury place.
+SESNSP,"Recorded offenses, 2018–2025, one reporting instrument.",Offenses and deaths have different recording processes.
+DENUE January 2016,Manufacturing group SCIAN 3211; points assigned to fixed geography.,Incomplete rural coverage; no ownership or trade flows.
+CONAPO,Municipal population reconstruction and projections.,Population exposure does not remove migration-related confounding.

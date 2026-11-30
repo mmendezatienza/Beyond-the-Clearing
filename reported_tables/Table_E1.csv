@@ -1,0 +1,7 @@
+﻿Contrast,Score p,BH family,BH stage,BY stage
+Aggregate homicide,<0.001,0.010,0.043,0.225
+Aggregate firearm,0.003,0.013,0.043,0.225
+Logging homicide baseline,0.002,0.027,0.043,0.225
+Logging firearm baseline,0.011,0.065,0.106,0.558
+Logging homicide trends,0.059,0.078,0.162,0.854
+Logging firearm trends,0.033,0.069,0.136,0.714

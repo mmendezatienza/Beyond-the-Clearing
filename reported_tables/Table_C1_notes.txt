@@ -1,0 +1,3 @@
+Table C1 Geographic support of the logging-setting association
+
+Percent associations per +0.01 pp. Models share the pre-separation universe with all first/second-ring and shared-edge exposures observed. Baseline estimation retains 2,165 municipalities for homicide and 2,023 for firearm homicide. All three loss components are included locally and in each modeled ring. Changes in precision across rings do not establish a geographic cutoff.

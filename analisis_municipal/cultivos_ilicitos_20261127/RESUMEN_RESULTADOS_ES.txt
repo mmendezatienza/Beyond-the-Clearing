@@ -1,0 +1,86 @@
+CURIOSITY RUN — DESMONTE, CULTIVOS ILÍCITOS Y VIOLENCIA
+Iniciado el 27 de noviembre de 2026; concluido el 28 de noviembre de 2026
+
+Objeto: evaluar predicciones observables de la hipótesis de apertura de bosque para sembrar amapola o marihuana. Esta nota y sus pruebas se conservan por separado del manuscrito.
+
+1. Respuesta sustantiva
+Las pruebas disponibles no ofrecen una asociación positiva estable entre desmonte municipal y erradicación posterior de cultivos ilícitos. La conclusión integra la serie pública depurada y una reconstrucción independiente del Excel original de SEDENA; pérdida de bosque en entornos agrícolas y transiciones cartográficas a cultivos anuales; magnitudes, incidencia, cambios firmados, orden temporal, detecciones y vecindad.
+Esto no descarta desmontes concretos destinados a cultivos ilícitos. Las variables observan pérdida de arbolado y operativos, no la identidad del cultivo en la parcela despejada ni a sus responsables. Tampoco demuestran ausencia de relación: la información independiente se concentra en pocos estados y algunos intervalos siguen admitiendo asociaciones moderadas.
+
+2. Datos y auditoría
+MUCD publica registros mensuales de acciones antidrogas 1990–2022, desagregados por municipio y agencia. Se descargaron la base, el catálogo, el registro de limpieza y las respuestas originales de transparencia. El indicador de área es hectáreas destruidas por SEDENA, manualmente más fumigación. Los m² de SEMAR se convierten por 10,000 únicamente en una sensibilidad; los conteos de plantíos de otras agencias nunca se convierten en hectáreas.
+Se reconstruyó además el Excel original ANEXO FOLIO 330026423000179.xlsx. La geocodificación usa nombres únicos dentro del estado, alias documentados, abreviatura General y cambios exactos entre columnas estado/municipio. No se usan coincidencias difusas ni se asigna un municipio a registros No especificado. Todos los montos originales se conservan; los no localizables quedan en la auditoría nacional.
+En 2018, entre los registros localizados reconciliados, la versión original suma 23,417.4 ha de amapola y el CSV depurado 19,137.7. Hay 270 registros municipales mensuales originales sin fila correspondiente en el CSV, equivalentes a 4,285.1 ha. El paso exacto de integración que genera la discrepancia no se puede establecer con el registro público de limpieza; no se atribuye una causa específica.
+La proporción geocodificada calculada dentro de una base ya integrada no detecta registros ausentes de esa integración. Por eso se mantienen ambas versiones y se privilegia su concordancia sustantiva, sin escoger por significación. Como segunda alerta, el panel previo de Esberg tenía ceros nacionales de ambos cultivos en 2020; no se interpretan como ausencia de actividad y no se empalman con la nueva serie.
+La ventana principal es 2011–2022; 2005–2022 es sensibilidad. El recorte evita los mayores huecos de localización de 2007–2010. En 2011–2022 se localiza más del 99% de las hectáreas del Excel original en cada año y cultivo. Los años posteriores a 2022 quedan como faltantes en variables de operativos.
+El cruce forestal usa Hansen/GLAD, dosel basal ≥30%, píxel nativo y separación de pérdida con/sin fuego. Se calculó una intersección nueva entre pérdida sin fuego y las clases WRI de agricultura permanente y cultivo itinerante. Son clases retrospectivas del entorno, no una causa anual ni un identificador de siembra ilícita.
+Se descargaron las transiciones anuales MapBiomas para 2010–2022 en los 885 municipios con alguna acción en cualquiera de las dos fuentes. Esta selección cubre el soporte necesario de los PPML con efectos municipales: los municipios con resultado cero todos los años son absorbidos/separados. No se usa esta submuestra para calcular incidencia poblacional ni para afirmar que sea un panel cartográfico nacional completo.
+Las transiciones explícitas bosque→cultivos anuales, perennes, pastos y urbano sí son utilizables; el producto enmascara otras transiciones y no constituye una matriz completa de pérdida/recuperación forestal. La colección no identifica amapola o marihuana y su ATBD no aporta todavía una evaluación estadística rigurosa de exactitud nacional. Se utiliza como medición independiente, con esa limitación.
+
+3. Modelos principales
+E[Hectáreas erradicadas_it | X, FE] = superficie_i × exp(α_i + γ_estado,año + β AgriculturaSinFuego_i,t−1 + θ OtrosComponentes_i,t−1 + δ log(Población_it) + λ log(1+SiembraLegal_i,t−2)).
+Se estimó PPML con efectos municipales y estado×año, y después con tendencias municipales. Los componentes incluyen tala, pérdida restante sin fuego y fuego. La superficie legal es siembra bruta SIAP, no una huella física única. Los modelos cartográficos sustituyen el contexto agrícola por conversión explícita a cultivos anuales, controlando otros destinos y pérdida con fuego.
+Un aumento de 0.1 pp equivale a 10 ha de pérdida en un municipio de 10,000 ha. Las diferencias siguientes se refieren a hectáreas esperadas registradas por el modelo, no a cultivos reales o efectos causales:
+
+Amapola; Pérdida sin fuego en entornos agrícolas; tendencias=False: +4.09%; p de puntuación por estado=0.5402; municipios=563; n=6367.
+Amapola; Pérdida sin fuego en entornos agrícolas; tendencias=True: -2.17%; p de puntuación por estado=0.5798; municipios=563; n=5899.
+Amapola; Transición bosque a cultivos anuales; tendencias=False: +1.56%; p de puntuación por estado=0.2853; municipios=564; n=6385.
+Amapola; Transición bosque a cultivos anuales; tendencias=True: +2.40%; p de puntuación por estado=0.1646; municipios=564; n=5916.
+Marihuana; Pérdida sin fuego en entornos agrícolas; tendencias=False: +5.10%; p de puntuación por estado=0.5915; municipios=786; n=8940.
+Marihuana; Pérdida sin fuego en entornos agrícolas; tendencias=True: +5.48%; p de puntuación por estado=0.5282; municipios=786; n=7979.
+Marihuana; Transición bosque a cultivos anuales; tendencias=False: -0.45%; p de puntuación por estado=0.6447; municipios=788; n=8963.
+Marihuana; Transición bosque a cultivos anuales; tendencias=True: -0.48%; p de puntuación por estado=0.6994; municipios=788; n=8001.
+
+Los intervalos de las tablas y figuras son intervalos convencionales agrupados por estado. Los p principales provienen de pruebas de puntuación restringida con cambios de signo por estado. Con concentración regional, ambos pueden discrepar; no se interpreta un intervalo convencional que excluye cero como evidencia suficiente si la prueba de puntuación es débil.
+
+4. Orden temporal, cambios y detección
+Los modelos conjuntos incluyen pérdida agrícola t−2, t−1, t y t+1. La secuencia no ofrece un aumento positivo estable previo a la erradicación. Se estudiaron también pérdida posterior a operativos previos, incidencia de acción, transformación IHS y cambios firmados en intensidad/área. Los cambios 2012–2022 evitan cruzar el principal salto de cobertura geográfica de 2010–2011.
+Los perfiles de detección comparan cohortes con municipios todavía sin registro, dentro de estado y categorías de bosque/población anteriores al evento; usan el año −3 como referencia para no ocultar el año inmediatamente anterior. La primera acción registrada puede ser una primera detección y no el comienzo de la siembra. Las cohortes 2014–2019 aportan un control con todas sus ventanas dentro de 2011–2022, aunque con muy pocos municipios nuevos.
+
+Amapola, pérdida agrícola el año −1 frente al −3: -0.00284 pp; p estatal=0.7002; p por cohorte=0.6395; 187 municipios detectados.
+Marihuana, pérdida agrícola el año −1 frente al −3: +0.00621 pp; p estatal=0.3015; p por cohorte=0.4939; 164 municipios detectados.
+
+En el orden inverso aparece una señal aislada: la densidad de hectáreas de amapola erradicadas precede mayor pérdida agrícola sin fuego con tendencias municipales (+0.112% por 0.01 pp adicionales de erradicación; p=0.0235; BH q=0.2820). Sin tendencias, el contraste correspondiente tiene p=0.6473. No sobrevive la corrección de su familia de contrastes y no identifica siembra nueva ni efecto causal. Se conserva como indicio exploratorio, junto con los contrastes restantes, en lugar de presentarlo como corroboración del mecanismo.
+
+5. La señal regional con violencia
+La interacción de pérdida agrícola vecina con historial recurrente de amapola aparece positiva en algunas especificaciones sencillas de homicidio. No se sostiene al permitir shocks anuales diferentes entre territorios con y sin historial dentro de cada estado. Por tanto, no se interpreta como evidencia de apertura de bosque por carteles ni como validación del mecanismo.
+
+Homicidios totales; FE estado×año; tendencias=False: interacción +20.85%; p=0.0140.
+Homicidios totales; FE estado×año; tendencias=True: interacción +23.69%; p=0.0998.
+Homicidios totales; FE estado×historial×año; tendencias=False: interacción +3.13%; p=0.7935.
+Homicidios totales; FE estado×historial×año; tendencias=True: interacción +3.35%; p=0.5949.
+Homicidios con arma de fuego; FE estado×año; tendencias=False: interacción +24.09%; p=0.0127.
+Homicidios con arma de fuego; FE estado×año; tendencias=True: interacción +31.59%; p=0.1011.
+Homicidios con arma de fuego; FE estado×historial×año; tendencias=False: interacción +0.06%; p=0.9937.
+Homicidios con arma de fuego; FE estado×historial×año; tendencias=True: interacción +3.76%; p=0.6139.
+
+La interacción es una razón de razones de tasas, no la diferencia directa entre porcentajes de homicidio. La versión depurada concentra cerca de dos tercios de la información en Guerrero; las exclusiones informativas se eligieron por información del modelo, no por su p posterior. Sus resultados completos se conservan. Se exploraron también marihuana e historial previo a 2001; no se selecciona únicamente el contraste favorable.
+
+6. Qué permiten inferir las fuentes y qué falta
+La fuente SEDENA observa cultivo detectado y destruido, condicionados por despliegue, acceso y prioridades operativas. No observar un operativo no equivale a ausencia de siembra. Destruir el mismo terreno en varios ciclos tampoco equivale a una expansión de la huella cultivada.
+El nuevo informe UNODC/Gobierno de México, publicado el 19 de noviembre de 2026, estima 11,095 ha de amapola en 2022–2023 y 8,028 ha en 2023–2024. Son estimaciones muestrales nacionales, con años julio–junio, no el panel municipal de parcelas requerido. La metodología pasó de 300 celdas de 10×10 km a 900 de 5×5 km, con comparación de una submuestra común; el informe también advierte falta de comparabilidad de 2014–2015 con los años posteriores. No se empalma mecánicamente con erradicación anual municipal.
+Tamariz, Zimmerer y Hultquist (2023) estudian cambios agrarios tras el colapso de la amapola con Sentinel-2 y entrevistas en Oaxaca. Documentan sustitución, abandono y recuperaciones heterogéneas, compatibles con que la actividad ilícita cambie en parcelas agrícolas existentes sin un nuevo desmonte anual. La evidencia es contextual, no identifica el mecanismo de este panel. Se mantienen anónimos sus municipios A/B/C.
+Las parcelas pequeñas, los píxeles mixtos y la poda/degradación que no elimina el arbolado son otro límite. Una prueba directa del mecanismo necesita el cultivo identificado en la parcela y la fecha en que se abrió, idealmente con información sobre los actores. No se encontró una capa pública nacional municipal anual de parcelas de amapola/marihuana que reúna esos atributos.
+
+7. Integridad, alcance y recomendación
+Todas las pruebas son exploratorias, con hipótesis y decisiones de medición registradas antes de sus ajustes correspondientes. Hay familias de contrastes y ajustes BH/BY; el registro conserva también resultados contrarios a la hipótesis. No son un diseño preregistrado ni una identificación causal. Los seguimientos adaptativos se distinguen del plan inicial.
+El estimador de resultados fraccionarios se validó contra una proyección densa de rango completo, tanto PPML como mínimos cuadrados, con y sin tendencias. Se corrigió un problema de tolerancia numérica que afectaba respuestas de trabajo grandes con pesos casi nulos. Todos los resultados aceptados superan verificaciones de momentos; los ajustes que no convergieron quedan separados y no se tratan como resultados nulos.
+Recomendación para el paper: mantener el cultivo ilícito como mecanismo posible y no probado. Estos resultados delimitan lo que sí está identificado por los datos y evitan presentar la asociación bosque–violencia como evidencia de narcoagricultura. Cualquier incorporación debe ser breve y reconocer la concordancia entre mediciones, la incertidumbre de los operativos y la fragilidad de la heterogeneidad regional.
+Los seis archivos del manuscrito y paquete previo mantienen exactamente sus hashes iniciales. Esta ejecución no incorporó contenido al paper.
+
+Archivos de consulta
+RESULTADOS_PRINCIPALES.csv: ocho contrastes centrales con la fuente original.
+all_target_contrasts.csv y model_family_registry.csv: inventario íntegro de contrastes, fuentes, familias y multiplicidad.
+source_reconciliation_by_year.csv y official_curated_monthly_reconciliation.csv.gz: discrepancias de versiones, sin inventar una explicación.
+final_validation.json: hashes del paper, controles de datos, convergencia, versiones y validación numérica.
+figures/: cuatro gráficos científicos PNG y PDF.
+
+Fuentes primarias
+MUCD: https://datosabiertosdrogas.mucd.org.mx/QueEs
+Descargas y originales: https://datosabiertosdrogas.mucd.org.mx/descarga
+UNODC: https://mexico.un.org/es/326419-m%C3%A9xico-monitoreo-de-plant%C3%ADos-de-amapola-2022-2023-y-2023-2024
+Informe UNODC: https://www.unodc.org/lpomex/uploads/documents/Publicaciones/Drogas/MEXICO_Monitoreo_de_plantios_de_amapola_2022-2023_y_2023-2024.pdf
+MapBiomas: https://mexico.mapbiomas.org/
+ATBD: https://mexico.mapbiomas.org/wp-content/uploads/sites/2/2026/10/ATBD-General-MapBiomas-Mexico-Coleccion-1.0-1.pdf
+Tamariz et al. (2023): https://pmc.ncbi.nlm.nih.gov/articles/PMC9938696/
+SIAP: https://nube.agricultura.gob.mx/datosAbiertos/Agricola.php

@@ -1,0 +1,9 @@
+﻿Variable,Mean,SD,Median,95th pct.
+Population,"51,184","148,844","13,638","193,746"
+Homicide count,12.94,66.90,1.00,49.00
+Firearm homicide count,9.03,46.78,1.00,35.00
+"Homicides per 100,000 residents",20.89,47.81,7.84,84.30
+"Local non-fire loss, pp",0.128,0.275,0.007,0.635
+"Neighboring non-fire loss, pp",0.130,0.219,0.032,0.582
+"Neighboring logging-setting non-fire loss, pp",0.0072,0.0245,0.0000,0.0417
+"Neighboring fire loss, pp",0.038,0.115,0.008,0.162

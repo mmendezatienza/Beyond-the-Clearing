@@ -1,0 +1,5 @@
+﻿Specification,Outcome,Rate difference,95% CI,Score p
+Pair–year,Homicide,+0.300,"[+0.001, +0.599]",0.078
+Pair–year,Firearm,+0.387,"[-0.009, +0.782]",0.035
+Pair–year + trends,Homicide,+0.188,"[-0.127, +0.504]",0.544
+Pair–year + trends,Firearm,+0.337,"[-0.125, +0.799]",0.277

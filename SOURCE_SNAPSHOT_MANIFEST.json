@@ -1,0 +1,1247 @@
+[
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/adjacency_rook.npz",
+    "bytes": 26396,
+    "sha256": "4795d58206e96c2993d48e47b31b91ab0c6dc9d48f9ff913ddf7c730baadcd9d"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/adjacency_second_order.npz",
+    "bytes": 52567,
+    "sha256": "0179f53781a9de1f449cccda76dd353b5064df653cbc38c2c25057e4579b47a3"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/engine.py",
+    "bytes": 11662,
+    "sha256": "37e7937be229972868076f171ed0d41ffd65f951775b111432ae1536452efd35"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/engine_validation.json",
+    "bytes": 448,
+    "sha256": "32faec466cd4cf5c6e3cc64b3a155bfbc8ac26ceae81c696dfc74b2e4453e54a"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/location_coverage_profiles.csv",
+    "bytes": 3736,
+    "sha256": "312049492b92ead66e83ddd3237b5c0066e2e9f228d1dbcc037266349e0815a8"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/location_direct_contrasts.csv",
+    "bytes": 760,
+    "sha256": "77d7ffa4f1751b4a994c15d6e6caaaca1b9a92cd6766a36750b52ed0853e62b2"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/location_models.csv",
+    "bytes": 18000,
+    "sha256": "bb2e66f497d077ddf0feab7281c832beb40fb90db5bfd19e48a2c5199a13ad7c"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/location_panel.csv.gz",
+    "bytes": 1991456,
+    "sha256": "80d718b756559a4c6921b4a0d84c167cb1bfdd5a90439911e6266e7930420283"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/location_sesnsp_validation.csv",
+    "bytes": 1789,
+    "sha256": "2be1a714b26cf9b0947383895e31abbe293623843492a4132cba8d0e5bb90be7"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/logging_trend_models.csv",
+    "bytes": 1825,
+    "sha256": "ee7570149e7a420f2b1fd772f43909c620df1ee3dfe49a84e4ea7e410389a55d"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/new_inference_register.csv",
+    "bytes": 36090,
+    "sha256": "f9c78ccf190ed851aa5b94d29b204c1f7204ec8f380a6a4fd36553a377781a14"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/trend_models.csv",
+    "bytes": 5996,
+    "sha256": "863d5fec68b9368579cacf5edb0e2acc77daf0820430b94dc8be0fbe56dc464f"
+  },
+  {
+    "path": "analisis_municipal/cuarta_fase_diagnosticos/verify_engine.py",
+    "bytes": 2361,
+    "sha256": "e42e951ade206d34c1af386bd587176ffc478f24932951ae28716df83067c65c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/adaptive_followups.json",
+    "bytes": 1755,
+    "sha256": "c865ef967dd0a1b20c45329a4d03ad767cc8bba3e7139bd15dd3c91b595a0ae8"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/additional_source_audit.json",
+    "bytes": 2765,
+    "sha256": "7f38e34c187ff89b89d677de54388a554c5a79fcba0a9d0526c681cf2a35b225"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/additional_source_audits.py",
+    "bytes": 1485,
+    "sha256": "f5882baa572d0be3c5909a7a671c7719c4290e905bd5b9ef9310aada48a81e84"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/aggregate_all_coefficients.csv",
+    "bytes": 6452,
+    "sha256": "1a2cb631553aafd2a4db7e8a34b62f3b948a94e6125d3459fd55bb6360d4a34e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/aggregate_convergence.csv",
+    "bytes": 1456,
+    "sha256": "0229cf960e2a692767a4248ab00d17d441b5f04baa76a0d7f8c1c56e6824f828"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/aggregate_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/aggregate_initial_numerical_failures.json",
+    "bytes": 1923,
+    "sha256": "31842ddd3f66596f81a1c7ab7a884327e46364a9e4f6c8e82422fdb614c5fe99"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/aggregate_models.csv",
+    "bytes": 2685,
+    "sha256": "68f3af5a7af775d57fc738be82ef5de9bf053dde232070caf66ad0df48d16b19"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/agriculture_nonfire_2001_2025.csv.gz",
+    "bytes": 3425336,
+    "sha256": "63914757775acc984b51c9e47b1fb672c6e020c6104ad8965a219617eec460cf"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/all_target_contrasts.csv",
+    "bytes": 208912,
+    "sha256": "594573c0f28aadfb54a800e4cb5142345ace2116d04e86c0166703cf62748c83"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/analysis_panel.csv.gz",
+    "bytes": 18634623,
+    "sha256": "3bc96bfcdcf6da81a446315f0848efbbfcf3ff7146573d2cccd22ce8b27088d5"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/analysis_panel_base.csv.gz",
+    "bytes": 13598586,
+    "sha256": "38249032f63ffefdaaa4190b7616669bed10240b6a186d39d3c81a54a7d5ad98"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/analysis_plan.json",
+    "bytes": 2777,
+    "sha256": "6fb98b017a5a5e494d747579c18d49a08329de11e24f55f8e4288bdf7956840a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/artifact_manifest.json",
+    "bytes": 27438,
+    "sha256": "8cbb8dd368cd7715a83ea3ae8dafdbee91f426f3c83be6ccacccf0d273b6fd72"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/audit_integrated_records.py",
+    "bytes": 2786,
+    "sha256": "74203d4f5ba0233c80e333de1abc0318ef55e83a4dc0acc32779fa26724b6b6c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/audit_sedena_totals.py",
+    "bytes": 2099,
+    "sha256": "f295bfe7f99c6fdad4a3abba956487e58141d37cffd310b7aad9b247ed668d13"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/audit_sources.py",
+    "bytes": 3143,
+    "sha256": "d8f9071efdf68d7aa63f83abc9b16c1fc228bb47a4a1cc554106ae6426cb40f1"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/audit_transition_area.py",
+    "bytes": 410,
+    "sha256": "69573311d43ee612171226f0b030cb79e514180fbb3577505897e628059a95ba"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/common.py",
+    "bytes": 1702,
+    "sha256": "2015361cb8ffec38a73230545b270ce095c7eb3943c91c3b63afa17f577b41ed"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_all_coefficients.csv",
+    "bytes": 61130,
+    "sha256": "d310b68909afb4266bda204f32bb447bc71641b77355e9e22794bd95b559620c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_forest_models.csv",
+    "bytes": 23288,
+    "sha256": "f740a8791c2fafcac2844a26369493f57d3c67ae32780572a12ced4130ad0149"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_intersection_audit.json",
+    "bytes": 872,
+    "sha256": "2e2b1ca69ead88f7d8182752e6a6d4d0ec4e4a1d50bdf6d12ab202d38de390b3"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_land_transitions_2010_2022.csv.gz",
+    "bytes": 681459,
+    "sha256": "21d6a37d2f6f993c3c4a89f4b206143a8ec5370b3735db345aa480fad4484aa2"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_land_transitions_partial.csv.gz",
+    "bytes": 685827,
+    "sha256": "c5f88afa324024084ea281c6e19a1ff60a3faca08639339c48be4b1d716aa948"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_land_transitions_partial_topup.csv.gz",
+    "bytes": 79870,
+    "sha256": "376a035c0f5250461cce6c0b2148d095d109694405eb8421c120ee7e791c4c86"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_land_transitions_topup.csv.gz",
+    "bytes": 79673,
+    "sha256": "627d74503f50784fb893466e242b214869c19877095e764abb8bfa5ddd2e4082"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_land_transitions_union_2010_2022.csv.gz",
+    "bytes": 758850,
+    "sha256": "28c4c254514bddf2e3d31821158bf35cbe3ecd1c02f4053633068c4c8012ac2b"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_linear_models.csv",
+    "bytes": 2563,
+    "sha256": "bd3084456d9f18963867e49cf94851774b23b57f668a4f86d90db7d9517b490e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_location_completeness.csv",
+    "bytes": 66947,
+    "sha256": "19d104b550ff9b9ae0bf17865e94b65d3a8f65904484594df7a45cbf197bbed0"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_model_convergence.csv",
+    "bytes": 6831,
+    "sha256": "5af1d0ddf103b68f0e69d9d3478b109cc4580baf12f760cec9b782c54bd7c933"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_model_failures.json",
+    "bytes": 954,
+    "sha256": "14b461de5078c38579f26712c7611db486088ed39cfea93f721425285ade0885"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_operations_grid_1990_2022.csv.gz",
+    "bytes": 536088,
+    "sha256": "671abb9b2e41c0ed9cb95db1afffbea782b6acf26fbfd5677190d72ceaa53940"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_operations_observed_1990_2022.csv.gz",
+    "bytes": 312881,
+    "sha256": "0b9f336188f1a9fd017058b2fab207906d95047cd951e72ed18b4ae3b98c308d"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_transition_audit.json",
+    "bytes": 413,
+    "sha256": "becffb836859c48c810c03300fe96cf817ad2e9f830cd23f4f5b1aa1147f1c03"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_transition_audit_topup.json",
+    "bytes": 410,
+    "sha256": "9fb37ee4f7275b4a4a3b0559524c360e5150c7ffea54d5a02ffc0f0aa36db590"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_transition_download_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_transition_download_failures_topup.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/crop_transition_models.py",
+    "bytes": 3249,
+    "sha256": "128ae9fa0a40ac3ce0f49a99ff9b9688c067474e62d93ad378aa4d2562422a76"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_failures_late.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_failures_official.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_failures_official_late.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_overlap.csv",
+    "bytes": 5163,
+    "sha256": "77df6cdaca424d004b4d070374cf83c509a0d7dc26c0515e6995108db6c1fbde"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_overlap_late.csv",
+    "bytes": 2454,
+    "sha256": "211da5ff55674023cd6596685624616718c3b9e3230da68620f42dd79fc7c33c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_overlap_official.csv",
+    "bytes": 3390,
+    "sha256": "d5f4426dc3c7d85b29a0681b7315a995aa2c36cf0fd26c00f3ec6714c071c66a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_overlap_official_late.csv",
+    "bytes": 1583,
+    "sha256": "d6c9f90aaa098fb798b935291e99b9c8745fb39e48cf5345d4bcf42333eb6747"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_coefficients.csv",
+    "bytes": 63217,
+    "sha256": "fa3a256ef0fd5d2cef27d2ae7a94fa1034811cc6272af7ce0c03f480356c7c0c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_coefficients_late.csv",
+    "bytes": 62260,
+    "sha256": "dd278e5bd2afcdc4ba3d1082bc35d2fa5a69af66d02317c46a7241c93b327f74"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_coefficients_official.csv",
+    "bytes": 33159,
+    "sha256": "e64578c5d07eb13d3c5cead14f219f4a88ed67f01e9a3d38b88e1bf081c2dead"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_coefficients_official_late.csv",
+    "bytes": 32693,
+    "sha256": "ee708e0e8b66937abac9f7f482a0ac55084718e5ab6f30ce418df3f7ce577c37"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_tests.csv",
+    "bytes": 24086,
+    "sha256": "d4b9b07a4efc3205b35282a16aa8ebc55f3e58ae007388b857af2200fa160292"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_tests_late.csv",
+    "bytes": 23018,
+    "sha256": "cb74f5bcab63d49f32d15b6a260b0754680401797657da7b1d2e826e021f06bd"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_tests_official.csv",
+    "bytes": 12698,
+    "sha256": "3203006624e088dfd425210ef9d4799c126504a5caf2b063d93d888ab98eeb5c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profile_tests_official_late.csv",
+    "bytes": 11973,
+    "sha256": "08b067d02404c112b373948505ca53df57f87fdb3af064b785b647aa38d0d2ee"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/detection_profiles.py",
+    "bytes": 5297,
+    "sha256": "d7d87e35daf3f4a108fc87a6386be9cf519e6321034911e9f6cebdea6717e40d"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/diagnose_fractional_ppml.py",
+    "bytes": 1128,
+    "sha256": "531fdfd49398e8f94942cf8364a4ae15cece97eed6bd0ea61f529dd6a5fe265f"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/diagnose_raw_aggregation.py",
+    "bytes": 2789,
+    "sha256": "5b19ebec64c48781117c59125391d909c1078b2341ed1a979cdc8511109f1758"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/discover_sources.py",
+    "bytes": 941,
+    "sha256": "836544793b00a4afaa426c9526741afd6eaa0e0390d0dbe7223037bb204d34d1"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/download_audit.json",
+    "bytes": 1735,
+    "sha256": "2e7d3eb45d1b0732ac7492ba1ab21364d6add8447f5f5e61bb5ec814d257e008"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/download_crop_transitions.py",
+    "bytes": 4892,
+    "sha256": "90b7a75eb45484f7dd323dbe8bec4c8b4a9a148c0555db9179e6cda49efaa215"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/download_data.py",
+    "bytes": 1464,
+    "sha256": "58296d4f0bcb419eb4163643327287041be8af29abc7ea16e4378d1dfd24964f"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/drug_measure_audit.json",
+    "bytes": 1373,
+    "sha256": "00bd5c6828ceb91e7317b791727077f78cf0cf8991635913b0f6cd6689b88c95"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/esberg_measure_calibration.csv",
+    "bytes": 2773,
+    "sha256": "037df0ba1d1055d31c820dd348a2becaaa9dc9ef6e3648eed66452539af892cc"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/estimator.py",
+    "bytes": 14063,
+    "sha256": "8ed8dc21ea2659e2cd17c5b7cf340e46226cfafcdff1a786e21faec16aa5f66a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/exact_name_recoveries.csv",
+    "bytes": 740,
+    "sha256": "27395aac74ee6c5cc4b4eec3986c1be7f9fb7d4cd4cb71055a1b972a0943c320"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/extract_crop_nonfire.py",
+    "bytes": 6208,
+    "sha256": "f7e959cb4da22b14ba454dfcf24076c5c787f7736ec607e29d1723b5602eecf5"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/final_validation.json",
+    "bytes": 4189,
+    "sha256": "09e64954ea108e8afa34249a189f0a96fe8801e443f0b09c14d8ad2c01301cb8"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/fractional_engine_validation.json",
+    "bytes": 1090,
+    "sha256": "f832954b2b3b95573a8606b9b9398e5f2eaafcde41ba59350fe8dee7f511650d"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/fractional_fit_diagnostics.json",
+    "bytes": 1106,
+    "sha256": "39cfcb20a7da87520b39a521cd1b18334a20ae6248fbf71916bdf5caea134926"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/historical_crop_profiles.csv",
+    "bytes": 150433,
+    "sha256": "891836a3ce9bc26ba331ff77a7f499fdd76da5c1e0062db61376f157e1a283f0"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/history_exposure_support.csv",
+    "bytes": 566,
+    "sha256": "726e46438409e2d4676f54aa681517f53b35e2e87fccfa2f68f643827ebd19e3"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/history_followup_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/history_followup_models.csv",
+    "bytes": 8081,
+    "sha256": "5c0a18cb9ecc3219dab0df66271a4cee27278c2111de1dad4253e214ae57bdfe"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/history_followups.py",
+    "bytes": 3741,
+    "sha256": "6247640b19aaf2cdd35f16390aed686c2bdb5c82ed493ea895f6487034117140"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/history_information.csv",
+    "bytes": 190430,
+    "sha256": "dac4dd3076269b36aac1e8850955e78e2817dffc40dcb8a9f33c32958a9d3e67"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/initialize.py",
+    "bytes": 3569,
+    "sha256": "61a93c6b28cf1e9d080de47016c0292d1b4fbf113936b82a9fb0429976950007"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/inspect_primary_documents.py",
+    "bytes": 1723,
+    "sha256": "899aabdba8014f9fa7d632ef2abb1554ddd81a29ce12a2cd3c85bab28e5b1ff6"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/linear.py",
+    "bytes": 3312,
+    "sha256": "7d5ca093f14ac3af856c59665b81d1838f105327bc2fc9886a89b13c0e5334ae"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapbiomas_territory_area_variation.csv",
+    "bytes": 48231,
+    "sha256": "79034dded6db7bdeb58a828a39b87f893a74e19da0e1feb0885dd29f23e8dc39"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapped_conversion_convergence.csv",
+    "bytes": 4367,
+    "sha256": "885de558d8c2ca025124729b7d5e5beb9d2e2ce732c1f845151681012d35a211"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapped_conversion_download_validation.json",
+    "bytes": 605,
+    "sha256": "b5034c976cffc006b6b0e7e80e90870cdbd06408c178bff01a4d856cebaacce8"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapped_conversion_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapped_conversion_model_support.json",
+    "bytes": 228,
+    "sha256": "0e5872a986602aaef5aa22c7249e734e2d83ef2fc46f9deab76fabc7626bb928"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mapped_conversion_models.csv",
+    "bytes": 11149,
+    "sha256": "2bf8c3c759a9bb9b3e90c918820d971600a8ffa70bc9b218948d25c4451d6934"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/measurement_decisions.json",
+    "bytes": 2034,
+    "sha256": "27ae9be7bc5b625e76a7ddcc9ca71995049c2abf15cac3ab45c5c90c83c83fe3"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/merge_transition_downloads.py",
+    "bytes": 1803,
+    "sha256": "f25715e62c6686ffe355f7dac25c0f3c5d48b70bd383a52d32068e71ae47bf92"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/model_family_registry.csv",
+    "bytes": 1673,
+    "sha256": "37e1ca3b0b67c9af8534e108ff24151c2ecc42461fa794f89587886b2e1e3b33"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mucd_geographic_audit.csv",
+    "bytes": 133242,
+    "sha256": "99d1c0dc84eafa96b5ba8c7b36051d4308d59267a2bb330361f8c4f44898ad3a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mucd_initial_audit.json",
+    "bytes": 3022,
+    "sha256": "d8249a7f480609e69dd8d1a8446b6cec966d54a6ede6317b7e803cf02f81c983"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/mucd_raw_normalized.csv.gz",
+    "bytes": 1127080,
+    "sha256": "86b013dcf9e0d178bcd30c7ae62e893fb8666cb1506578e0711d84ad2f5e3300"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/national_drug_operations.csv",
+    "bytes": 7757,
+    "sha256": "7482e21267b3327142edde9b2e0c7b18dba32123002d8ee82e8556ecea56b7d8"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/national_location_completeness.csv",
+    "bytes": 4464,
+    "sha256": "dcbe3dcf119ade90942b755f7d815452b94b28c56cdd68baf17edf88f3df05fb"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_additional_failures.json",
+    "bytes": 191,
+    "sha256": "8a5a50804e5415e7fa2a27fa9f15ef71d377148ec501157296525158de70e2e0"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_additional_models.py",
+    "bytes": 2342,
+    "sha256": "776ab1006ab209f62b2021e83de9eebd63c69e95cb8f394ef9de77649b68828c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_crop_convergence.csv",
+    "bytes": 2214,
+    "sha256": "b93228b398f5ed45daa32ee5ebbfec2436bc00702583d542fbdb0719861a6b5a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_crop_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_crop_models.csv",
+    "bytes": 8470,
+    "sha256": "edaebde5d73ca76b063b3fd25056c760afa51471c8c38b3259a1dcd68cc22762"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_crop_models.py",
+    "bytes": 2222,
+    "sha256": "9745071adaafca86d6b4e93607a3fe9bee1369a0a0b68f06a0bb16cf35ec341f"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_curated_comparison.csv",
+    "bytes": 2334,
+    "sha256": "4c04c922881ae95552c149e6cf934fff2d535d3cec5fb3a6db94cf8941ed3443"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_curated_monthly_reconciliation.csv.gz",
+    "bytes": 824905,
+    "sha256": "b63026f0ca88cefa4c0a0eba773c2679fea99364e336d06536cc9f01fad526ee"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_history_convergence.csv",
+    "bytes": 1559,
+    "sha256": "144a49747e5cf40f25ade0cc9f5cfcfd0489e2c0b467d964894eaf152bb7211e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_history_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_history_models.csv",
+    "bytes": 5775,
+    "sha256": "0916c4af1243307ae8cb01cc7626dbf94102f06d39aa857f35c5401519e3cee4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_history_models.py",
+    "bytes": 1691,
+    "sha256": "3dc8badb2d6cbbe7f346fe466a5d3635f0192ceaa677832ddc0c1d3730a026a4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_incidence_change_models.csv",
+    "bytes": 2526,
+    "sha256": "2b4a483c52860606b00fbb83b898b10c1b583cf388c5f152dceb4a3cb8506819"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_reverse_convergence.csv",
+    "bytes": 1113,
+    "sha256": "29b3a61d7ce988eca2bee9f7cf34c31e57ab71b4983799f6d5270e0a81906701"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_reverse_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_reverse_models.csv",
+    "bytes": 4550,
+    "sha256": "ec03fd5c0344a8a0434e28afc17d069bb1e28615f58f1003cef8f0824e7bada3"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_reverse_models.py",
+    "bytes": 1446,
+    "sha256": "9f6f48255f79eb7da5330b5800ea853b59849d58328c40c944b34b1f8ab4ff2e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_spatial_convergence.csv",
+    "bytes": 605,
+    "sha256": "d43dab48dc7d6b97a43b01722ff81eeebd8b99573acc4883e439f08e294e86db"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/official_spatial_models.csv",
+    "bytes": 2171,
+    "sha256": "534a6759e3565baef0f9a26c1c0f978a12d99ab01e544f86b57ae9c91d3ac2c3"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/panel_audit.json",
+    "bytes": 508,
+    "sha256": "11dfa9ada43da1f4237fe485784edaa7c2f84ece7203b89e45c4894e91016272"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/paper_unchanged_baseline.json",
+    "bytes": 585,
+    "sha256": "ce80a9aa8d8eaaf21f17d182117ff349087f2ea3e15288f9eb7848817add12ca"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/prepare_drugs.py",
+    "bytes": 8071,
+    "sha256": "17fa36315e530b8773385549055797737afd77242b39c7729b9e932332cfd7c5"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/prepare_official_crop_check.py",
+    "bytes": 4925,
+    "sha256": "061c490f5119f006edee6993db359e1b571c2dbc68ae0543942f32a4c887f87d"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/prepare_panel.py",
+    "bytes": 4932,
+    "sha256": "638fbd3adedbdc57ce4dac42c14dfaa27ff78658902fcc89abfcb8e335b840c5"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/read_documentation.py",
+    "bytes": 764,
+    "sha256": "af7e2d954bb953cb356b86e2b6490509ea1adf84364a3e5d3b97952a9382ad5c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/README_REPRODUCCION.txt",
+    "bytes": 6014,
+    "sha256": "1d24e6ad9fded9db9f5307c2f764bfdb6ae657db0ca0b782f6f9048e4739c9e8"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/replicate_estimates.py",
+    "bytes": 1011,
+    "sha256": "57bc56d5b716e24ffdfe40fd72d21006214246d3d373337ee190c3f7234c2bb4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/RESULTADOS_PRINCIPALES.csv",
+    "bytes": 1961,
+    "sha256": "e6ed8451c5ff1f3b771fc8f88a143f1c2aeadb9e57bc5639ae7544a1b9f893a4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/RESUMEN_RESULTADOS_ES.txt",
+    "bytes": 14372,
+    "sha256": "dafddf5652da49ec0b86bfce8c0264fbcc7ac11e45c2a93ff0e4d65a2869be05"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/run_crop_models.py",
+    "bytes": 5404,
+    "sha256": "51143e9284a163c242ee2503974be7e30e2423c6a1d4d35d1ca1338f1f2bcf94"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_aggregation_diagnostic.csv.gz",
+    "bytes": 1005425,
+    "sha256": "9691f747c9e4d11fb3eb81db07381c623a24a4b5b1539bf127d55dc4545f9f21"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_independent_audit.json",
+    "bytes": 608,
+    "sha256": "13ea8006c5f87be9713b47ac787afc19ec143062de358e51ad3c97054ef29d6b"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_independent_coverage.csv",
+    "bytes": 4192,
+    "sha256": "1392e661db8ab6879d80c505ffcd3206d51a6e395c557b2a0d8bb98d4365464a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_independent_geocoding.csv.gz",
+    "bytes": 1114736,
+    "sha256": "b7082563b33ea1d4de0fb8f164233309096a1d959062c19a862d581cc7f8be1b"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_independent_grid.csv.gz",
+    "bytes": 293789,
+    "sha256": "9cb82cca1a0eb1a3cea74f10ee4f4b25cf6f7db0a56792ef4280d37e92ea7c5e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_raw_crop_records.csv.gz",
+    "bytes": 651608,
+    "sha256": "7018176991d6ac7eeafb92af2d9dfb3b1c4a519a8b6904ebc1234b6efb427d2a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_raw_total_comparison.csv",
+    "bytes": 5066,
+    "sha256": "c0223371eba0f2f6b657904f68cecb70c2ec0c455fced0f5d923474918ec91b1"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_raw_unparsed.json",
+    "bytes": 323,
+    "sha256": "7be4061d7ba2c37c2a36ccbb250a9e077f8582bbe90237d4d1edd32c83a7e012"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_state_comparison_cannabis.csv",
+    "bytes": 51220,
+    "sha256": "b5fe4e0f9b02719e2eabec9e6a3580cf7c93f352f92f6b9c2593b9a67b204672"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_state_comparison_poppy.csv",
+    "bytes": 43814,
+    "sha256": "e980bd3634bfc23b0ee0120cacc18e9492bd46dadc748c445111f0964e627d7c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_unmatched_cannabis.csv",
+    "bytes": 213386,
+    "sha256": "95f960be947a3b796b9c342d81507ba40c4dd578698da1229d4623faf1c14a3b"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_unmatched_poppy.csv",
+    "bytes": 341417,
+    "sha256": "c43ce34cded8220500f5f8f8b53b36a6017529d96d5565f3520b536cbb30549e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_unresolved_names.csv",
+    "bytes": 3784,
+    "sha256": "f1bf551c945981d0592f24e87c6e4d3136b28c3485454b86a7d3bdd1af73ebc4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/sedena_workbook_metadata.json",
+    "bytes": 11891,
+    "sha256": "1a48571dc6729d7ae2835a946392a0787207a26890064f49afc5cc8ec799eb3d"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/signed_crop_change_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/signed_crop_changes.csv",
+    "bytes": 2514,
+    "sha256": "2e6f547fab213b494cf9369164e3bfc7ff14a4c0419084b8ca4243c3d3ea94b9"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/signed_crop_changes.py",
+    "bytes": 1332,
+    "sha256": "c8a670f7aa58ea21f16c3bc6ece9f145f1c7771c3be9287738bc30f829e86ef0"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/source_reconciliation_by_year.csv",
+    "bytes": 2299,
+    "sha256": "e7d90bf926b276bef2e42b96835a1e7b08e8ca17bf00074d8e58144d316640f4"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/source_support_reconciliation.json",
+    "bytes": 1629,
+    "sha256": "e3fcac32ab10589ae5331b5e3169bb6aaffb5bbd05cfe5bb65d7be2d2dc74ed0"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/summarize_run.py",
+    "bytes": 28515,
+    "sha256": "be8ee03d3e32130c586d6f99de5811f680bec4e4c7426ba77231e5a0144b547b"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/validate_fractional_engine.py",
+    "bytes": 1837,
+    "sha256": "6b44f5e12a14332ce5f49fce2a49e728d0a07e6db16be2e9c2a4a2d8cb89110e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/violence_history.py",
+    "bytes": 2620,
+    "sha256": "987605f0ac552329673e7729233ff28abc84d163e67669d85f3c2675bea3bb2e"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/violence_history_all_coefficients.csv",
+    "bytes": 58352,
+    "sha256": "6c54a87c0890601d21a56ca69379a6a738c2cd6914cc5977a83c5090696f4a1f"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/violence_history_convergence.csv",
+    "bytes": 2713,
+    "sha256": "4a8f189201d109e1a542d0ff24537ba74b7e79bb8ddec270be15446bf4691b1a"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/violence_history_failures.json",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/violence_history_models.csv",
+    "bytes": 19094,
+    "sha256": "44879f766e0b3859ee67a1f6f57b3fd2caec785b5a1da04fa458f3dc9d15a36c"
+  },
+  {
+    "path": "analisis_municipal/cultivos_ilicitos_20261127/write_manifest.py",
+    "bytes": 1055,
+    "sha256": "3fc415cbb389e9aea12b3d6408964f62845e255624fa13043e18508284b8f89a"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/analysis_plan.json",
+    "bytes": 2437,
+    "sha256": "ea18edfb61409631153d89091a6df965e1a980082aec6c2097e7d805672bb4fc"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/common.py",
+    "bytes": 1554,
+    "sha256": "83fbecce98d153ec427dd4f83ca380eac98c1e7e0cf4fae816ee7230417a915b"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/confounding_benchmarks.csv",
+    "bytes": 13045,
+    "sha256": "96bc0c73ac54a16478e5414ee0568613756fd675827ff96b7c48f584e811f1b7"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/confounding_curve.csv",
+    "bytes": 10015,
+    "sha256": "de05410c2e4a4b2a89402c42c7535fb06329c9dfa7a1c459594b95e55f46608b"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/confounding_sensitivity.py",
+    "bytes": 6412,
+    "sha256": "f3fa116c51d00b20c04664f5ff86ce7bfc6757155e7086653725ccf7577fea9d"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/estimator.py",
+    "bytes": 11662,
+    "sha256": "37e7937be229972868076f171ed0d41ffd65f951775b111432ae1536452efd35"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/exploration_register.csv",
+    "bytes": 17389,
+    "sha256": "69c19d55ab11a00f3fe0e19a2963d07b7716a4b04d3628ec005b19d1319c8b76"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/flexible_all_coefficients.csv",
+    "bytes": 46823,
+    "sha256": "90409b45a0e396721e6c958773bad6036715611867332a637a5288d9f5350864"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/flexible_observational.py",
+    "bytes": 3863,
+    "sha256": "0e754bf9495918854df918eb1139dcb781366fe75c876b2d84b93c3e3dcbdbc1"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/flexible_profile_models.csv",
+    "bytes": 2640,
+    "sha256": "3e3da2c012bc9eae489cd17a8bb8706a6f3c03f8b857ff1fc3623d19e189394e"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/independent_numerical_validation.json",
+    "bytes": 703,
+    "sha256": "cf87efdf4ee036cb9642c34d180af9ad8263ee412a7ddf2487dce70b27f2308a"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/linear.py",
+    "bytes": 3312,
+    "sha256": "7d5ca093f14ac3af856c59665b81d1838f105327bc2fc9886a89b13c0e5334ae"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/linear_confounding_models.csv",
+    "bytes": 5967,
+    "sha256": "e38253b2e3e61edb652038436109c3e8d217d32834378f3c0dfba55480e392dd"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/matching_audit.json",
+    "bytes": 616,
+    "sha256": "b12d3eabb378b55d331129470c18fdf642eb826a0c05f647ffab967e04d863a6"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/matching_profiles.csv",
+    "bytes": 148267,
+    "sha256": "6e16891fa38e0b206dd04e682e049ed63dbeb34c7eeb1134c65895845cf28ffe"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/municipal_pairs.csv",
+    "bytes": 47769,
+    "sha256": "5e7084e1d35998e3f23f79e633e2a6a33aa8c3a4eebf8643862dea0544afaf05"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/pair_common_support_contrasts.csv",
+    "bytes": 1394,
+    "sha256": "b3d32d19aeb4aaefea4965b7194513340764c8f455e025164240fb6f39016a11"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/pair_exposure_variation.csv",
+    "bytes": 726,
+    "sha256": "d4c6442ce376b9cc15b137f83af5d66b16c335370bee8876b6d9815a59572f9f"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_all_coefficients.csv",
+    "bytes": 28275,
+    "sha256": "893e189f7d1ba1c288978b2102a57f2e72c2a948c7163640accc5f27a2277762"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_comparisons.py",
+    "bytes": 4896,
+    "sha256": "b8d1296fed7dad34af5036207f66aefe9bed467d26c1a6d27f85c3267754598f"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_convergence.csv",
+    "bytes": 4187,
+    "sha256": "56fec06a3e9d70ec448b67af94cc5df71c099feb28bbc919163762701a433e0c"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_matched_support.csv",
+    "bytes": 4205,
+    "sha256": "d20d6cae44cf9e0ba2a9ff4adcd7f49d726ad09da985b8b264daaefbed690a44"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_models.csv",
+    "bytes": 8212,
+    "sha256": "4cf56a765678ee5bfbc0191c2d040ee7f399ea9b291877ce1ea3bdff8d0a4323"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/paired_panel.csv.gz",
+    "bytes": 9720743,
+    "sha256": "0017041a7c6d85563f938171dea08702c80da15470f499c26cd4e613f1dc985b"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/RESEARCH_NOTE.txt",
+    "bytes": 15236,
+    "sha256": "c58b8884aa09a225cc07100742c6825678e71c3b33897bcc3a1d56fd6e28007f"
+  },
+  {
+    "path": "analisis_municipal/curiosity_causal_20261127/SOURCE_AUDIT.txt",
+    "bytes": 7274,
+    "sha256": "bfe1f31cfcdc91060e21df76c2192a068ff42f33cae6a6a170ecfd6d6a1a9561"
+  },
+  {
+    "path": "analisis_municipal/panel_municipal.csv.gz",
+    "bytes": 3102716,
+    "sha256": "14eae9b3c70b158810e338d8f08cf1d055fc9885a2c68144fbe4bcb6cdf00cff"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_all_coefficients.csv",
+    "bytes": 19272,
+    "sha256": "9e0e74e740b0b20fc8c795de7ff9ea1050f266572108f5ba496016069283c96c"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_checks.py",
+    "bytes": 4729,
+    "sha256": "7d6d14fea1b6a9151d4334ca4cc665510df01f9671f64acf22f29a10fac240e0"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_convergence.csv",
+    "bytes": 2070,
+    "sha256": "51a87b60e7e27a387e9a8832771fdbd8da0365fd32429f2a78b31b6fd6dd6b68"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_influence_convergence.csv",
+    "bytes": 19265,
+    "sha256": "0cd04371c92b9c77fffa412fb937a8422bced7e01ea6ad07907c3d426fae6ac2"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_main.csv",
+    "bytes": 4198,
+    "sha256": "255b3a073989bd5257221f5f57ea6956b894cb12c993ef730ef971f242b95bb5"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_main.py",
+    "bytes": 3968,
+    "sha256": "a49129b1d0281c3c76748882e6f3ccf12df897e11154599326f5a551e5b3a7d1"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_matched_baseline.csv",
+    "bytes": 554,
+    "sha256": "a8ca6364c3495e14c915f09cfb10901d501ff20727f797e08428b78761a6dfd7"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_panel.py",
+    "bytes": 4306,
+    "sha256": "1620ac9ed74af0c15e516881b522dd7e35fc5c94e6155f7eccba0c0c029c9f56"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_panel_2011_2025.csv.gz",
+    "bytes": 9800609,
+    "sha256": "8f21aa375af820686042608e4a27efe093cde14086db874b3868aa0a84a15986"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_panel_audit.json",
+    "bytes": 481,
+    "sha256": "098056ad71d93318a6e90de061b8d04383800261cd1aa3ef8b233a046c3cbe59"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_recording.csv",
+    "bytes": 5364,
+    "sha256": "65e48bfa4d3696e965a294daa6c4ea3e6dc98717c56e01132c341e5003f14fc5"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_recording_convergence.csv",
+    "bytes": 2680,
+    "sha256": "0543c23f307b7adb72aef5663b6f4a1c02a942c73fdea70b0a7d3161bcf436f7"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_spatial.csv",
+    "bytes": 6269,
+    "sha256": "c8196c08328e11402bf20a54f52cef32d0f43d2ba42d8e5adef57aa1e3f3dc19"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_spatial_convergence.csv",
+    "bytes": 2653,
+    "sha256": "580ce0ffda1a30ae13a34b2806d6fec35da8575394148bc95820f214aa33e4a9"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_spatial_HAC.csv",
+    "bytes": 1402,
+    "sha256": "9e477db45d6c05d2edcce726d2a024b9f27bf5e9268d5be2ffbe2ef60ef237eb"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/aligned_state_influence.csv",
+    "bytes": 27796,
+    "sha256": "ef1a044f45f99e1fad8c096c016970b44559156644327f830dae6c94fdafd2c9"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/analysis_plan.json",
+    "bytes": 2297,
+    "sha256": "c4a794188f3577749f5e405db13d25ed53f6fa01596a01d7c7c688f53425206f"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/common.py",
+    "bytes": 1352,
+    "sha256": "210b06dea9155f57290b25491299a040034c2ffb514fbc11251f9b91580c1c93"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/denue2016_audit.json",
+    "bytes": 1038,
+    "sha256": "319181076213f325d9c4494d7cac2e9c8277cdb6590e704d464f17b1ee254b2e"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/denue2016_mill_points.csv.gz",
+    "bytes": 11346,
+    "sha256": "643704e240c9d6ef28be80d81eb98c279d706eaaf7f4bf1027804d9a359e759c"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/denue2016_municipal.csv",
+    "bytes": 160389,
+    "sha256": "6008e5e79708a3c51a1acbe968b938148f423289438aea971a6b7342fa98e046"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/descriptives.csv",
+    "bytes": 1857,
+    "sha256": "ab871df85fde2074a414ee15d27c2bcb529e299e61ee2bcfd07baefb49b155f9"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/extract_logging_nonfire.py",
+    "bytes": 6867,
+    "sha256": "b6e9706ec4febdaa84fafbbb2e5696b5a2d06f30feed3bea757c2298526cc87f"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/final_audit.json",
+    "bytes": 2741,
+    "sha256": "9f566f4c8faf95e3354634751eb1f8a004749c3d94c129e25937736e02160d4c"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/finalize.py",
+    "bytes": 3191,
+    "sha256": "8ce8c361c8d20bb2c48fff7546058722b8229cf81e345688806780bfa5e7875a"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/followup_log.json",
+    "bytes": 1438,
+    "sha256": "f88752c4d0fff049feccf5b1dee9cc3e38b713d80ce11fdaea3bb898efd7e400"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/full_inference_register.csv",
+    "bytes": 44258,
+    "sha256": "4aa3e999ce1834b3a6e291eaf931ea064cf9b5140a72186e5b44a423de021aa0"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/logging_nonfire_2001_2025.csv.gz",
+    "bytes": 2148291,
+    "sha256": "2c54070699321e8cdf35e08c208f992b5ca447b0019f6ea2c05baeb552ede175"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/logging_nonfire_audit.json",
+    "bytes": 448,
+    "sha256": "53091117d6914865a31c321061c0eb6437af26393c898a670b05312b2e81cce3"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/prepare_denue.py",
+    "bytes": 3863,
+    "sha256": "8bdbce16f8980559139b34fd9b785edbc709dc4308b72cf6da011d1a435d53be"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/processing_context.csv",
+    "bytes": 3573,
+    "sha256": "9533001b910be697eb10d834b3f1f12084337111ed238548c271902fb9ecba27"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/processing_convergence.csv",
+    "bytes": 1500,
+    "sha256": "36263ce1de23bcdd5c1bcfdb2bfa35d0ae9f5185d43ca4f80fb7f521c38ab7a5"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/processing_group_coefficients.csv",
+    "bytes": 2376,
+    "sha256": "b69e38b3d4e2de095970ddcfd9d69d2359a28ae2107756d9251fb3f818da67b1"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/processing_profiles.csv",
+    "bytes": 684,
+    "sha256": "77f32ae09ccf15f65b1995fca5aae12a97ef5a041f0e452f789ca506971e8b08"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/reverse_logging.csv",
+    "bytes": 5731,
+    "sha256": "e6c3b7e02812f83e70cfee202a3698fd27c07efd9c31fa0d6898d0b4e032a7c1"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/reverse_logging.py",
+    "bytes": 1165,
+    "sha256": "d8efde8bd14509dbd82ac27ed40a330638d683973a015f2ac31df33f4d2033b8"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/reverse_logging_convergence.csv",
+    "bytes": 1693,
+    "sha256": "90957fbe3f38dcc00725809e35f237c19ddc07932d357e872cc366fc4088fbeb"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/run_aligned.py",
+    "bytes": 984,
+    "sha256": "461c4a9e7bba8b7aacf246fcc79a04237338c7568bfa6c652ebda39d738f1f23"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/shape_and_contrasts.csv",
+    "bytes": 5767,
+    "sha256": "1e546e7126e48da6988065aef36c0fa77a63d1476d61caa71699ea2d119f6445"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/shape_contrasts.py",
+    "bytes": 3887,
+    "sha256": "d10a2e8db0c2119545cb0795cdee8a7b3889ca094278d6b6564dec02906d7857"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/shape_convergence.csv",
+    "bytes": 2123,
+    "sha256": "5c9a3abe2761628e2ebdb9e4616b3ac8b09a391e0b5ec45044d9713010fc1b67"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/temporal.py",
+    "bytes": 1830,
+    "sha256": "e5917bdaabf3e071704565b39817f7dd8f1c424b87f82649665b780f3b8fab5a"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/temporal_convergence.csv",
+    "bytes": 3242,
+    "sha256": "38505ad2a0e9893a26e5aca5fa202fa8c4665c91cd3d367dbe91f688c2fd8903"
+  },
+  {
+    "path": "analisis_municipal/quinta_fase_articulo/temporal_models.csv",
+    "bytes": 6627,
+    "sha256": "7ddc60562cd1974cec440d3f2337b8205f227dc4933fa483541e0990f49725c3"
+  },
+  {
+    "path": "analisis_municipal/segunda_fase/auditoria_geografia.csv",
+    "bytes": 349416,
+    "sha256": "d7f9ea59debfb2c61dcf971d73cf0ce5db9a4b60d047a219227551d524bc891a"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/adyacencia_queen.npz",
+    "bytes": 26738,
+    "sha256": "37994a40fe96595551d3c38997aecc305acdd4b62edea984b8a30ba3106dd96f"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/bootstrap_temporal_espacial.csv",
+    "bytes": 7253,
+    "sha256": "ba8d35d4b981f37e429714f9adcb54e5143ef4b7d6965c2388f47bdd7d261518"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/motores_bootstrap.csv",
+    "bytes": 2580,
+    "sha256": "27caf063fae758cf30823a1119b39fd59fcddefb1339d8df112544e4a23ee409"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/motores_modelos.csv",
+    "bytes": 19719,
+    "sha256": "270f5cec0ff0762418c470cc21472815c2c79e536e51c218184e551b8057ce87"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/panel_motores_2010_2025.csv.gz",
+    "bytes": 7802969,
+    "sha256": "65b67efb07e82d36bc6c89e6f548b3bd3dc47d38c8eb2afe9dd9a74a7db0aef9"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/panel_temporal_espacial_2010_2025.csv.gz",
+    "bytes": 5424236,
+    "sha256": "2398a3d1376d9eb4c07b7f39f35d17b85e54cbf81512aaa9c966e35bf5c79997"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/resultados_temporales_espaciales.csv",
+    "bytes": 28837,
+    "sha256": "41e5b5e5a27ad79cb870e832988d83bb2d70668c9579df6ac54105084a6384a8"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/soporte_geografico.csv",
+    "bytes": 67137,
+    "sha256": "d24fc403cc57c068eb8bbb081546715e0d311ad7165cdb93941bebd8769cdcf8"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/validacion_fuentes_bootstrap.csv",
+    "bytes": 409,
+    "sha256": "e7e62516239e055436a14a38881e2f27bda0f83fa035c4d56d7653874b9ed3da"
+  },
+  {
+    "path": "analisis_municipal/tercera_fase_publica/validacion_fuentes_crimen.csv",
+    "bytes": 4327,
+    "sha256": "bbc9d7269bd22a74e5b59a09eaa3c3d9044fdf0e2cd36fc37685976b7479f1e4"
+  },
+  {
+    "path": "working_paper/cultivation_check_estimates.csv",
+    "bytes": 3215,
+    "sha256": "c1f5f7fcddcfef513de1333306a1c3ff6a6ad4edc949775a5ad276166b080872"
+  },
+  {
+    "path": "working_paper/figures/final_chart_estimates.csv",
+    "bytes": 4037,
+    "sha256": "70593101320614495f425ad080e561608f3c248dab424a5db885542486896094"
+  },
+  {
+    "path": "working_paper/figures/final_chart_metadata.json",
+    "bytes": 239,
+    "sha256": "f6dac37853871e403426f0ad5fe95c37ef9acec858f8e3ba03dbf396f93d3639"
+  },
+  {
+    "path": "working_paper/paper_assets_final.json",
+    "bytes": 46887,
+    "sha256": "54037cf7181cb15c7dcdebc24b91a080ec70db89fad4a8e1f537a794ac239df4"
+  },
+  {
+    "path": "working_paper/references.json",
+    "bytes": 10386,
+    "sha256": "d0a062ca1a650a73f52a96fdda22ac15ca0e0449c181bc7b80b70bc083e22a5c"
+  }
+]

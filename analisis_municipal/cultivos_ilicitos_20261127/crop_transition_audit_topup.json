@@ -1,0 +1,8 @@
+{
+  "expected_municipalities": 95,
+  "expected_rows": 1235,
+  "observed_rows": 1235,
+  "failures": 0,
+  "retrieval": "Crop-positive-outcome support needed for municipality-FE PPML, not a population incidence sample",
+  "definition": "Explicit mapped forest-to-annual/perennial/pasture/urban transitions; masks are not interpreted as complete forest-loss/gain matrices and crop identity is unobserved."
+}

@@ -1,0 +1,5 @@
+﻿Outcome and model,N,Municip.,Deaths,LP zeros,Max score
+All homicide baseline,"17,480","2,185","254,184",0,1.4e-15
+All homicide trends,"17,032","2,185","254,184",448,4.5e-15
+Firearm baseline,"16,328","2,041","177,450",0,2.5e-16
+Firearm trends,"15,803","2,041","177,450",525,3.3e-14

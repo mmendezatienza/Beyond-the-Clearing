@@ -1,0 +1,3 @@
+Table A1 Sources and analytical use
+
+Sources: Hansen et al. (2013), Tyukavina et al. (2022), Sims et al. (2025), INEGI (2026), SESNSP (2026), INEGI (2016), and CONAPO (2024). Public-layer versions refer to the files actually analyzed.

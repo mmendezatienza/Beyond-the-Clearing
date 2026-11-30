@@ -1,0 +1,5 @@
+﻿Violence predictor,Recent local,Recent neighbor,Full local,Full neighbor
+All homicide,0.20% (0.910),3.08% (0.539),-0.16% (0.927),2.29% (0.504)
+All homicide + trends,0.07% (0.966),0.23% (0.958),-1.06% (0.488),3.18% (0.360)
+Firearm,0.82% (0.693),7.00% (0.355),0.72% (0.734),3.20% (0.441)
+Firearm + trends,0.52% (0.830),2.29% (0.651),-0.20% (0.890),4.22% (0.256)

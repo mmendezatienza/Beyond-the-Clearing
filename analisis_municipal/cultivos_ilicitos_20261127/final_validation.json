@@ -1,0 +1,126 @@
+{
+  "paper_files": [
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\Beyond_the_Clearing.docx",
+      "sha256": "1c0ffbb229abd812752f4d50ad14853881022d303a3eb08a1e9bee81a3b6330d",
+      "unchanged": true
+    },
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\Beyond_the_Clearing.pdf",
+      "sha256": "a092948255662d73ea4afd8a6c3be43cf0e951cd65ecafc12ce3577de8d46cbc",
+      "unchanged": true
+    },
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\manuscript.md",
+      "sha256": "bb45139e90bcbfb80593b1219ed3ef0d0176ff789cde8825c472067b68aec121",
+      "unchanged": true
+    },
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\references.json",
+      "sha256": "76c3e88f02161d613d7b7d43679104650109c5d215e3c1328a79fab32a78acda",
+      "unchanged": true
+    },
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\paper_assets_final.json",
+      "sha256": "78e8a828ae1425857ea478a2858c836adf02f745f5fb40c1aad432bbc440bc8c",
+      "unchanged": true
+    },
+    {
+      "path": "[PROJECT_ROOT]\\working_paper\\replication_focused_estimation.zip",
+      "sha256": "fabb190e63c56c7df19e85032240ee4ca5b12420ae491059598c3d480959d75f",
+      "unchanged": true
+    }
+  ],
+  "paper_unchanged": true,
+  "post2022_not_zero_imputed": true,
+  "panel_keys_unique": true,
+  "accepted_model_score_checks": [
+    {
+      "file": "aggregate_convergence.csv",
+      "accepted_fits": 8,
+      "maximum_score": 1.6469358810259705e-12
+    },
+    {
+      "file": "crop_model_convergence.csv",
+      "accepted_fits": 41,
+      "maximum_score": 1.7395275032153207e-11
+    },
+    {
+      "file": "violence_history_convergence.csv",
+      "accepted_fits": 16,
+      "maximum_score": 7.766484040923144e-15
+    },
+    {
+      "file": "official_crop_convergence.csv",
+      "accepted_fits": 12,
+      "maximum_score": 2.3458494994001663e-12
+    },
+    {
+      "file": "official_history_convergence.csv",
+      "accepted_fits": 8,
+      "maximum_score": 1.8200206498166244e-14
+    },
+    {
+      "file": "official_spatial_convergence.csv",
+      "accepted_fits": 3,
+      "maximum_score": 2.343430180205291e-13
+    },
+    {
+      "file": "mapped_conversion_convergence.csv",
+      "accepted_fits": 24,
+      "maximum_score": 1.99268923348445e-12
+    },
+    {
+      "file": "official_reverse_convergence.csv",
+      "accepted_fits": 6,
+      "maximum_score": 6.025370745060296e-13
+    }
+  ],
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "statsmodels": "0.15.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "python": "3.12.10",
+  "numerical_validation": [
+    {
+      "trend": false,
+      "dense_GLM_coefficient_error": 5.995204332975845e-15,
+      "dense_WLS_coefficient_error": 8.992806499463768e-15,
+      "diagnostics": {
+        "initial_n": 360,
+        "separated_n": 0,
+        "lp_separated_zeros": 0,
+        "iterations": 5,
+        "structural_score": 3.163112010300836e-15,
+        "effect_score": 9.945734805730094e-14,
+        "trend_score": 0.0,
+        "loglik_without_constant": 222.07201806634225,
+        "min_mu": 0.5278092135695749,
+        "max_mu": 9.556072567664586
+      }
+    },
+    {
+      "trend": true,
+      "dense_GLM_coefficient_error": 4.7128967395337895e-14,
+      "dense_WLS_coefficient_error": 7.771561172376096e-16,
+      "diagnostics": {
+        "initial_n": 360,
+        "separated_n": 0,
+        "lp_separated_zeros": 0,
+        "iterations": 5,
+        "structural_score": 2.2221258193112117e-14,
+        "effect_score": 1.0390443430790112e-13,
+        "trend_score": 1.300389793219485e-13,
+        "loglik_without_constant": 222.8521667642895,
+        "min_mu": 0.5317578165698121,
+        "max_mu": 9.798796650910019
+      }
+    }
+  ],
+  "inference": "State-cluster covariance and restricted state-level Rademacher sign scores; these are not treatment-assignment randomization tests.",
+  "caveat": "Score p values and conventional cluster intervals can disagree with concentrated state information. Failed fits are retained separately and never interpreted as null effects."
+}

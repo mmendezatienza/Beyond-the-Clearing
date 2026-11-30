@@ -1,0 +1,8 @@
+[
+  {
+    "model": "comparator_trends",
+    "outcome": "cocaine_kg",
+    "error": "RuntimeError('PPML convergence failed: comparator_trends cocaine_kg')",
+    "traceback": "Traceback (most recent call last):\n  File \"[PROJECT_ROOT]\\analisis_municipal\\cultivos_ilicitos_20261127\\run_crop_models.py\", line 11, in pp\n    f,r=record_ppml(s,y,xs,label,targets,trend=trend,family=family)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"[PROJECT_ROOT]\\analisis_municipal\\cultivos_ilicitos_20261127\\common.py\", line 19, in record_ppml\n    f=fit(d,y,xs,label,trend=trend,offset=offset,check_lp=True)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"[PROJECT_ROOT]\\analisis_municipal\\cultivos_ilicitos_20261127\\estimator.py\", line 223, in fit\n    raise RuntimeError(f'PPML convergence failed: {model} {y}')\nRuntimeError: PPML convergence failed: comparator_trends cocaine_kg\n"
+  }
+]

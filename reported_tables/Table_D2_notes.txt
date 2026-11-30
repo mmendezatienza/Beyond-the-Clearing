@@ -1,0 +1,3 @@
+Table D2 Logging-setting loss under recording restrictions
+
+Percent associations per +0.01 pp. Shared-support comparisons use 1,441 municipalities for homicide and 1,169 for firearm homicide. Direct unpaired-minus-located score p=0.850 and 0.326. Coverage restrictions require at least 20 eligible homicides: ≥80% retains 337 municipalities and ≥90% retains 188. The 90%-coverage trend models have 2.82 and 2.45 effective states. No comparison passes BH at 5% in the 16-contrast recording family.

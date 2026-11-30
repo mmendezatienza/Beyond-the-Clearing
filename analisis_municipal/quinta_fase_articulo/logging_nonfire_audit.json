@@ -1,0 +1,9 @@
+{
+  "loss_max_error_ha": 1.1368683772161603e-13,
+  "logging_max_error_ha": 0.0,
+  "fire_max_error_ha": 4.547473508864641e-13,
+  "logging_loss_ha": 72248.3933506931,
+  "logging_nonfire_ha": 61253.45849638745,
+  "logging_fire_ha": 10994.934854305666,
+  "description": "Gross tree-cover loss in retrospective logging-setting cells, baseline canopy >=30%, fixed municipal geography; non-fire excludes the existing annual GLAD fire footprint."
+}

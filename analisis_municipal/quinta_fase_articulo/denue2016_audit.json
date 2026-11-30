@@ -1,0 +1,30 @@
+{
+  "source_edition": "January 2016",
+  "records": 524717,
+  "directory_date_max": "2016-01-01 00:00:00",
+  "sawmill_records": 610,
+  "manufacturing_geographic_fallback": 0,
+  "sawmill_geographic_fallback": 0,
+  "unmapped_manufacturing": 0,
+  "unmapped_sawmills": 0,
+  "ambiguous_point_matches": 0,
+  "municipalities_with_mills": 194,
+  "classes": [
+    {
+      "codigo_act": "321111",
+      "nombre_act": "Aserraderos integrados",
+      "establishments": 49
+    },
+    {
+      "codigo_act": "321112",
+      "nombre_act": "Aserrado de tablas y tablones",
+      "establishments": 540
+    },
+    {
+      "codigo_act": "321113",
+      "nombre_act": "Tratamiento de la madera y fabricación de postes y durmientes",
+      "establishments": 21
+    }
+  ],
+  "definition": "SCIAN 2013 group 3211: sawmilling and wood preservation. Municipal assignment uses fixed 2025 polygons; historical code is fallback when point assignment fails. Directory absence does not establish absence of informal or mobile operations."
+}

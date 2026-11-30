@@ -1,0 +1,3 @@
+Table B3 Prior violence and subsequent logging-setting non-fire loss
+
+Percent associations (score p) per +10 prior deaths per 100,000. Recent=2018–2025; full=2011–2025. Outcome is subsequent lost hectares, land-area offset, municipal and state-year effects, and log population. Recent models retain 599 municipalities, full models 652, because zero-loss groups provide no PPML outcome support. Aggregate non-fire reverse models are also imprecise: full-window local/neighbor score p=0.959/0.366 for homicide and 0.677/0.362 for firearm homicide.

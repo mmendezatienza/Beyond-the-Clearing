@@ -1,0 +1,48 @@
+{
+  "municipalities": 2456,
+  "municipality_years": 19648,
+  "years": [
+    2018,
+    2025
+  ],
+  "projection": "EPSG:6372",
+  "drawing_path_simplification_metres": 300,
+  "classification": "Original sample quantile cuts with tied zero-loss cuts merged",
+  "missing_municipalities": 22,
+  "panels": [
+    {
+      "variable": "loss",
+      "cut_points": [
+        0.0,
+        0.003239894819435961,
+        0.047623978789496486,
+        0.20696873014509026,
+        2.3080398377991633
+      ],
+      "colors": [
+        "#e5f1eb",
+        "#a9cfbf",
+        "#559d87",
+        "#165c4b"
+      ]
+    },
+    {
+      "variable": "rate",
+      "cut_points": [
+        0.0,
+        3.989839209479858,
+        8.964857757590247,
+        15.642067581964621,
+        29.451363177381353,
+        903.7022641142746
+      ],
+      "colors": [
+        "#fff0d9",
+        "#f0c597",
+        "#dc945f",
+        "#b45e3d",
+        "#713326"
+      ]
+    }
+  ]
+}

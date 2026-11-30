@@ -1,0 +1,1910 @@
+clave_ent,cvemunicipio,municipio,entidad,cvegeo,nomgeo,name_similarity,numeric_valid
+1.0,1001.0,Aguascalientes,Aguascalientes,01001,Aguascalientes,1.0,True
+1.0,1002.0,Asientos,Aguascalientes,01002,Asientos,1.0,True
+1.0,1003.0,Calvillo,Aguascalientes,01003,Calvillo,1.0,True
+1.0,1004.0,Cosío,Aguascalientes,01004,Cosío,1.0,True
+1.0,1005.0,Jesús María,Aguascalientes,01005,Jesús María,1.0,True
+1.0,1006.0,Pabellón de Arteaga,Aguascalientes,01006,Pabellón de Arteaga,1.0,True
+1.0,1007.0,Rincón de Romos,Aguascalientes,01007,Rincón de Romos,1.0,True
+1.0,1008.0,San José de Gracia,Aguascalientes,01008,San José de Gracia,1.0,True
+1.0,1009.0,Tepezalá,Aguascalientes,01009,Tepezalá,1.0,True
+1.0,1010.0,El Llano,Aguascalientes,01010,El Llano,1.0,True
+1.0,1011.0,San Francisco de los Romo,Aguascalientes,01011,San Francisco de los Romo,1.0,True
+2.0,2001.0,Ensenada,Baja California,02001,Ensenada,1.0,True
+2.0,2002.0,Mexicali,Baja California,02002,Mexicali,1.0,True
+2.0,2003.0,Tecate,Baja California,02003,Tecate,1.0,True
+2.0,2004.0,Tijuana,Baja California,02004,Tijuana,1.0,True
+2.0,2005.0,Playas de Rosarito,Baja California,02005,Playas de Rosarito,1.0,True
+2.0,2006.0,San Quintín,Baja California,02006,San Quintín,1.0,True
+3.0,3001.0,Comondú,Baja California Sur,03001,Comondú,1.0,True
+3.0,3002.0,Mulegé,Baja California Sur,03002,Mulegé,1.0,True
+3.0,3003.0,La Paz,Baja California Sur,03003,La Paz,1.0,True
+3.0,3008.0,Los Cabos,Baja California Sur,03008,Los Cabos,1.0,True
+3.0,3009.0,Loreto,Baja California Sur,03009,Loreto,1.0,True
+4.0,4002.0,Campeche,Campeche,04002,Campeche,1.0,True
+4.0,4003.0,Carmen,Campeche,04003,Carmen,1.0,True
+4.0,4004.0,Champotón,Campeche,04004,Champotón,1.0,True
+4.0,4006.0,Hopelchén,Campeche,04006,Hopelchén,1.0,True
+4.0,4007.0,Palizada,Campeche,04007,Palizada,1.0,True
+4.0,4008.0,Tenabo,Campeche,04008,Tenabo,1.0,True
+4.0,4009.0,Escárcega,Campeche,04009,Escárcega,1.0,True
+4.0,4010.0,Calakmul,Campeche,04010,Calakmul,1.0,True
+4.0,4011.0,Candelaria,Campeche,04011,Candelaria,1.0,True
+5.0,5002.0,Acuña,Coahuila de Zaragoza,05002,Acuña,1.0,True
+5.0,5003.0,Allende,Coahuila de Zaragoza,05003,Allende,1.0,True
+5.0,5004.0,Arteaga,Coahuila de Zaragoza,05004,Arteaga,1.0,True
+5.0,5005.0,Candela,Coahuila de Zaragoza,05005,Candela,1.0,True
+5.0,5006.0,Castaños,Coahuila de Zaragoza,05006,Castaños,1.0,True
+5.0,5007.0,Cuatro Ciénegas,Coahuila de Zaragoza,05007,Cuatro Ciénegas,1.0,True
+5.0,5008.0,Escobedo,Coahuila de Zaragoza,05008,Escobedo,1.0,True
+5.0,5009.0,Francisco I. Madero,Coahuila de Zaragoza,05009,Francisco I. Madero,1.0,True
+5.0,5010.0,Frontera,Coahuila de Zaragoza,05010,Frontera,1.0,True
+5.0,5011.0,General Cepeda,Coahuila de Zaragoza,05011,General Cepeda,1.0,True
+5.0,5012.0,Guerrero,Coahuila de Zaragoza,05012,Guerrero,1.0,True
+5.0,5013.0,Hidalgo,Coahuila de Zaragoza,05013,Hidalgo,1.0,True
+5.0,5014.0,Jiménez,Coahuila de Zaragoza,05014,Jiménez,1.0,True
+5.0,5017.0,Matamoros,Coahuila de Zaragoza,05017,Matamoros,1.0,True
+5.0,5018.0,Monclova,Coahuila de Zaragoza,05018,Monclova,1.0,True
+5.0,5019.0,Morelos,Coahuila de Zaragoza,05019,Morelos,1.0,True
+5.0,5020.0,Múzquiz,Coahuila de Zaragoza,05020,Múzquiz,1.0,True
+5.0,5022.0,Nava,Coahuila de Zaragoza,05022,Nava,1.0,True
+5.0,5023.0,Ocampo,Coahuila de Zaragoza,05023,Ocampo,1.0,True
+5.0,5024.0,Parras,Coahuila de Zaragoza,05024,Parras,1.0,True
+5.0,5025.0,Piedras Negras,Coahuila de Zaragoza,05025,Piedras Negras,1.0,True
+5.0,5026.0,Progreso,Coahuila de Zaragoza,05026,Progreso,1.0,True
+5.0,5027.0,Ramos Arizpe,Coahuila de Zaragoza,05027,Ramos Arizpe,1.0,True
+5.0,5028.0,Sabinas,Coahuila de Zaragoza,05028,Sabinas,1.0,True
+5.0,5029.0,Sacramento,Coahuila de Zaragoza,05029,Sacramento,1.0,True
+5.0,5030.0,Saltillo,Coahuila de Zaragoza,05030,Saltillo,1.0,True
+5.0,5032.0,San Juan de Sabinas,Coahuila de Zaragoza,05032,San Juan de Sabinas,1.0,True
+5.0,5033.0,San Pedro,Coahuila de Zaragoza,05033,San Pedro,1.0,True
+5.0,5034.0,Sierra Mojada,Coahuila de Zaragoza,05034,Sierra Mojada,1.0,True
+5.0,5035.0,Torreón,Coahuila de Zaragoza,05035,Torreón,1.0,True
+5.0,5037.0,Villa Unión,Coahuila de Zaragoza,05037,Villa Unión,1.0,True
+5.0,5038.0,Zaragoza,Coahuila de Zaragoza,05038,Zaragoza,1.0,True
+6.0,6001.0,Armería,Colima,06001,Armería,1.0,True
+6.0,6002.0,Colima,Colima,06002,Colima,1.0,True
+6.0,6003.0,Comala,Colima,06003,Comala,1.0,True
+6.0,6004.0,Coquimatlán,Colima,06004,Coquimatlán,1.0,True
+6.0,6005.0,Cuauhtémoc,Colima,06005,Cuauhtémoc,1.0,True
+6.0,6006.0,Ixtlahuacán,Colima,06006,Ixtlahuacán,1.0,True
+6.0,6007.0,Manzanillo,Colima,06007,Manzanillo,1.0,True
+6.0,6008.0,Minatitlán,Colima,06008,Minatitlán,1.0,True
+6.0,6009.0,Tecomán,Colima,06009,Tecomán,1.0,True
+6.0,6010.0,Villa de Álvarez,Colima,06010,Villa de Álvarez,1.0,True
+7.0,7001.0,Acacoyagua,Chiapas,07001,Acacoyagua,1.0,True
+7.0,7002.0,Acala,Chiapas,07002,Acala,1.0,True
+7.0,7003.0,Acapetahua,Chiapas,07003,Acapetahua,1.0,True
+7.0,7004.0,Altamirano,Chiapas,07004,Altamirano,1.0,True
+7.0,7005.0,Amatán,Chiapas,07005,Amatán,1.0,True
+7.0,7006.0,Amatenango de la Frontera,Chiapas,07006,Amatenango de la Frontera,1.0,True
+7.0,7007.0,Amatenango del Valle,Chiapas,07007,Amatenango del Valle,1.0,True
+7.0,7008.0,Ángel Albino Corzo,Chiapas,07008,Ángel Albino Corzo,1.0,True
+7.0,7009.0,Arriaga,Chiapas,07009,Arriaga,1.0,True
+7.0,7011.0,Bella Vista,Chiapas,07011,Bella Vista,1.0,True
+7.0,7012.0,Berriozábal,Chiapas,07012,Berriozábal,1.0,True
+7.0,7013.0,Bochil,Chiapas,07013,Bochil,1.0,True
+7.0,7014.0,El Bosque,Chiapas,07014,El Bosque,1.0,True
+7.0,7015.0,Cacahoatán,Chiapas,07015,Cacahoatán,1.0,True
+7.0,7017.0,Cintalapa,Chiapas,07017,Cintalapa de Figueroa,0.6428571428571429,True
+7.0,7019.0,Comitán de Domínguez,Chiapas,07019,Comitán de Domínguez,1.0,True
+7.0,7020.0,La Concordia,Chiapas,07020,La Concordia,1.0,True
+7.0,7021.0,Copainalá,Chiapas,07021,Copainalá,1.0,True
+7.0,7022.0,Chalchihuitán,Chiapas,07022,Chalchihuitán,1.0,True
+7.0,7023.0,Chamula,Chiapas,07023,Chamula,1.0,True
+7.0,7024.0,Chanal,Chiapas,07024,Chanal,1.0,True
+7.0,7026.0,Chenalhó,Chiapas,07026,Chenalhó,1.0,True
+7.0,7027.0,Chiapa de Corzo,Chiapas,07027,Chiapa de Corzo,1.0,True
+7.0,7029.0,Chicoasén,Chiapas,07029,Chicoasén,1.0,True
+7.0,7031.0,Chilón,Chiapas,07031,Chilón,1.0,True
+7.0,7033.0,Francisco León,Chiapas,07033,Francisco León,1.0,True
+7.0,7034.0,Frontera Comalapa,Chiapas,07034,Frontera Comalapa,1.0,True
+7.0,7035.0,Frontera Hidalgo,Chiapas,07035,Frontera Hidalgo,1.0,True
+7.0,7037.0,Huehuetán,Chiapas,07037,Huehuetán,1.0,True
+7.0,7039.0,Huitiupán,Chiapas,07039,Huitiupán,1.0,True
+7.0,7040.0,Huixtla,Chiapas,07040,Huixtla,1.0,True
+7.0,7042.0,Ixhuatán,Chiapas,07042,Ixhuatán,1.0,True
+7.0,7044.0,Ixtapa,Chiapas,07044,Ixtapa,1.0,True
+7.0,7046.0,Jiquipilas,Chiapas,07046,Jiquipilas,1.0,True
+7.0,7047.0,Jitotol,Chiapas,07047,Jitotol,1.0,True
+7.0,7049.0,Larráinzar,Chiapas,07049,Larráinzar,1.0,True
+7.0,7050.0,La Libertad,Chiapas,07050,La Libertad,1.0,True
+7.0,7051.0,Mapastepec,Chiapas,07051,Mapastepec,1.0,True
+7.0,7052.0,Las Margaritas,Chiapas,07052,Las Margaritas,1.0,True
+7.0,7053.0,Mazapa de Madero,Chiapas,07053,Mazapa de Madero,1.0,True
+7.0,7054.0,Mazatán,Chiapas,07054,Mazatán,1.0,True
+7.0,7057.0,Motozintla,Chiapas,07057,Motozintla,1.0,True
+7.0,7058.0,Nicolás Ruíz,Chiapas,07058,Nicolás Ruíz,1.0,True
+7.0,7059.0,Ocosingo,Chiapas,07059,Ocosingo,1.0,True
+7.0,7060.0,Ocotepec,Chiapas,07060,Ocotepec,1.0,True
+7.0,7061.0,Ocozocoautla de Espinosa,Chiapas,07061,Ocozocoautla de Espinosa,1.0,True
+7.0,7062.0,Ostuacán,Chiapas,07062,Ostuacán,1.0,True
+7.0,7063.0,Osumacinta,Chiapas,07063,Osumacinta,1.0,True
+7.0,7064.0,Oxchuc,Chiapas,07064,Oxchuc,1.0,True
+7.0,7065.0,Palenque,Chiapas,07065,Palenque,1.0,True
+7.0,7066.0,Pantelhó,Chiapas,07066,Pantelhó,1.0,True
+7.0,7067.0,Pantepec,Chiapas,07067,Pantepec,1.0,True
+7.0,7068.0,Pichucalco,Chiapas,07068,Pichucalco,1.0,True
+7.0,7069.0,Pijijiapan,Chiapas,07069,Pijijiapan,1.0,True
+7.0,7071.0,Villa Comaltitlán,Chiapas,07071,Villa Comaltitlán,1.0,True
+7.0,7072.0,Pueblo Nuevo Solistahuacán,Chiapas,07072,Pueblo Nuevo Solistahuacán,1.0,True
+7.0,7073.0,Rayón,Chiapas,07073,Rayón,1.0,True
+7.0,7074.0,Reforma,Chiapas,07074,Reforma,1.0,True
+7.0,7077.0,Salto de Agua,Chiapas,07077,Salto de Agua,1.0,True
+7.0,7078.0,San Cristóbal de las Casas,Chiapas,07078,San Cristóbal de las Casas,1.0,True
+7.0,7079.0,San Fernando,Chiapas,07079,San Fernando,1.0,True
+7.0,7080.0,Siltepec,Chiapas,07080,Siltepec,1.0,True
+7.0,7081.0,Simojovel,Chiapas,07081,Simojovel,1.0,True
+7.0,7083.0,Socoltenango,Chiapas,07083,Socoltenango,1.0,True
+7.0,7084.0,Solosuchiapa,Chiapas,07084,Solosuchiapa,1.0,True
+7.0,7085.0,Soyaló,Chiapas,07085,Soyaló,1.0,True
+7.0,7087.0,Suchiate,Chiapas,07087,Suchiate,1.0,True
+7.0,7089.0,Tapachula,Chiapas,07089,Tapachula,1.0,True
+7.0,7090.0,Tapalapa,Chiapas,07090,Tapalapa,1.0,True
+7.0,7091.0,Tapilula,Chiapas,07091,Tapilula,1.0,True
+7.0,7092.0,Tecpatán,Chiapas,07092,Tecpatán,1.0,True
+7.0,7093.0,Tenejapa,Chiapas,07093,Tenejapa,1.0,True
+7.0,7094.0,Teopisca,Chiapas,07094,Teopisca,1.0,True
+7.0,7096.0,Tila,Chiapas,07096,Tila,1.0,True
+7.0,7097.0,Tonalá,Chiapas,07097,Tonalá,1.0,True
+7.0,7099.0,La Trinitaria,Chiapas,07099,La Trinitaria,1.0,True
+7.0,7100.0,Tumbalá,Chiapas,07100,Tumbalá,1.0,True
+7.0,7101.0,Tuxtla Gutiérrez,Chiapas,07101,Tuxtla Gutiérrez,1.0,True
+7.0,7102.0,Tuxtla Chico,Chiapas,07102,Tuxtla Chico,1.0,True
+7.0,7103.0,Tuzantán,Chiapas,07103,Tuzantán,1.0,True
+7.0,7106.0,Venustiano Carranza,Chiapas,07106,Venustiano Carranza,1.0,True
+7.0,7107.0,Villa Corzo,Chiapas,07107,Villa Corzo,1.0,True
+7.0,7108.0,Villaflores,Chiapas,07108,Villaflores,1.0,True
+7.0,7109.0,Yajalón,Chiapas,07109,Yajalón,1.0,True
+7.0,7114.0,Benemérito de las Américas,Chiapas,07114,Benemérito de las Américas,1.0,True
+8.0,8001.0,Ahumada,Chihuahua,08001,Ahumada,1.0,True
+8.0,8002.0,Aldama,Chihuahua,08002,Aldama,1.0,True
+8.0,8003.0,Allende,Chihuahua,08003,Allende,1.0,True
+8.0,8004.0,Aquiles Serdán,Chihuahua,08004,Aquiles Serdán,1.0,True
+8.0,8005.0,Ascensión,Chihuahua,08005,Ascensión,1.0,True
+8.0,8006.0,Bachíniva,Chihuahua,08006,Bachíniva,1.0,True
+8.0,8007.0,Balleza,Chihuahua,08007,Balleza,1.0,True
+8.0,8008.0,Batopilas de Manuel Gómez Morín,Chihuahua,08008,Batopilas de Manuel Gómez Morín,1.0,True
+8.0,8009.0,Bocoyna,Chihuahua,08009,Bocoyna,1.0,True
+8.0,8010.0,Buenaventura,Chihuahua,08010,Buenaventura,1.0,True
+8.0,8011.0,Camargo,Chihuahua,08011,Camargo,1.0,True
+8.0,8012.0,Carichí,Chihuahua,08012,Carichí,1.0,True
+8.0,8013.0,Casas Grandes,Chihuahua,08013,Casas Grandes,1.0,True
+8.0,8014.0,Coronado,Chihuahua,08014,Coronado,1.0,True
+8.0,8015.0,Coyame del Sotol,Chihuahua,08015,Coyame del Sotol,1.0,True
+8.0,8016.0,La Cruz,Chihuahua,08016,La Cruz,1.0,True
+8.0,8017.0,Cuauhtémoc,Chihuahua,08017,Cuauhtémoc,1.0,True
+8.0,8018.0,Cusihuiriachi,Chihuahua,08018,Cusihuiriachi,1.0,True
+8.0,8019.0,Chihuahua,Chihuahua,08019,Chihuahua,1.0,True
+8.0,8020.0,Chínipas,Chihuahua,08020,Chínipas,1.0,True
+8.0,8021.0,Delicias,Chihuahua,08021,Delicias,1.0,True
+8.0,8022.0,Dr. Belisario Domínguez,Chihuahua,08022,Dr. Belisario Domínguez,1.0,True
+8.0,8023.0,Galeana,Chihuahua,08023,Galeana,1.0,True
+8.0,8024.0,Santa Isabel,Chihuahua,08024,Santa Isabel,1.0,True
+8.0,8025.0,Gómez Farías,Chihuahua,08025,Gómez Farías,1.0,True
+8.0,8026.0,Gran Morelos,Chihuahua,08026,Gran Morelos,1.0,True
+8.0,8027.0,Guachochi,Chihuahua,08027,Guachochi,1.0,True
+8.0,8028.0,Guadalupe,Chihuahua,08028,Guadalupe,1.0,True
+8.0,8029.0,Guadalupe y Calvo,Chihuahua,08029,Guadalupe y Calvo,1.0,True
+8.0,8030.0,Guazapares,Chihuahua,08030,Guazapares,1.0,True
+8.0,8031.0,Guerrero,Chihuahua,08031,Guerrero,1.0,True
+8.0,8032.0,Hidalgo del Parral,Chihuahua,08032,Hidalgo del Parral,1.0,True
+8.0,8033.0,Huejotitán,Chihuahua,08033,Huejotitán,1.0,True
+8.0,8034.0,Ignacio Zaragoza,Chihuahua,08034,Ignacio Zaragoza,1.0,True
+8.0,8035.0,Janos,Chihuahua,08035,Janos,1.0,True
+8.0,8036.0,Jiménez,Chihuahua,08036,Jiménez,1.0,True
+8.0,8037.0,Juárez,Chihuahua,08037,Juárez,1.0,True
+8.0,8038.0,Julimes,Chihuahua,08038,Julimes,1.0,True
+8.0,8039.0,López,Chihuahua,08039,López,1.0,True
+8.0,8040.0,Madera,Chihuahua,08040,Madera,1.0,True
+8.0,8041.0,Maguarichi,Chihuahua,08041,Maguarichi,1.0,True
+8.0,8042.0,Manuel Benavides,Chihuahua,08042,Manuel Benavides,1.0,True
+8.0,8043.0,Matachí,Chihuahua,08043,Matachí,1.0,True
+8.0,8044.0,Matamoros,Chihuahua,08044,Matamoros,1.0,True
+8.0,8045.0,Meoqui,Chihuahua,08045,Meoqui,1.0,True
+8.0,8046.0,Morelos,Chihuahua,08046,Morelos,1.0,True
+8.0,8047.0,Moris,Chihuahua,08047,Moris,1.0,True
+8.0,8048.0,Namiquipa,Chihuahua,08048,Namiquipa,1.0,True
+8.0,8049.0,Nonoava,Chihuahua,08049,Nonoava,1.0,True
+8.0,8050.0,Nuevo Casas Grandes,Chihuahua,08050,Nuevo Casas Grandes,1.0,True
+8.0,8051.0,Ocampo,Chihuahua,08051,Ocampo,1.0,True
+8.0,8052.0,Ojinaga,Chihuahua,08052,Ojinaga,1.0,True
+8.0,8053.0,Praxedis G. Guerrero,Chihuahua,08053,Praxedis G. Guerrero,1.0,True
+8.0,8054.0,Riva Palacio,Chihuahua,08054,Riva Palacio,1.0,True
+8.0,8055.0,Rosales,Chihuahua,08055,Rosales,1.0,True
+8.0,8056.0,Rosario,Chihuahua,08056,Valle del Rosario,0.6363636363636364,True
+8.0,8057.0,San Francisco de Borja,Chihuahua,08057,San Francisco de Borja,1.0,True
+8.0,8058.0,San Francisco de Conchos,Chihuahua,08058,San Francisco de Conchos,1.0,True
+8.0,8059.0,San Francisco del Oro,Chihuahua,08059,San Francisco del Oro,1.0,True
+8.0,8060.0,Santa Bárbara,Chihuahua,08060,Santa Bárbara,1.0,True
+8.0,8061.0,Satevó,Chihuahua,08061,Satevó,1.0,True
+8.0,8062.0,Saucillo,Chihuahua,08062,Saucillo,1.0,True
+8.0,8063.0,Temósachic,Chihuahua,08063,Temósachic,1.0,True
+8.0,8064.0,El Tule,Chihuahua,08064,El Tule,1.0,True
+8.0,8065.0,Urique,Chihuahua,08065,Urique,1.0,True
+8.0,8066.0,Uruachi,Chihuahua,08066,Uruachi,1.0,True
+8.0,8067.0,Valle de Zaragoza,Chihuahua,08067,Valle de Zaragoza,1.0,True
+9.0,9002.0,Azcapotzalco,Ciudad de México,09002,Azcapotzalco,1.0,True
+9.0,9003.0,Coyoacán,Ciudad de México,09003,Coyoacán,1.0,True
+9.0,9004.0,Cuajimalpa de Morelos,Ciudad de México,09004,Cuajimalpa de Morelos,1.0,True
+9.0,9005.0,Gustavo A. Madero,Ciudad de México,09005,Gustavo A. Madero,1.0,True
+9.0,9006.0,Iztacalco,Ciudad de México,09006,Iztacalco,1.0,True
+9.0,9007.0,Iztapalapa,Ciudad de México,09007,Iztapalapa,1.0,True
+9.0,9008.0,La Magdalena Contreras,Ciudad de México,09008,La Magdalena Contreras,1.0,True
+9.0,9009.0,Milpa Alta,Ciudad de México,09009,Milpa Alta,1.0,True
+9.0,9010.0,Álvaro Obregón,Ciudad de México,09010,Álvaro Obregón,1.0,True
+9.0,9011.0,Tláhuac,Ciudad de México,09011,Tláhuac,1.0,True
+9.0,9012.0,Tlalpan,Ciudad de México,09012,Tlalpan,1.0,True
+9.0,9013.0,Xochimilco,Ciudad de México,09013,Xochimilco,1.0,True
+9.0,9014.0,Benito Juárez,Ciudad de México,09014,Benito Juárez,1.0,True
+9.0,9015.0,Cuauhtémoc,Ciudad de México,09015,Cuauhtémoc,1.0,True
+9.0,9016.0,Miguel Hidalgo,Ciudad de México,09016,Miguel Hidalgo,1.0,True
+9.0,9017.0,Venustiano Carranza,Ciudad de México,09017,Venustiano Carranza,1.0,True
+10.0,10001.0,Canatlán,Durango,10001,Canatlán,1.0,True
+10.0,10002.0,Canelas,Durango,10002,Canelas,1.0,True
+10.0,10003.0,Coneto de Comonfort,Durango,10003,Coneto de Comonfort,1.0,True
+10.0,10004.0,Cuencamé,Durango,10004,Cuencamé,1.0,True
+10.0,10005.0,Durango,Durango,10005,Durango,1.0,True
+10.0,10006.0,General Simón Bolívar,Durango,10006,General Simón Bolívar,1.0,True
+10.0,10007.0,Gómez Palacio,Durango,10007,Gómez Palacio,1.0,True
+10.0,10008.0,Guadalupe Victoria,Durango,10008,Guadalupe Victoria,1.0,True
+10.0,10009.0,Guanaceví,Durango,10009,Guanaceví,1.0,True
+10.0,10010.0,Hidalgo,Durango,10010,Hidalgo,1.0,True
+10.0,10011.0,Indé,Durango,10011,Indé,1.0,True
+10.0,10012.0,Lerdo,Durango,10012,Lerdo,1.0,True
+10.0,10013.0,Mapimí,Durango,10013,Mapimí,1.0,True
+10.0,10014.0,Mezquital,Durango,10014,Mezquital,1.0,True
+10.0,10015.0,Nazas,Durango,10015,Nazas,1.0,True
+10.0,10016.0,Nombre de Dios,Durango,10016,Nombre de Dios,1.0,True
+10.0,10017.0,Ocampo,Durango,10017,Ocampo,1.0,True
+10.0,10018.0,El Oro,Durango,10018,El Oro,1.0,True
+10.0,10019.0,Otáez,Durango,10019,Otáez,1.0,True
+10.0,10020.0,Pánuco de Coronado,Durango,10020,Pánuco de Coronado,1.0,True
+10.0,10021.0,Peñón Blanco,Durango,10021,Peñón Blanco,1.0,True
+10.0,10022.0,Poanas,Durango,10022,Poanas,1.0,True
+10.0,10023.0,Pueblo Nuevo,Durango,10023,Pueblo Nuevo,1.0,True
+10.0,10024.0,Rodeo,Durango,10024,Rodeo,1.0,True
+10.0,10025.0,San Bernardo,Durango,10025,San Bernardo,1.0,True
+10.0,10026.0,San Dimas,Durango,10026,San Dimas,1.0,True
+10.0,10027.0,San Juan de Guadalupe,Durango,10027,San Juan de Guadalupe,1.0,True
+10.0,10028.0,San Juan del Río,Durango,10028,San Juan del Río,1.0,True
+10.0,10029.0,San Luis del Cordero,Durango,10029,San Luis del Cordero,1.0,True
+10.0,10030.0,San Pedro del Gallo,Durango,10030,San Pedro del Gallo,1.0,True
+10.0,10031.0,Santa Clara,Durango,10031,Santa Clara,1.0,True
+10.0,10032.0,Santiago Papasquiaro,Durango,10032,Santiago Papasquiaro,1.0,True
+10.0,10033.0,Súchil,Durango,10033,Súchil,1.0,True
+10.0,10034.0,Tamazula,Durango,10034,Tamazula,1.0,True
+10.0,10035.0,Tepehuanes,Durango,10035,Tepehuanes,1.0,True
+10.0,10036.0,Tlahualilo,Durango,10036,Tlahualilo,1.0,True
+10.0,10037.0,Topia,Durango,10037,Topia,1.0,True
+10.0,10038.0,Vicente Guerrero,Durango,10038,Vicente Guerrero,1.0,True
+10.0,10039.0,Nuevo Ideal,Durango,10039,Nuevo Ideal,1.0,True
+11.0,11001.0,Abasolo,Guanajuato,11001,Abasolo,1.0,True
+11.0,11002.0,Acámbaro,Guanajuato,11002,Acámbaro,1.0,True
+11.0,11003.0,San Miguel de Allende,Guanajuato,11003,San Miguel de Allende,1.0,True
+11.0,11004.0,Apaseo el Alto,Guanajuato,11004,Apaseo el Alto,1.0,True
+11.0,11005.0,Apaseo el Grande,Guanajuato,11005,Apaseo el Grande,1.0,True
+11.0,11007.0,Celaya,Guanajuato,11007,Celaya,1.0,True
+11.0,11008.0,Manuel Doblado,Guanajuato,11008,Manuel Doblado,1.0,True
+11.0,11009.0,Comonfort,Guanajuato,11009,Comonfort,1.0,True
+11.0,11010.0,Coroneo,Guanajuato,11010,Coroneo,1.0,True
+11.0,11011.0,Cortazar,Guanajuato,11011,Cortazar,1.0,True
+11.0,11012.0,Cuerámaro,Guanajuato,11012,Cuerámaro,1.0,True
+11.0,11014.0,Dolores Hidalgo Cuna de la Independencia Nacional,Guanajuato,11014,Dolores Hidalgo Cuna de la Independencia Nacional,1.0,True
+11.0,11015.0,Guanajuato,Guanajuato,11015,Guanajuato,1.0,True
+11.0,11016.0,Huanímaro,Guanajuato,11016,Huanímaro,1.0,True
+11.0,11017.0,Irapuato,Guanajuato,11017,Irapuato,1.0,True
+11.0,11019.0,Jerécuaro,Guanajuato,11019,Jerécuaro,1.0,True
+11.0,11020.0,León,Guanajuato,11020,León,1.0,True
+11.0,11021.0,Moroleón,Guanajuato,11021,Moroleón,1.0,True
+11.0,11023.0,Pénjamo,Guanajuato,11023,Pénjamo,1.0,True
+11.0,11025.0,Purísima del Rincón,Guanajuato,11025,Purísima del Rincón,1.0,True
+11.0,11027.0,Salamanca,Guanajuato,11027,Salamanca,1.0,True
+11.0,11028.0,Salvatierra,Guanajuato,11028,Salvatierra,1.0,True
+11.0,11029.0,San Diego de la Unión,Guanajuato,11029,San Diego de la Unión,1.0,True
+11.0,11030.0,San Felipe,Guanajuato,11030,San Felipe,1.0,True
+11.0,11031.0,San Francisco del Rincón,Guanajuato,11031,San Francisco del Rincón,1.0,True
+11.0,11032.0,San José Iturbide,Guanajuato,11032,San José de Iturbide,0.9375,True
+11.0,11033.0,San Luis de la Paz,Guanajuato,11033,San Luis de la Paz,1.0,True
+11.0,11035.0,Santa Cruz de Juventino Rosas,Guanajuato,11035,Santa Cruz de Juventino Rosas,1.0,True
+11.0,11036.0,Santiago Maravatío,Guanajuato,11036,Santiago Maravatío,1.0,True
+11.0,11037.0,Silao de la Victoria,Guanajuato,11037,Silao de la Victoria,1.0,True
+11.0,11040.0,Tierra Blanca,Guanajuato,11040,Tierra Blanca,1.0,True
+11.0,11041.0,Uriangato,Guanajuato,11041,Uriangato,1.0,True
+11.0,11042.0,Valle de Santiago,Guanajuato,11042,Valle de Santiago,1.0,True
+11.0,11043.0,Victoria,Guanajuato,11043,Victoria,1.0,True
+11.0,11044.0,Villagrán,Guanajuato,11044,Villagrán,1.0,True
+11.0,11045.0,Xichú,Guanajuato,11045,Xichú,1.0,True
+11.0,11046.0,Yuriria,Guanajuato,11046,Yuriria,1.0,True
+12.0,12001.0,Acapulco de Juárez,Guerrero,12001,Acapulco de Juárez,1.0,True
+12.0,12002.0,Ahuacuotzingo,Guerrero,12002,Ahuacuotzingo,1.0,True
+12.0,12003.0,Ajuchitlán del Progreso,Guerrero,12003,Ajuchitlán del Progreso,1.0,True
+12.0,12004.0,Alcozauca de Guerrero,Guerrero,12004,Alcozauca de Guerrero,1.0,True
+12.0,12005.0,Alpoyeca,Guerrero,12005,Alpoyeca,1.0,True
+12.0,12006.0,Apaxtla,Guerrero,12006,Apaxtla de Castrejón,0.56,True
+12.0,12007.0,Arcelia,Guerrero,12007,Arcelia,1.0,True
+12.0,12008.0,Atenango del Río,Guerrero,12008,Atenango del Río,1.0,True
+12.0,12009.0,Atlamajalcingo del Monte,Guerrero,12009,Atlamajalcingo del Monte,1.0,True
+12.0,12010.0,Atlixtac,Guerrero,12010,Atlixtac,1.0,True
+12.0,12011.0,Atoyac de Álvarez,Guerrero,12011,Atoyac de Álvarez,1.0,True
+12.0,12012.0,Ayutla de los Libres,Guerrero,12012,Ayutla de los Libres,1.0,True
+12.0,12013.0,Azoyú,Guerrero,12013,Azoyú,1.0,True
+12.0,12014.0,Benito Juárez,Guerrero,12014,Benito Juárez,1.0,True
+12.0,12015.0,Buenavista de Cuéllar,Guerrero,12015,Buenavista de Cuéllar,1.0,True
+12.0,12016.0,Coahuayutla de José María Izazaga,Guerrero,12016,Coahuayutla de José María Izazaga,1.0,True
+12.0,12017.0,Cocula,Guerrero,12017,Cocula,1.0,True
+12.0,12018.0,Copala,Guerrero,12018,Copala,1.0,True
+12.0,12019.0,Copalillo,Guerrero,12019,Copalillo,1.0,True
+12.0,12020.0,Copanatoyac,Guerrero,12020,Copanatoyac,1.0,True
+12.0,12021.0,Coyuca de Benítez,Guerrero,12021,Coyuca de Benítez,1.0,True
+12.0,12022.0,Coyuca de Catalán,Guerrero,12022,Coyuca de Catalán,1.0,True
+12.0,12023.0,Cuajinicuilapa,Guerrero,12023,Cuajinicuilapa,1.0,True
+12.0,12024.0,Cualác,Guerrero,12024,Cualác,1.0,True
+12.0,12025.0,Cuautepec,Guerrero,12025,Cuautepec,1.0,True
+12.0,12026.0,Cuetzala del Progreso,Guerrero,12026,Cuetzala del Progreso,1.0,True
+12.0,12027.0,Cutzamala de Pinzón,Guerrero,12027,Cutzamala de Pinzón,1.0,True
+12.0,12028.0,Chilapa de Álvarez,Guerrero,12028,Chilapa de Álvarez,1.0,True
+12.0,12029.0,Chilpancingo de los Bravo,Guerrero,12029,Chilpancingo de los Bravo,1.0,True
+12.0,12030.0,Florencio Villarreal,Guerrero,12030,Florencio Villarreal,1.0,True
+12.0,12031.0,General Canuto A. Neri,Guerrero,12031,General Canuto A. Neri,1.0,True
+12.0,12032.0,General Heliodoro Castillo,Guerrero,12032,General Heliodoro Castillo,1.0,True
+12.0,12033.0,Huamuxtitlán,Guerrero,12033,Huamuxtitlán,1.0,True
+12.0,12034.0,Huitzuco de los Figueroa,Guerrero,12034,Huitzuco de los Figueroa,1.0,True
+12.0,12035.0,Iguala de la Independencia,Guerrero,12035,Iguala de la Independencia,1.0,True
+12.0,12036.0,Igualapa,Guerrero,12036,Igualapa,1.0,True
+12.0,12037.0,Ixcateopan de Cuauhtémoc,Guerrero,12037,Ixcateopan de Cuauhtémoc,1.0,True
+12.0,12038.0,Zihuatanejo de Azueta,Guerrero,12038,Zihuatanejo de Azueta,1.0,True
+12.0,12039.0,Juan R. Escudero,Guerrero,12039,Juan R. Escudero,1.0,True
+12.0,12040.0,Leonardo Bravo,Guerrero,12040,Leonardo Bravo,1.0,True
+12.0,12041.0,Malinaltepec,Guerrero,12041,Malinaltepec,1.0,True
+12.0,12042.0,Mártir de Cuilapan,Guerrero,12042,Mártir de Cuilapan,1.0,True
+12.0,12043.0,Metlatónoc,Guerrero,12043,Metlatónoc,1.0,True
+12.0,12044.0,Mochitlán,Guerrero,12044,Mochitlán,1.0,True
+12.0,12045.0,Olinalá,Guerrero,12045,Olinalá,1.0,True
+12.0,12046.0,Ometepec,Guerrero,12046,Ometepec,1.0,True
+12.0,12047.0,Pedro Ascencio Alquisiras,Guerrero,12047,Pedro Ascencio Alquisiras,1.0,True
+12.0,12048.0,Petatlán,Guerrero,12048,Petatlán,1.0,True
+12.0,12049.0,Pilcaya,Guerrero,12049,Pilcaya,1.0,True
+12.0,12050.0,Pungarabato,Guerrero,12050,Pungarabato,1.0,True
+12.0,12051.0,Quechultenango,Guerrero,12051,Quechultenango,1.0,True
+12.0,12052.0,San Luis Acatlán,Guerrero,12052,San Luis Acatlán,1.0,True
+12.0,12053.0,San Marcos,Guerrero,12053,San Marcos,1.0,True
+12.0,12054.0,San Miguel Totolapan,Guerrero,12054,San Miguel Totolapan,1.0,True
+12.0,12055.0,Taxco de Alarcón,Guerrero,12055,Taxco de Alarcón,1.0,True
+12.0,12056.0,Tecoanapa,Guerrero,12056,Tecoanapa,1.0,True
+12.0,12057.0,Técpan de Galeana,Guerrero,12057,Técpan de Galeana,1.0,True
+12.0,12058.0,Teloloapan,Guerrero,12058,Teloloapan,1.0,True
+12.0,12059.0,Tepecoacuilco de Trujano,Guerrero,12059,Tepecoacuilco de Trujano,1.0,True
+12.0,12060.0,Tetipac,Guerrero,12060,Tetipac,1.0,True
+12.0,12061.0,Tixtla de Guerrero,Guerrero,12061,Tixtla de Guerrero,1.0,True
+12.0,12062.0,Tlacoachistlahuaca,Guerrero,12062,Tlacoachistlahuaca,1.0,True
+12.0,12063.0,Tlacoapa,Guerrero,12063,Tlacoapa,1.0,True
+12.0,12064.0,Tlalchapa,Guerrero,12064,Tlalchapa,1.0,True
+12.0,12065.0,Tlalixtaquilla de Maldonado,Guerrero,12065,Tlalixtaquilla de Maldonado,1.0,True
+12.0,12066.0,Tlapa de Comonfort,Guerrero,12066,Tlapa de Comonfort,1.0,True
+12.0,12067.0,Tlapehuala,Guerrero,12067,Tlapehuala,1.0,True
+12.0,12068.0,La Unión de Isidoro Montes de Oca,Guerrero,12068,La Unión de Isidoro Montes de Oca,1.0,True
+12.0,12069.0,Xalpatláhuac,Guerrero,12069,Xalpatláhuac,1.0,True
+12.0,12070.0,Xochihuehuetlán,Guerrero,12070,Xochihuehuetlán,1.0,True
+12.0,12071.0,Xochistlahuaca,Guerrero,12071,Xochistlahuaca,1.0,True
+12.0,12072.0,Zapotitlán Tablas,Guerrero,12072,Zapotitlán Tablas,1.0,True
+12.0,12073.0,Zirándaro,Guerrero,12073,Zirándaro,1.0,True
+12.0,12074.0,Zitlala,Guerrero,12074,Zitlala,1.0,True
+12.0,12075.0,Eduardo Neri,Guerrero,12075,Eduardo Neri,1.0,True
+12.0,12076.0,Acatepec,Guerrero,12076,Acatepec,1.0,True
+12.0,12078.0,Cochoapa el Grande,Guerrero,12078,Cochoapa el Grande,1.0,True
+12.0,12079.0,José Joaquín de Herrera,Guerrero,12079,José Joaquín de Herrera,1.0,True
+12.0,12080.0,Juchitán,Guerrero,12080,Juchitán,1.0,True
+13.0,13003.0,Actopan,Hidalgo,13003,Actopan,1.0,True
+13.0,13009.0,El Arenal,Hidalgo,13009,El Arenal,1.0,True
+13.0,13010.0,Atitalaquia,Hidalgo,13010,Atitalaquia,1.0,True
+13.0,13012.0,Atotonilco el Grande,Hidalgo,13012,Atotonilco el Grande,1.0,True
+13.0,13013.0,Atotonilco de Tula,Hidalgo,13013,Atotonilco de Tula,1.0,True
+13.0,13014.0,Calnali,Hidalgo,13014,Calnali,1.0,True
+13.0,13015.0,Cardonal,Hidalgo,13015,Cardonal,1.0,True
+13.0,13016.0,Cuautepec de Hinojosa,Hidalgo,13016,Cuautepec de Hinojosa,1.0,True
+13.0,13018.0,Chapulhuacán,Hidalgo,13018,Chapulhuacán,1.0,True
+13.0,13029.0,Huichapan,Hidalgo,13029,Huichapan,1.0,True
+13.0,13030.0,Ixmiquilpan,Hidalgo,13030,Ixmiquilpan,1.0,True
+13.0,13031.0,Jacala de Ledezma,Hidalgo,13031,Jacala de Ledezma,1.0,True
+13.0,13038.0,Mineral del Chico,Hidalgo,13038,Mineral del Chico,1.0,True
+13.0,13040.0,La Misión,Hidalgo,13040,La Misión,1.0,True
+13.0,13041.0,Mixquiahuala de Juárez,Hidalgo,13041,Mixquiahuala de Juárez,1.0,True
+13.0,13043.0,Nicolás Flores,Hidalgo,13043,Nicolás Flores,1.0,True
+13.0,13045.0,Omitlán de Juárez,Hidalgo,13045,Omitlán de Juárez,1.0,True
+13.0,13046.0,San Felipe Orizatlán,Hidalgo,13046,San Felipe Orizatlán,1.0,True
+13.0,13048.0,Pachuca de Soto,Hidalgo,13048,Pachuca de Soto,1.0,True
+13.0,13049.0,Pisaflores,Hidalgo,13049,Pisaflores,1.0,True
+13.0,13051.0,Mineral de la Reforma,Hidalgo,13051,Mineral de la Reforma,1.0,True
+13.0,13052.0,San Agustín Tlaxiaca,Hidalgo,13052,San Agustín Tlaxiaca,1.0,True
+13.0,13053.0,San Bartolo Tutotepec,Hidalgo,13053,San Bartolo Tutotepec,1.0,True
+13.0,13056.0,Santiago Tulantepec de Lugo Guerrero,Hidalgo,13056,Santiago Tulantepec de Lugo Guerrero,1.0,True
+13.0,13060.0,Tenango de Doria,Hidalgo,13060,Tenango de Doria,1.0,True
+13.0,13061.0,Tepeapulco,Hidalgo,13061,Tepeapulco,1.0,True
+13.0,13062.0,Tepehuacán de Guerrero,Hidalgo,13062,Tepehuacán de Guerrero,1.0,True
+13.0,13063.0,Tepeji del Río de Ocampo,Hidalgo,13063,Tepeji del Río de Ocampo,1.0,True
+13.0,13069.0,Tizayuca,Hidalgo,13069,Tizayuca,1.0,True
+13.0,13071.0,Tlahuiltepa,Hidalgo,13071,Tlahuiltepa,1.0,True
+13.0,13075.0,Tolcayuca,Hidalgo,13075,Tolcayuca,1.0,True
+13.0,13076.0,Tula de Allende,Hidalgo,13076,Tula de Allende,1.0,True
+13.0,13077.0,Tulancingo de Bravo,Hidalgo,13077,Tulancingo de Bravo,1.0,True
+13.0,13083.0,Zempoala,Hidalgo,13083,Zempoala,1.0,True
+13.0,13084.0,Zimapán,Hidalgo,13084,Zimapán,1.0,True
+14.0,14001.0,Acatic,Jalisco,14001,Acatic,1.0,True
+14.0,14002.0,Acatlán de Juárez,Jalisco,14002,Acatlán de Juárez,1.0,True
+14.0,14004.0,Amacueca,Jalisco,14004,Amacueca,1.0,True
+14.0,14005.0,Amatitán,Jalisco,14005,Amatitán,1.0,True
+14.0,14006.0,Ameca,Jalisco,14006,Ameca,1.0,True
+14.0,14007.0,San Juanito de Escobedo,Jalisco,14007,San Juanito de Escobedo,1.0,True
+14.0,14008.0,Arandas,Jalisco,14008,Arandas,1.0,True
+14.0,14009.0,El Arenal,Jalisco,14009,El Arenal,1.0,True
+14.0,14010.0,Atemajac de Brizuela,Jalisco,14010,Atemajac de Brizuela,1.0,True
+14.0,14011.0,Atengo,Jalisco,14011,Atengo,1.0,True
+14.0,14012.0,Atenguillo,Jalisco,14012,Atenguillo,1.0,True
+14.0,14013.0,Atotonilco el Alto,Jalisco,14013,Atotonilco el Alto,1.0,True
+14.0,14014.0,Atoyac,Jalisco,14014,Atoyac,1.0,True
+14.0,14015.0,Autlán de Navarro,Jalisco,14015,Autlán de Navarro,1.0,True
+14.0,14016.0,Ayotlán,Jalisco,14016,Ayotlán,1.0,True
+14.0,14017.0,Ayutla,Jalisco,14017,Ayutla,1.0,True
+14.0,14018.0,La Barca,Jalisco,14018,La Barca,1.0,True
+14.0,14019.0,Bolaños,Jalisco,14019,Bolaños,1.0,True
+14.0,14020.0,Cabo Corrientes,Jalisco,14020,Cabo Corrientes,1.0,True
+14.0,14021.0,Casimiro Castillo,Jalisco,14021,Casimiro Castillo,1.0,True
+14.0,14022.0,Cihuatlán,Jalisco,14022,Cihuatlán,1.0,True
+14.0,14023.0,Zapotlán el Grande,Jalisco,14023,Zapotlán el Grande,1.0,True
+14.0,14024.0,Cocula,Jalisco,14024,Cocula,1.0,True
+14.0,14025.0,Colotlán,Jalisco,14025,Colotlán,1.0,True
+14.0,14026.0,Concepción de Buenos Aires,Jalisco,14026,Concepción de Buenos Aires,1.0,True
+14.0,14027.0,Cuautitlán de García Barragán,Jalisco,14027,Cuautitlán de García Barragán,1.0,True
+14.0,14028.0,Cuautla,Jalisco,14028,Cuautla,1.0,True
+14.0,14029.0,Cuquío,Jalisco,14029,Cuquío,1.0,True
+14.0,14030.0,Chapala,Jalisco,14030,Chapala,1.0,True
+14.0,14031.0,Chimaltitán,Jalisco,14031,Chimaltitán,1.0,True
+14.0,14032.0,Chiquilistlán,Jalisco,14032,Chiquilistlán,1.0,True
+14.0,14033.0,Degollado,Jalisco,14033,Degollado,1.0,True
+14.0,14034.0,Ejutla,Jalisco,14034,Ejutla,1.0,True
+14.0,14035.0,Encarnación de Díaz,Jalisco,14035,Encarnación de Díaz,1.0,True
+14.0,14036.0,Etzatlán,Jalisco,14036,Etzatlán,1.0,True
+14.0,14037.0,El Grullo,Jalisco,14037,El Grullo,1.0,True
+14.0,14038.0,Guachinango,Jalisco,14038,Guachinango,1.0,True
+14.0,14039.0,Guadalajara,Jalisco,14039,Guadalajara,1.0,True
+14.0,14040.0,Hostotipaquillo,Jalisco,14040,Hostotipaquillo,1.0,True
+14.0,14041.0,Huejúcar,Jalisco,14041,Huejúcar,1.0,True
+14.0,14042.0,Huejuquilla el Alto,Jalisco,14042,Huejuquilla el Alto,1.0,True
+14.0,14043.0,La Huerta,Jalisco,14043,La Huerta,1.0,True
+14.0,14044.0,Ixtlahuacán de los Membrillos,Jalisco,14044,Ixtlahuacán de los Membrillos,1.0,True
+14.0,14045.0,Ixtlahuacán del Río,Jalisco,14045,Ixtlahuacán del Río,1.0,True
+14.0,14046.0,Jalostotitlán,Jalisco,14046,Jalostotitlán,1.0,True
+14.0,14047.0,Jamay,Jalisco,14047,Jamay,1.0,True
+14.0,14048.0,Jesús María,Jalisco,14048,Jesús María,1.0,True
+14.0,14049.0,Jilotlán de los Dolores,Jalisco,14049,Jilotlán de los Dolores,1.0,True
+14.0,14050.0,Jocotepec,Jalisco,14050,Jocotepec,1.0,True
+14.0,14051.0,Juanacatlán,Jalisco,14051,Juanacatlán,1.0,True
+14.0,14052.0,Juchitlán,Jalisco,14052,Juchitlán,1.0,True
+14.0,14053.0,Lagos de Moreno,Jalisco,14053,Lagos de Moreno,1.0,True
+14.0,14054.0,El Limón,Jalisco,14054,El Limón,1.0,True
+14.0,14055.0,Magdalena,Jalisco,14055,Magdalena,1.0,True
+14.0,14056.0,Santa María del Oro,Jalisco,14056,Santa María del Oro,1.0,True
+14.0,14057.0,La Manzanilla de la Paz,Jalisco,14057,La Manzanilla de la Paz,1.0,True
+14.0,14058.0,Mascota,Jalisco,14058,Mascota,1.0,True
+14.0,14059.0,Mazamitla,Jalisco,14059,Mazamitla,1.0,True
+14.0,14060.0,Mexticacán,Jalisco,14060,Mexticacán,1.0,True
+14.0,14061.0,Mezquitic,Jalisco,14061,Mezquitic,1.0,True
+14.0,14062.0,Mixtlán,Jalisco,14062,Mixtlán,1.0,True
+14.0,14063.0,Ocotlán,Jalisco,14063,Ocotlán,1.0,True
+14.0,14064.0,Ojuelos de Jalisco,Jalisco,14064,Ojuelos de Jalisco,1.0,True
+14.0,14065.0,Pihuamo,Jalisco,14065,Pihuamo,1.0,True
+14.0,14066.0,Poncitlán,Jalisco,14066,Poncitlán,1.0,True
+14.0,14067.0,Puerto Vallarta,Jalisco,14067,Puerto Vallarta,1.0,True
+14.0,14068.0,Villa Purificación,Jalisco,14068,Villa Purificación,1.0,True
+14.0,14069.0,Quitupan,Jalisco,14069,Quitupan,1.0,True
+14.0,14070.0,El Salto,Jalisco,14070,El Salto,1.0,True
+14.0,14071.0,San Cristóbal de la Barranca,Jalisco,14071,San Cristóbal de la Barranca,1.0,True
+14.0,14072.0,San Diego de Alejandría,Jalisco,14072,San Diego de Alejandría,1.0,True
+14.0,14073.0,San Juan de los Lagos,Jalisco,14073,San Juan de los Lagos,1.0,True
+14.0,14074.0,San Julián,Jalisco,14074,San Julián,1.0,True
+14.0,14075.0,San Marcos,Jalisco,14075,San Marcos,1.0,True
+14.0,14076.0,San Martín de Bolaños,Jalisco,14076,San Martín de Bolaños,1.0,True
+14.0,14077.0,San Martín Hidalgo,Jalisco,14077,San Martín Hidalgo,1.0,True
+14.0,14078.0,San Miguel el Alto,Jalisco,14078,San Miguel el Alto,1.0,True
+14.0,14079.0,Gómez Farías,Jalisco,14079,Gómez Farías,1.0,True
+14.0,14080.0,San Sebastián del Oeste,Jalisco,14080,San Sebastián del Oeste,1.0,True
+14.0,14081.0,Santa María de los Ángeles,Jalisco,14081,Santa María de los Ángeles,1.0,True
+14.0,14082.0,Sayula,Jalisco,14082,Sayula,1.0,True
+14.0,14083.0,Tala,Jalisco,14083,Tala,1.0,True
+14.0,14084.0,Talpa de Allende,Jalisco,14084,Talpa de Allende,1.0,True
+14.0,14085.0,Tamazula de Gordiano,Jalisco,14085,Tamazula de Gordiano,1.0,True
+14.0,14086.0,Tapalpa,Jalisco,14086,Tapalpa,1.0,True
+14.0,14087.0,Tecalitlán,Jalisco,14087,Tecalitlán,1.0,True
+14.0,14088.0,Tecolotlán,Jalisco,14088,Tecolotlán,1.0,True
+14.0,14089.0,Techaluta de Montenegro,Jalisco,14089,Techaluta de Montenegro,1.0,True
+14.0,14090.0,Tenamaxtlán,Jalisco,14090,Tenamaxtlán,1.0,True
+14.0,14091.0,Teocaltiche,Jalisco,14091,Teocaltiche,1.0,True
+14.0,14092.0,Teocuitatlán de Corona,Jalisco,14092,Teocuitatlán de Corona,1.0,True
+14.0,14093.0,Tepatitlán de Morelos,Jalisco,14093,Tepatitlán de Morelos,1.0,True
+14.0,14094.0,Tequila,Jalisco,14094,Tequila,1.0,True
+14.0,14095.0,Teuchitlán,Jalisco,14095,Teuchitlán,1.0,True
+14.0,14096.0,Tizapán el Alto,Jalisco,14096,Tizapán el Alto,1.0,True
+14.0,14097.0,Tlajomulco de Zúñiga,Jalisco,14097,Tlajomulco de Zúñiga,1.0,True
+14.0,14098.0,San Pedro Tlaquepaque,Jalisco,14098,San Pedro Tlaquepaque,1.0,True
+14.0,14099.0,Tolimán,Jalisco,14099,Tolimán,1.0,True
+14.0,14100.0,Tomatlán,Jalisco,14100,Tomatlán,1.0,True
+14.0,14101.0,Tonalá,Jalisco,14101,Tonalá,1.0,True
+14.0,14102.0,Tonaya,Jalisco,14102,Tonaya,1.0,True
+14.0,14103.0,Tonila,Jalisco,14103,Tonila,1.0,True
+14.0,14104.0,Totatiche,Jalisco,14104,Totatiche,1.0,True
+14.0,14105.0,Tototlán,Jalisco,14105,Tototlán,1.0,True
+14.0,14106.0,Tuxcacuesco,Jalisco,14106,Tuxcacuesco,1.0,True
+14.0,14107.0,Tuxcueca,Jalisco,14107,Tuxcueca,1.0,True
+14.0,14108.0,Tuxpan,Jalisco,14108,Tuxpan,1.0,True
+14.0,14109.0,Unión de San Antonio,Jalisco,14109,Unión de San Antonio,1.0,True
+14.0,14110.0,Unión de Tula,Jalisco,14110,Unión de Tula,1.0,True
+14.0,14111.0,Valle de Guadalupe,Jalisco,14111,Valle de Guadalupe,1.0,True
+14.0,14112.0,Valle de Juárez,Jalisco,14112,Valle de Juárez,1.0,True
+14.0,14113.0,San Gabriel,Jalisco,14113,San Gabriel,1.0,True
+14.0,14114.0,Villa Corona,Jalisco,14114,Villa Corona,1.0,True
+14.0,14115.0,Villa Guerrero,Jalisco,14115,Villa Guerrero,1.0,True
+14.0,14116.0,Villa Hidalgo,Jalisco,14116,Villa Hidalgo,1.0,True
+14.0,14117.0,Cañadas de Obregón,Jalisco,14117,Cañadas de Obregón,1.0,True
+14.0,14118.0,Yahualica de González Gallo,Jalisco,14118,Yahualica de González Gallo,1.0,True
+14.0,14119.0,Zacoalco de Torres,Jalisco,14119,Zacoalco de Torres,1.0,True
+14.0,14120.0,Zapopan,Jalisco,14120,Zapopan,1.0,True
+14.0,14121.0,Zapotiltic,Jalisco,14121,Zapotiltic,1.0,True
+14.0,14122.0,Zapotitlán de Vadillo,Jalisco,14122,Zapotitlán de Vadillo,1.0,True
+14.0,14123.0,Zapotlán del Rey,Jalisco,14123,Zapotlán del Rey,1.0,True
+14.0,14124.0,Zapotlanejo,Jalisco,14124,Zapotlanejo,1.0,True
+14.0,14125.0,San Ignacio Cerro Gordo,Jalisco,14125,San Ignacio Cerro Gordo,1.0,True
+15.0,15001.0,Acambay de Ruíz Castañeda,México,15001,Acambay de Ruíz Castañeda,1.0,True
+15.0,15003.0,Aculco,México,15003,Aculco,1.0,True
+15.0,15005.0,Almoloya de Juárez,México,15005,Almoloya de Juárez,1.0,True
+15.0,15006.0,Almoloya del Río,México,15006,Almoloya del Río,1.0,True
+15.0,15007.0,Amanalco,México,15007,Amanalco,1.0,True
+15.0,15008.0,Amatepec,México,15008,Amatepec,1.0,True
+15.0,15009.0,Amecameca,México,15009,Amecameca,1.0,True
+15.0,15011.0,Atenco,México,15011,Atenco,1.0,True
+15.0,15013.0,Atizapán de Zaragoza,México,15013,Atizapán de Zaragoza,1.0,True
+15.0,15014.0,Atlacomulco,México,15014,Atlacomulco,1.0,True
+15.0,15015.0,Atlautla,México,15015,Atlautla,1.0,True
+15.0,15016.0,Axapusco,México,15016,Axapusco,1.0,True
+15.0,15019.0,Capulhuac,México,15019,Capulhuac,1.0,True
+15.0,15020.0,Coacalco de Berriozábal,México,15020,Coacalco de Berriozábal,1.0,True
+15.0,15021.0,Coatepec Harinas,México,15021,Coatepec Harinas,1.0,True
+15.0,15023.0,Coyotepec,México,15023,Coyotepec,1.0,True
+15.0,15025.0,Chalco,México,15025,Chalco,1.0,True
+15.0,15026.0,Chapa de Mota,México,15026,Chapa de Mota,1.0,True
+15.0,15027.0,Chapultepec,México,15027,Chapultepec,1.0,True
+15.0,15029.0,Chicoloapan,México,15029,Chicoloapan,1.0,True
+15.0,15030.0,Chiconcuac,México,15030,Chiconcuac,1.0,True
+15.0,15031.0,Chimalhuacán,México,15031,Chimalhuacán,1.0,True
+15.0,15032.0,Donato Guerra,México,15032,Donato Guerra,1.0,True
+15.0,15033.0,Ecatepec de Morelos,México,15033,Ecatepec de Morelos,1.0,True
+15.0,15034.0,Ecatzingo,México,15034,Ecatzingo,1.0,True
+15.0,15035.0,Huehuetoca,México,15035,Huehuetoca,1.0,True
+15.0,15037.0,Huixquilucan,México,15037,Huixquilucan,1.0,True
+15.0,15039.0,Ixtapaluca,México,15039,Ixtapaluca,1.0,True
+15.0,15040.0,Ixtapan de la Sal,México,15040,Ixtapan de la Sal,1.0,True
+15.0,15041.0,Ixtapan del Oro,México,15041,Ixtapan del Oro,1.0,True
+15.0,15045.0,Jilotepec,México,15045,Jilotepec,1.0,True
+15.0,15048.0,Jocotitlán,México,15048,Jocotitlán,1.0,True
+15.0,15049.0,Joquicingo,México,15049,Joquicingo,1.0,True
+15.0,15050.0,Juchitepec,México,15050,Juchitepec,1.0,True
+15.0,15051.0,Lerma,México,15051,Lerma,1.0,True
+15.0,15052.0,Malinalco,México,15052,Malinalco,1.0,True
+15.0,15054.0,Metepec,México,15054,Metepec,1.0,True
+15.0,15056.0,Morelos,México,15056,Morelos,1.0,True
+15.0,15057.0,Naucalpan de Juárez,México,15057,Naucalpan de Juárez,1.0,True
+15.0,15058.0,Nezahualcóyotl,México,15058,Nezahualcóyotl,1.0,True
+15.0,15059.0,Nextlalpan,México,15059,Nextlalpan,1.0,True
+15.0,15060.0,Nicolás Romero,México,15060,Nicolás Romero,1.0,True
+15.0,15061.0,Nopaltepec,México,15061,Nopaltepec,1.0,True
+15.0,15062.0,Ocoyoacac,México,15062,Ocoyoacac,1.0,True
+15.0,15063.0,Ocuilan,México,15063,Ocuilan,1.0,True
+15.0,15065.0,Otumba,México,15065,Otumba,1.0,True
+15.0,15066.0,Otzoloapan,México,15066,Otzoloapan,1.0,True
+15.0,15067.0,Otzolotepec,México,15067,Otzolotepec,1.0,True
+15.0,15068.0,Ozumba,México,15068,Ozumba,1.0,True
+15.0,15070.0,La Paz,México,15070,La Paz,1.0,True
+15.0,15071.0,Polotitlán,México,15071,Polotitlán,1.0,True
+15.0,15072.0,Rayón,México,15072,Rayón,1.0,True
+15.0,15074.0,San Felipe del Progreso,México,15074,San Felipe del Progreso,1.0,True
+15.0,15076.0,San Mateo Atenco,México,15076,San Mateo Atenco,1.0,True
+15.0,15077.0,San Simón de Guerrero,México,15077,San Simón de Guerrero,1.0,True
+15.0,15078.0,Santo Tomás,México,15078,Santo Tomás,1.0,True
+15.0,15079.0,Soyaniquilpan de Juárez,México,15079,Soyaniquilpan de Juárez,1.0,True
+15.0,15080.0,Sultepec,México,15080,Sultepec,1.0,True
+15.0,15081.0,Tecámac,México,15081,Tecámac,1.0,True
+15.0,15082.0,Tejupilco,México,15082,Tejupilco,1.0,True
+15.0,15085.0,Temascalcingo,México,15085,Temascalcingo,1.0,True
+15.0,15086.0,Temascaltepec,México,15086,Temascaltepec,1.0,True
+15.0,15088.0,Tenancingo,México,15088,Tenancingo,1.0,True
+15.0,15091.0,Teoloyucan,México,15091,Teoloyucan,1.0,True
+15.0,15092.0,Teotihuacán,México,15092,Teotihuacán,1.0,True
+15.0,15095.0,Tepotzotlán,México,15095,Tepotzotlán,1.0,True
+15.0,15097.0,Texcaltitlán,México,15097,Texcaltitlán,1.0,True
+15.0,15099.0,Texcoco,México,15099,Texcoco,1.0,True
+15.0,15100.0,Tezoyuca,México,15100,Tezoyuca,1.0,True
+15.0,15101.0,Tianguistenco,México,15101,Tianguistenco,1.0,True
+15.0,15103.0,Tlalmanalco,México,15103,Tlalmanalco,1.0,True
+15.0,15104.0,Tlalnepantla de Baz,México,15104,Tlalnepantla de Baz,1.0,True
+15.0,15105.0,Tlatlaya,México,15105,Tlatlaya,1.0,True
+15.0,15106.0,Toluca,México,15106,Toluca,1.0,True
+15.0,15107.0,Tonatico,México,15107,Tonatico,1.0,True
+15.0,15108.0,Tultepec,México,15108,Tultepec,1.0,True
+15.0,15109.0,Tultitlán,México,15109,Tultitlán,1.0,True
+15.0,15110.0,Valle de Bravo,México,15110,Valle de Bravo,1.0,True
+15.0,15111.0,Villa de Allende,México,15111,Villa de Allende,1.0,True
+15.0,15112.0,Villa del Carbón,México,15112,Villa del Carbón,1.0,True
+15.0,15113.0,Villa Guerrero,México,15113,Villa Guerrero,1.0,True
+15.0,15114.0,Villa Victoria,México,15114,Villa Victoria,1.0,True
+15.0,15115.0,Xonacatlán,México,15115,Xonacatlán,1.0,True
+15.0,15116.0,Zacazonapan,México,15116,Zacazonapan,1.0,True
+15.0,15117.0,Zacualpan,México,15117,Zacualpan,1.0,True
+15.0,15118.0,Zinacantepec,México,15118,Zinacantepec,1.0,True
+15.0,15119.0,Zumpahuacán,México,15119,Zumpahuacán,1.0,True
+15.0,15120.0,Zumpango,México,15120,Zumpango,1.0,True
+15.0,15121.0,Cuautitlán Izcalli,México,15121,Cuautitlán Izcalli,1.0,True
+15.0,15122.0,Valle de Chalco Solidaridad,México,15122,Valle de Chalco Solidaridad,1.0,True
+15.0,15123.0,Luvianos,México,15123,Luvianos,1.0,True
+16.0,16001.0,Acuitzio,Michoacán de Ocampo,16001,Acuitzio,1.0,True
+16.0,16002.0,Aguililla,Michoacán de Ocampo,16002,Aguililla,1.0,True
+16.0,16003.0,Álvaro Obregón,Michoacán de Ocampo,16003,Álvaro Obregón,1.0,True
+16.0,16004.0,Angamacutiro,Michoacán de Ocampo,16004,Angamacutiro,1.0,True
+16.0,16005.0,Angangueo,Michoacán de Ocampo,16005,Angangueo,1.0,True
+16.0,16006.0,Apatzingán,Michoacán de Ocampo,16006,Apatzingán,1.0,True
+16.0,16007.0,Aporo,Michoacán de Ocampo,16007,Aporo,1.0,True
+16.0,16008.0,Aquila,Michoacán de Ocampo,16008,Aquila,1.0,True
+16.0,16009.0,Ario,Michoacán de Ocampo,16009,Ario,1.0,True
+16.0,16010.0,Arteaga,Michoacán de Ocampo,16010,Arteaga,1.0,True
+16.0,16011.0,Briseñas,Michoacán de Ocampo,16011,Briseñas,1.0,True
+16.0,16012.0,Buenavista,Michoacán de Ocampo,16012,Buenavista,1.0,True
+16.0,16013.0,Carácuaro,Michoacán de Ocampo,16013,Carácuaro,1.0,True
+16.0,16014.0,Coahuayana,Michoacán de Ocampo,16014,Coahuayana,1.0,True
+16.0,16015.0,Coalcomán de Vázquez Pallares,Michoacán de Ocampo,16015,Coalcomán de Vázquez Pallares,1.0,True
+16.0,16016.0,Coeneo,Michoacán de Ocampo,16016,Coeneo,1.0,True
+16.0,16017.0,Contepec,Michoacán de Ocampo,16017,Contepec,1.0,True
+16.0,16018.0,Copándaro,Michoacán de Ocampo,16018,Copándaro,1.0,True
+16.0,16019.0,Cotija,Michoacán de Ocampo,16019,Cotija,1.0,True
+16.0,16020.0,Cuitzeo,Michoacán de Ocampo,16020,Cuitzeo,1.0,True
+16.0,16021.0,Charapan,Michoacán de Ocampo,16021,Charapan,1.0,True
+16.0,16022.0,Charo,Michoacán de Ocampo,16022,Charo,1.0,True
+16.0,16023.0,Chavinda,Michoacán de Ocampo,16023,Chavinda,1.0,True
+16.0,16024.0,Cherán,Michoacán de Ocampo,16024,Cherán,1.0,True
+16.0,16025.0,Chilchota,Michoacán de Ocampo,16025,Chilchota,1.0,True
+16.0,16026.0,Chinicuila,Michoacán de Ocampo,16026,Chinicuila,1.0,True
+16.0,16027.0,Chucándiro,Michoacán de Ocampo,16027,Chucándiro,1.0,True
+16.0,16028.0,Churintzio,Michoacán de Ocampo,16028,Churintzio,1.0,True
+16.0,16029.0,Churumuco,Michoacán de Ocampo,16029,Churumuco,1.0,True
+16.0,16030.0,Ecuandureo,Michoacán de Ocampo,16030,Ecuandureo,1.0,True
+16.0,16031.0,Epitacio Huerta,Michoacán de Ocampo,16031,Epitacio Huerta,1.0,True
+16.0,16032.0,Erongarícuaro,Michoacán de Ocampo,16032,Erongarícuaro,1.0,True
+16.0,16033.0,Gabriel Zamora,Michoacán de Ocampo,16033,Gabriel Zamora,1.0,True
+16.0,16034.0,Hidalgo,Michoacán de Ocampo,16034,Hidalgo,1.0,True
+16.0,16035.0,La Huacana,Michoacán de Ocampo,16035,La Huacana,1.0,True
+16.0,16036.0,Huandacareo,Michoacán de Ocampo,16036,Huandacareo,1.0,True
+16.0,16037.0,Huaniqueo,Michoacán de Ocampo,16037,Huaniqueo,1.0,True
+16.0,16038.0,Huetamo,Michoacán de Ocampo,16038,Huetamo,1.0,True
+16.0,16039.0,Huiramba,Michoacán de Ocampo,16039,Huiramba,1.0,True
+16.0,16040.0,Indaparapeo,Michoacán de Ocampo,16040,Indaparapeo,1.0,True
+16.0,16041.0,Irimbo,Michoacán de Ocampo,16041,Irimbo,1.0,True
+16.0,16042.0,Ixtlán,Michoacán de Ocampo,16042,Ixtlán,1.0,True
+16.0,16043.0,Jacona,Michoacán de Ocampo,16043,Jacona,1.0,True
+16.0,16044.0,Jiménez,Michoacán de Ocampo,16044,Jiménez,1.0,True
+16.0,16045.0,Jiquilpan,Michoacán de Ocampo,16045,Jiquilpan,1.0,True
+16.0,16046.0,Juárez,Michoacán de Ocampo,16046,Juárez,1.0,True
+16.0,16047.0,Jungapeo,Michoacán de Ocampo,16047,Jungapeo,1.0,True
+16.0,16048.0,Lagunillas,Michoacán de Ocampo,16048,Lagunillas,1.0,True
+16.0,16049.0,Madero,Michoacán de Ocampo,16049,Madero,1.0,True
+16.0,16050.0,Maravatío,Michoacán de Ocampo,16050,Maravatío,1.0,True
+16.0,16051.0,Marcos Castellanos,Michoacán de Ocampo,16051,Marcos Castellanos,1.0,True
+16.0,16052.0,Lázaro Cárdenas,Michoacán de Ocampo,16052,Lázaro Cárdenas,1.0,True
+16.0,16053.0,Morelia,Michoacán de Ocampo,16053,Morelia,1.0,True
+16.0,16054.0,Morelos,Michoacán de Ocampo,16054,Morelos,1.0,True
+16.0,16055.0,Múgica,Michoacán de Ocampo,16055,Múgica,1.0,True
+16.0,16056.0,Nahuatzen,Michoacán de Ocampo,16056,Nahuatzen,1.0,True
+16.0,16057.0,Nocupétaro,Michoacán de Ocampo,16057,Nocupétaro,1.0,True
+16.0,16058.0,Nuevo Parangaricutiro,Michoacán de Ocampo,16058,Nuevo Parangaricutiro,1.0,True
+16.0,16059.0,Nuevo Urecho,Michoacán de Ocampo,16059,Nuevo Urecho,1.0,True
+16.0,16060.0,Numarán,Michoacán de Ocampo,16060,Numarán,1.0,True
+16.0,16061.0,Ocampo,Michoacán de Ocampo,16061,Ocampo,1.0,True
+16.0,16062.0,Pajacuarán,Michoacán de Ocampo,16062,Pajacuarán,1.0,True
+16.0,16063.0,Panindícuaro,Michoacán de Ocampo,16063,Panindícuaro,1.0,True
+16.0,16064.0,Parácuaro,Michoacán de Ocampo,16064,Parácuaro,1.0,True
+16.0,16065.0,Paracho,Michoacán de Ocampo,16065,Paracho,1.0,True
+16.0,16066.0,Pátzcuaro,Michoacán de Ocampo,16066,Pátzcuaro,1.0,True
+16.0,16067.0,Penjamillo,Michoacán de Ocampo,16067,Penjamillo,1.0,True
+16.0,16068.0,Peribán,Michoacán de Ocampo,16068,Peribán,1.0,True
+16.0,16069.0,La Piedad,Michoacán de Ocampo,16069,La Piedad,1.0,True
+16.0,16070.0,Purépero,Michoacán de Ocampo,16070,Purépero,1.0,True
+16.0,16071.0,Puruándiro,Michoacán de Ocampo,16071,Puruándiro,1.0,True
+16.0,16072.0,Queréndaro,Michoacán de Ocampo,16072,Queréndaro,1.0,True
+16.0,16073.0,Quiroga,Michoacán de Ocampo,16073,Quiroga,1.0,True
+16.0,16074.0,Cojumatlán de Régules,Michoacán de Ocampo,16074,Cojumatlán de Régules,1.0,True
+16.0,16075.0,Los Reyes,Michoacán de Ocampo,16075,Los Reyes,1.0,True
+16.0,16076.0,Sahuayo,Michoacán de Ocampo,16076,Sahuayo,1.0,True
+16.0,16077.0,San Lucas,Michoacán de Ocampo,16077,San Lucas,1.0,True
+16.0,16078.0,Santa Ana Maya,Michoacán de Ocampo,16078,Santa Ana Maya,1.0,True
+16.0,16079.0,Salvador Escalante,Michoacán de Ocampo,16079,Salvador Escalante,1.0,True
+16.0,16080.0,Senguio,Michoacán de Ocampo,16080,Senguio,1.0,True
+16.0,16081.0,Susupuato,Michoacán de Ocampo,16081,Susupuato,1.0,True
+16.0,16082.0,Tacámbaro,Michoacán de Ocampo,16082,Tacámbaro,1.0,True
+16.0,16083.0,Tancítaro,Michoacán de Ocampo,16083,Tancítaro,1.0,True
+16.0,16084.0,Tangamandapio,Michoacán de Ocampo,16084,Tangamandapio,1.0,True
+16.0,16085.0,Tangancícuaro,Michoacán de Ocampo,16085,Tangancícuaro,1.0,True
+16.0,16086.0,Tanhuato,Michoacán de Ocampo,16086,Tanhuato,1.0,True
+16.0,16087.0,Taretan,Michoacán de Ocampo,16087,Taretan,1.0,True
+16.0,16088.0,Tarímbaro,Michoacán de Ocampo,16088,Tarímbaro,1.0,True
+16.0,16089.0,Tepalcatepec,Michoacán de Ocampo,16089,Tepalcatepec,1.0,True
+16.0,16090.0,Tingambato,Michoacán de Ocampo,16090,Tingambato,1.0,True
+16.0,16091.0,Tingüindín,Michoacán de Ocampo,16091,Tingüindín,1.0,True
+16.0,16092.0,Tiquicheo de Nicolás Romero,Michoacán de Ocampo,16092,Tiquicheo de Nicolás Romero,1.0,True
+16.0,16093.0,Tlalpujahua,Michoacán de Ocampo,16093,Tlalpujahua,1.0,True
+16.0,16094.0,Tlazazalca,Michoacán de Ocampo,16094,Tlazazalca,1.0,True
+16.0,16095.0,Tocumbo,Michoacán de Ocampo,16095,Tocumbo,1.0,True
+16.0,16096.0,Tumbiscatío,Michoacán de Ocampo,16096,Tumbiscatío,1.0,True
+16.0,16097.0,Turicato,Michoacán de Ocampo,16097,Turicato,1.0,True
+16.0,16098.0,Tuxpan,Michoacán de Ocampo,16098,Tuxpan,1.0,True
+16.0,16099.0,Tuzantla,Michoacán de Ocampo,16099,Tuzantla,1.0,True
+16.0,16100.0,Tzintzuntzan,Michoacán de Ocampo,16100,Tzintzuntzan,1.0,True
+16.0,16101.0,Tzitzio,Michoacán de Ocampo,16101,Tzitzio,1.0,True
+16.0,16102.0,Uruapan,Michoacán de Ocampo,16102,Uruapan,1.0,True
+16.0,16103.0,Venustiano Carranza,Michoacán de Ocampo,16103,Venustiano Carranza,1.0,True
+16.0,16104.0,Villamar,Michoacán de Ocampo,16104,Villamar,1.0,True
+16.0,16105.0,Vista Hermosa,Michoacán de Ocampo,16105,Vista Hermosa,1.0,True
+16.0,16106.0,Yurécuaro,Michoacán de Ocampo,16106,Yurécuaro,1.0,True
+16.0,16107.0,Zacapu,Michoacán de Ocampo,16107,Zacapu,1.0,True
+16.0,16108.0,Zamora,Michoacán de Ocampo,16108,Zamora,1.0,True
+16.0,16109.0,Zináparo,Michoacán de Ocampo,16109,Zináparo,1.0,True
+16.0,16110.0,Zinapécuaro,Michoacán de Ocampo,16110,Zinapécuaro,1.0,True
+16.0,16111.0,Ziracuaretiro,Michoacán de Ocampo,16111,Ziracuaretiro,1.0,True
+16.0,16112.0,Zitácuaro,Michoacán de Ocampo,16112,Zitácuaro,1.0,True
+17.0,17001.0,Amacuzac,Morelos,17001,Amacuzac,1.0,True
+17.0,17002.0,Atlatlahucan,Morelos,17002,Atlatlahucan,1.0,True
+17.0,17003.0,Axochiapan,Morelos,17003,Axochiapan,1.0,True
+17.0,17004.0,Ayala,Morelos,17004,Ayala,1.0,True
+17.0,17005.0,Coatlán del Río,Morelos,17005,Coatlán del Río,1.0,True
+17.0,17006.0,Cuautla,Morelos,17006,Cuautla,1.0,True
+17.0,17007.0,Cuernavaca,Morelos,17007,Cuernavaca,1.0,True
+17.0,17008.0,Emiliano Zapata,Morelos,17008,Emiliano Zapata,1.0,True
+17.0,17009.0,Huitzilac,Morelos,17009,Huitzilac,1.0,True
+17.0,17010.0,Jantetelco,Morelos,17010,Jantetelco,1.0,True
+17.0,17011.0,Jiutepec,Morelos,17011,Jiutepec,1.0,True
+17.0,17012.0,Jojutla,Morelos,17012,Jojutla,1.0,True
+17.0,17013.0,Jonacatepec de Leandro Valle,Morelos,17013,Jonacatepec de Leandro Valle,1.0,True
+17.0,17014.0,Mazatepec,Morelos,17014,Mazatepec,1.0,True
+17.0,17016.0,Ocuituco,Morelos,17016,Ocuituco,1.0,True
+17.0,17017.0,Puente de Ixtla,Morelos,17017,Puente de Ixtla,1.0,True
+17.0,17018.0,Temixco,Morelos,17018,Temixco,1.0,True
+17.0,17019.0,Tepalcingo,Morelos,17019,Tepalcingo,1.0,True
+17.0,17020.0,Tepoztlán,Morelos,17020,Tepoztlán,1.0,True
+17.0,17021.0,Tetecala,Morelos,17021,Tetecala,1.0,True
+17.0,17022.0,Tetela del Volcán,Morelos,17022,Tetela del Volcán,1.0,True
+17.0,17024.0,Tlaltizapán de Zapata,Morelos,17024,Tlaltizapán de Zapata,1.0,True
+17.0,17025.0,Tlaquiltenango,Morelos,17025,Tlaquiltenango,1.0,True
+17.0,17026.0,Tlayacapan,Morelos,17026,Tlayacapan,1.0,True
+17.0,17027.0,Totolapan,Morelos,17027,Totolapan,1.0,True
+17.0,17028.0,Xochitepec,Morelos,17028,Xochitepec,1.0,True
+17.0,17029.0,Yautepec,Morelos,17029,Yautepec,1.0,True
+17.0,17030.0,Yecapixtla,Morelos,17030,Yecapixtla,1.0,True
+17.0,17031.0,Zacatepec,Morelos,17031,Zacatepec,1.0,True
+17.0,17032.0,Zacualpan de Amilpas,Morelos,17032,Zacualpan de Amilpas,1.0,True
+18.0,18001.0,Acaponeta,Nayarit,18001,Acaponeta,1.0,True
+18.0,18002.0,Ahuacatlán,Nayarit,18002,Ahuacatlán,1.0,True
+18.0,18003.0,Amatlán de Cañas,Nayarit,18003,Amatlán de Cañas,1.0,True
+18.0,18004.0,Compostela,Nayarit,18004,Compostela,1.0,True
+18.0,18005.0,Huajicori,Nayarit,18005,Huajicori,1.0,True
+18.0,18006.0,Ixtlán del Río,Nayarit,18006,Ixtlán del Río,1.0,True
+18.0,18007.0,Jala,Nayarit,18007,Jala,1.0,True
+18.0,18008.0,Xalisco,Nayarit,18008,Xalisco,1.0,True
+18.0,18009.0,Del Nayar,Nayarit,18009,Del Nayar,1.0,True
+18.0,18010.0,Rosamorada,Nayarit,18010,Rosamorada,1.0,True
+18.0,18011.0,Ruíz,Nayarit,18011,Ruíz,1.0,True
+18.0,18012.0,San Blas,Nayarit,18012,San Blas,1.0,True
+18.0,18013.0,San Pedro Lagunillas,Nayarit,18013,San Pedro Lagunillas,1.0,True
+18.0,18014.0,Santa María del Oro,Nayarit,18014,Santa María del Oro,1.0,True
+18.0,18015.0,Santiago Ixcuintla,Nayarit,18015,Santiago Ixcuintla,1.0,True
+18.0,18016.0,Tecuala,Nayarit,18016,Tecuala,1.0,True
+18.0,18017.0,Tepic,Nayarit,18017,Tepic,1.0,True
+18.0,18018.0,Tuxpan,Nayarit,18018,Tuxpan,1.0,True
+18.0,18019.0,La Yesca,Nayarit,18019,La Yesca,1.0,True
+18.0,18020.0,Bahía de Banderas,Nayarit,18020,Bahía de Banderas,1.0,True
+19.0,19001.0,Abasolo,Nuevo León,19001,Abasolo,1.0,True
+19.0,19003.0,Los Aldamas,Nuevo León,19003,Los Aldamas,1.0,True
+19.0,19004.0,Allende,Nuevo León,19004,Allende,1.0,True
+19.0,19005.0,Anáhuac,Nuevo León,19005,Anáhuac,1.0,True
+19.0,19006.0,Apodaca,Nuevo León,19006,Apodaca,1.0,True
+19.0,19007.0,Aramberri,Nuevo León,19007,Aramberri,1.0,True
+19.0,19009.0,Cadereyta Jiménez,Nuevo León,19009,Cadereyta Jiménez,1.0,True
+19.0,19010.0,El Carmen,Nuevo León,19010,El Carmen,1.0,True
+19.0,19011.0,Cerralvo,Nuevo León,19011,Cerralvo,1.0,True
+19.0,19012.0,Ciénega de Flores,Nuevo León,19012,Ciénega de Flores,1.0,True
+19.0,19013.0,China,Nuevo León,19013,China,1.0,True
+19.0,19014.0,Doctor Arroyo,Nuevo León,19014,Doctor Arroyo,1.0,True
+19.0,19016.0,Doctor González,Nuevo León,19016,Doctor González,1.0,True
+19.0,19017.0,Galeana,Nuevo León,19017,Galeana,1.0,True
+19.0,19018.0,García,Nuevo León,19018,García,1.0,True
+19.0,19019.0,San Pedro Garza García,Nuevo León,19019,San Pedro Garza García,1.0,True
+19.0,19020.0,General Bravo,Nuevo León,19020,General Bravo,1.0,True
+19.0,19021.0,General Escobedo,Nuevo León,19021,General Escobedo,1.0,True
+19.0,19022.0,General Terán,Nuevo León,19022,General Terán,1.0,True
+19.0,19023.0,General Treviño,Nuevo León,19023,General Treviño,1.0,True
+19.0,19024.0,General Zaragoza,Nuevo León,19024,General Zaragoza,1.0,True
+19.0,19026.0,Guadalupe,Nuevo León,19026,Guadalupe,1.0,True
+19.0,19027.0,Los Herreras,Nuevo León,19027,Los Herreras,1.0,True
+19.0,19029.0,Hualahuises,Nuevo León,19029,Hualahuises,1.0,True
+19.0,19031.0,Juárez,Nuevo León,19031,Juárez,1.0,True
+19.0,19032.0,Lampazos de Naranjo,Nuevo León,19032,Lampazos de Naranjo,1.0,True
+19.0,19033.0,Linares,Nuevo León,19033,Linares,1.0,True
+19.0,19034.0,Marín,Nuevo León,19034,Marín,1.0,True
+19.0,19036.0,Mier y Noriega,Nuevo León,19036,Mier y Noriega,1.0,True
+19.0,19037.0,Mina,Nuevo León,19037,Mina,1.0,True
+19.0,19038.0,Montemorelos,Nuevo León,19038,Montemorelos,1.0,True
+19.0,19039.0,Monterrey,Nuevo León,19039,Monterrey,1.0,True
+19.0,19041.0,Pesquería,Nuevo León,19041,Pesquería,1.0,True
+19.0,19042.0,Los Ramones,Nuevo León,19042,Los Ramones,1.0,True
+19.0,19044.0,Sabinas Hidalgo,Nuevo León,19044,Sabinas Hidalgo,1.0,True
+19.0,19045.0,Salinas Victoria,Nuevo León,19045,Salinas Victoria,1.0,True
+19.0,19046.0,San Nicolás de los Garza,Nuevo León,19046,San Nicolás de los Garza,1.0,True
+19.0,19047.0,Hidalgo,Nuevo León,19047,Hidalgo,1.0,True
+19.0,19048.0,Santa Catarina,Nuevo León,19048,Santa Catarina,1.0,True
+19.0,19049.0,Santiago,Nuevo León,19049,Santiago,1.0,True
+19.0,19050.0,Vallecillo,Nuevo León,19050,Vallecillo,1.0,True
+19.0,19051.0,Villaldama,Nuevo León,19051,Villaldama,1.0,True
+20.0,20001.0,Abejones,Oaxaca,20001,Abejones,1.0,True
+20.0,20002.0,Acatlán de Pérez Figueroa,Oaxaca,20002,Acatlán de Pérez Figueroa,1.0,True
+20.0,20003.0,Asunción Cacalotepec,Oaxaca,20003,Asunción Cacalotepec,1.0,True
+20.0,20004.0,Asunción Cuyotepeji,Oaxaca,20004,Asunción Cuyotepeji,1.0,True
+20.0,20005.0,Asunción Ixtaltepec,Oaxaca,20005,Asunción Ixtaltepec,1.0,True
+20.0,20006.0,Asunción Nochixtlán,Oaxaca,20006,Asunción Nochixtlán,1.0,True
+20.0,20007.0,Asunción Ocotlán,Oaxaca,20007,Asunción Ocotlán,1.0,True
+20.0,20008.0,Asunción Tlacolulita,Oaxaca,20008,Asunción Tlacolulita,1.0,True
+20.0,20009.0,Ayotzintepec,Oaxaca,20009,Ayotzintepec,1.0,True
+20.0,20010.0,El Barrio de la Soledad,Oaxaca,20010,El Barrio de la Soledad,1.0,True
+20.0,20011.0,Calihualá,Oaxaca,20011,Calihualá,1.0,True
+20.0,20012.0,Candelaria Loxicha,Oaxaca,20012,Candelaria Loxicha,1.0,True
+20.0,20013.0,Ciénega de Zimatlán,Oaxaca,20013,Ciénega de Zimatlán,1.0,True
+20.0,20014.0,Ciudad Ixtepec,Oaxaca,20014,Ciudad Ixtepec,1.0,True
+20.0,20015.0,Coatecas Altas,Oaxaca,20015,Coatecas Altas,1.0,True
+20.0,20016.0,Coicoyán de las Flores,Oaxaca,20016,Coicoyán de las Flores,1.0,True
+20.0,20017.0,La Compañía,Oaxaca,20017,La Compañía,1.0,True
+20.0,20018.0,Concepción Buenavista,Oaxaca,20018,Concepción Buenavista,1.0,True
+20.0,20019.0,Concepción Pápalo,Oaxaca,20019,Concepción Pápalo,1.0,True
+20.0,20020.0,Constancia del Rosario,Oaxaca,20020,Constancia del Rosario,1.0,True
+20.0,20021.0,Cosolapa,Oaxaca,20021,Cosolapa,1.0,True
+20.0,20022.0,Cosoltepec,Oaxaca,20022,Cosoltepec,1.0,True
+20.0,20023.0,Cuilápam de Guerrero,Oaxaca,20023,Cuilápam de Guerrero,1.0,True
+20.0,20024.0,Cuyamecalco Villa de Zaragoza,Oaxaca,20024,Cuyamecalco Villa de Zaragoza,1.0,True
+20.0,20025.0,Chahuites,Oaxaca,20025,Chahuites,1.0,True
+20.0,20026.0,Chalcatongo de Hidalgo,Oaxaca,20026,Chalcatongo de Hidalgo,1.0,True
+20.0,20027.0,Chiquihuitlán de Benito Juárez,Oaxaca,20027,Chiquihuitlán de Benito Juárez,1.0,True
+20.0,20028.0,Heroica Ciudad de Ejutla de Crespo,Oaxaca,20028,Heroica Ciudad de Ejutla de Crespo,1.0,True
+20.0,20029.0,Eloxochitlán de Flores Magón,Oaxaca,20029,Eloxochitlán de Flores Magón,1.0,True
+20.0,20030.0,El Espinal,Oaxaca,20030,El Espinal,1.0,True
+20.0,20031.0,Tamazulápam del Espíritu Santo,Oaxaca,20031,Tamazulápam del Espíritu Santo,1.0,True
+20.0,20032.0,Fresnillo de Trujano,Oaxaca,20032,Fresnillo de Trujano,1.0,True
+20.0,20033.0,Guadalupe Etla,Oaxaca,20033,Guadalupe Etla,1.0,True
+20.0,20034.0,Guadalupe de Ramírez,Oaxaca,20034,Guadalupe de Ramírez,1.0,True
+20.0,20035.0,Guelatao de Juárez,Oaxaca,20035,Guelatao de Juárez,1.0,True
+20.0,20036.0,Guevea de Humboldt,Oaxaca,20036,Guevea de Humboldt,1.0,True
+20.0,20037.0,Mesones Hidalgo,Oaxaca,20037,Mesones Hidalgo,1.0,True
+20.0,20038.0,Villa Hidalgo,Oaxaca,20038,Villa Hidalgo Yalálag,0.7741935483870968,True
+20.0,20039.0,Heroica Ciudad de Huajuapan de León,Oaxaca,20039,Heroica Ciudad de Huajuapan de León,1.0,True
+20.0,20040.0,Huautepec,Oaxaca,20040,Huautepec,1.0,True
+20.0,20041.0,Huautla de Jiménez,Oaxaca,20041,Huautla de Jiménez,1.0,True
+20.0,20042.0,Ixtlán de Juárez,Oaxaca,20042,Ixtlán de Juárez,1.0,True
+20.0,20043.0,Juchitán de Zaragoza,Oaxaca,20043,Heroica Ciudad de Juchitán de Zaragoza,0.7058823529411765,True
+20.0,20044.0,Loma Bonita,Oaxaca,20044,Loma Bonita,1.0,True
+20.0,20045.0,Magdalena Apasco,Oaxaca,20045,Magdalena Apasco,1.0,True
+20.0,20046.0,Magdalena Jaltepec,Oaxaca,20046,Magdalena Jaltepec,1.0,True
+20.0,20047.0,Santa Magdalena Jicotlán,Oaxaca,20047,Santa Magdalena Jicotlán,1.0,True
+20.0,20048.0,Magdalena Mixtepec,Oaxaca,20048,Magdalena Mixtepec,1.0,True
+20.0,20049.0,Magdalena Ocotlán,Oaxaca,20049,Magdalena Ocotlán,1.0,True
+20.0,20050.0,Magdalena Peñasco,Oaxaca,20050,Magdalena Peñasco,1.0,True
+20.0,20051.0,Magdalena Teitipac,Oaxaca,20051,Magdalena Teitipac,1.0,True
+20.0,20052.0,Magdalena Tequisistlán,Oaxaca,20052,Magdalena Tequisistlán,1.0,True
+20.0,20053.0,Magdalena Tlacotepec,Oaxaca,20053,Magdalena Tlacotepec,1.0,True
+20.0,20054.0,Magdalena Zahuatlán,Oaxaca,20054,Magdalena Zahuatlán,1.0,True
+20.0,20055.0,Mariscala de Juárez,Oaxaca,20055,Mariscala de Juárez,1.0,True
+20.0,20056.0,Mártires de Tacubaya,Oaxaca,20056,Mártires de Tacubaya,1.0,True
+20.0,20057.0,Matías Romero Avendaño,Oaxaca,20057,Matías Romero Avendaño,1.0,True
+20.0,20058.0,Mazatlán Villa de Flores,Oaxaca,20058,Mazatlán Villa de Flores,1.0,True
+20.0,20059.0,Miahuatlán de Porfirio Díaz,Oaxaca,20059,Miahuatlán de Porfirio Díaz,1.0,True
+20.0,20060.0,Mixistlán de la Reforma,Oaxaca,20060,Mixistlán de la Reforma,1.0,True
+20.0,20061.0,Monjas,Oaxaca,20061,Monjas,1.0,True
+20.0,20064.0,Nejapa de Madero,Oaxaca,20064,Nejapa de Madero,1.0,True
+20.0,20065.0,Ixpantepec Nieves,Oaxaca,20065,Ixpantepec Nieves,1.0,True
+20.0,20066.0,Santiago Niltepec,Oaxaca,20066,Santiago Niltepec,1.0,True
+20.0,20067.0,Oaxaca de Juárez,Oaxaca,20067,Oaxaca de Juárez,1.0,True
+20.0,20068.0,Ocotlán de Morelos,Oaxaca,20068,Ocotlán de Morelos,1.0,True
+20.0,20069.0,La Pe,Oaxaca,20069,La Pe,1.0,True
+20.0,20070.0,Pinotepa de Don Luis,Oaxaca,20070,Pinotepa de Don Luis,1.0,True
+20.0,20071.0,Pluma Hidalgo,Oaxaca,20071,Pluma Hidalgo,1.0,True
+20.0,20072.0,San José del Progreso,Oaxaca,20072,San José del Progreso,1.0,True
+20.0,20073.0,Putla Villa de Guerrero,Oaxaca,20073,Putla Villa de Guerrero,1.0,True
+20.0,20074.0,Santa Catarina Quioquitani,Oaxaca,20074,Santa Catarina Quioquitani,1.0,True
+20.0,20075.0,Reforma de Pineda,Oaxaca,20075,Reforma de Pineda,1.0,True
+20.0,20076.0,La Reforma,Oaxaca,20076,La Reforma,1.0,True
+20.0,20079.0,Salina Cruz,Oaxaca,20079,Salina Cruz,1.0,True
+20.0,20080.0,San Agustín Amatengo,Oaxaca,20080,San Agustín Amatengo,1.0,True
+20.0,20082.0,San Agustín Chayuco,Oaxaca,20082,San Agustín Chayuco,1.0,True
+20.0,20084.0,San Agustín Etla,Oaxaca,20084,San Agustín Etla,1.0,True
+20.0,20085.0,San Agustín Loxicha,Oaxaca,20085,San Agustín Loxicha,1.0,True
+20.0,20086.0,San Agustín Tlacotepec,Oaxaca,20086,San Agustín Tlacotepec,1.0,True
+20.0,20088.0,San Andrés Cabecera Nueva,Oaxaca,20088,San Andrés Cabecera Nueva,1.0,True
+20.0,20090.0,San Andrés Huaxpaltepec,Oaxaca,20090,San Andrés Huaxpaltepec,1.0,True
+20.0,20092.0,San Andrés Ixtlahuaca,Oaxaca,20092,San Andrés Ixtlahuaca,1.0,True
+20.0,20093.0,San Andrés Lagunas,Oaxaca,20093,San Andrés Lagunas,1.0,True
+20.0,20094.0,San Andrés Nuxiño,Oaxaca,20094,San Andrés Nuxiño,1.0,True
+20.0,20095.0,San Andrés Paxtlán,Oaxaca,20095,San Andrés Paxtlán,1.0,True
+20.0,20098.0,San Andrés Teotilálpam,Oaxaca,20098,San Andrés Teotilálpam,1.0,True
+20.0,20101.0,San Andrés Zabache,Oaxaca,20101,San Andrés Zabache,1.0,True
+20.0,20102.0,San Andrés Zautla,Oaxaca,20102,San Andrés Zautla,1.0,True
+20.0,20106.0,San Antonio Acutla,Oaxaca,20106,San Antonio Acutla,1.0,True
+20.0,20107.0,San Antonio de la Cal,Oaxaca,20107,San Antonio de la Cal,1.0,True
+20.0,20108.0,San Antonio Huitepec,Oaxaca,20108,San Antonio Huitepec,1.0,True
+20.0,20110.0,San Antonio Sinicahua,Oaxaca,20110,San Antonio Sinicahua,1.0,True
+20.0,20111.0,San Antonio Tepetlapa,Oaxaca,20111,San Antonio Tepetlapa,1.0,True
+20.0,20112.0,San Baltazar Chichicápam,Oaxaca,20112,San Baltazar Chichicápam,1.0,True
+20.0,20113.0,San Baltazar Loxicha,Oaxaca,20113,San Baltazar Loxicha,1.0,True
+20.0,20114.0,San Baltazar Yatzachi el Bajo,Oaxaca,20114,San Baltazar Yatzachi el Bajo,1.0,True
+20.0,20115.0,San Bartolo Coyotepec,Oaxaca,20115,San Bartolo Coyotepec,1.0,True
+20.0,20116.0,San Bartolomé Ayautla,Oaxaca,20116,San Bartolomé Ayautla,1.0,True
+20.0,20117.0,San Bartolomé Loxicha,Oaxaca,20117,San Bartolomé Loxicha,1.0,True
+20.0,20118.0,San Bartolomé Quialana,Oaxaca,20118,San Bartolomé Quialana,1.0,True
+20.0,20121.0,San Bartolo Soyaltepec,Oaxaca,20121,San Bartolo Soyaltepec,1.0,True
+20.0,20122.0,San Bartolo Yautepec,Oaxaca,20122,San Bartolo Yautepec,1.0,True
+20.0,20123.0,San Bernardo Mixtepec,Oaxaca,20123,San Bernardo Mixtepec,1.0,True
+20.0,20124.0,San Blas Atempa,Oaxaca,20124,Heroica Villa de San Blas Atempa,0.65,True
+20.0,20125.0,San Carlos Yautepec,Oaxaca,20125,San Carlos Yautepec,1.0,True
+20.0,20126.0,San Cristóbal Amatlán,Oaxaca,20126,San Cristóbal Amatlán,1.0,True
+20.0,20127.0,San Cristóbal Amoltepec,Oaxaca,20127,San Cristóbal Amoltepec,1.0,True
+20.0,20129.0,San Cristóbal Suchixtlahuaca,Oaxaca,20129,San Cristóbal Suchixtlahuaca,1.0,True
+20.0,20130.0,San Dionisio del Mar,Oaxaca,20130,San Dionisio del Mar,1.0,True
+20.0,20131.0,San Dionisio Ocotepec,Oaxaca,20131,San Dionisio Ocotepec,1.0,True
+20.0,20132.0,San Dionisio Ocotlán,Oaxaca,20132,San Dionisio Ocotlán,1.0,True
+20.0,20133.0,San Esteban Atatlahuca,Oaxaca,20133,San Esteban Atatlahuca,1.0,True
+20.0,20134.0,San Felipe Jalapa de Díaz,Oaxaca,20134,San Felipe Jalapa de Díaz,1.0,True
+20.0,20136.0,San Felipe Usila,Oaxaca,20136,San Felipe Usila,1.0,True
+20.0,20137.0,San Francisco Cahuacuá,Oaxaca,20137,San Francisco Cahuacuá,1.0,True
+20.0,20139.0,San Francisco Chapulapa,Oaxaca,20139,San Francisco Chapulapa,1.0,True
+20.0,20140.0,San Francisco Chindúa,Oaxaca,20140,San Francisco Chindúa,1.0,True
+20.0,20141.0,San Francisco del Mar,Oaxaca,20141,San Francisco del Mar,1.0,True
+20.0,20143.0,San Francisco Ixhuatán,Oaxaca,20143,San Francisco Ixhuatán,1.0,True
+20.0,20146.0,San Francisco Logueche,Oaxaca,20146,San Francisco Logueche,1.0,True
+20.0,20148.0,San Francisco Ozolotepec,Oaxaca,20148,San Francisco Ozolotepec,1.0,True
+20.0,20149.0,San Francisco Sola,Oaxaca,20149,San Francisco Sola,1.0,True
+20.0,20150.0,San Francisco Telixtlahuaca,Oaxaca,20150,San Francisco Telixtlahuaca,1.0,True
+20.0,20151.0,San Francisco Teopan,Oaxaca,20151,San Francisco Teopan,1.0,True
+20.0,20152.0,San Francisco Tlapancingo,Oaxaca,20152,San Francisco Tlapancingo,1.0,True
+20.0,20153.0,San Gabriel Mixtepec,Oaxaca,20153,San Gabriel Mixtepec,1.0,True
+20.0,20154.0,San Ildefonso Amatlán,Oaxaca,20154,San Ildefonso Amatlán,1.0,True
+20.0,20155.0,San Ildefonso Sola,Oaxaca,20155,San Ildefonso Sola,1.0,True
+20.0,20158.0,San Jacinto Tlacotepec,Oaxaca,20158,San Jacinto Tlacotepec,1.0,True
+20.0,20159.0,San Jerónimo Coatlán,Oaxaca,20159,San Jerónimo Coatlán,1.0,True
+20.0,20161.0,San Jerónimo Sosola,Oaxaca,20161,San Jerónimo Sosola,1.0,True
+20.0,20163.0,San Jerónimo Tecóatl,Oaxaca,20163,San Jerónimo Tecóatl,1.0,True
+20.0,20164.0,San Jorge Nuchita,Oaxaca,20164,San Jorge Nuchita,1.0,True
+20.0,20165.0,San José Ayuquila,Oaxaca,20165,San José Ayuquila,1.0,True
+20.0,20166.0,San José Chiltepec,Oaxaca,20166,San José Chiltepec,1.0,True
+20.0,20167.0,San José del Peñasco,Oaxaca,20167,San José del Peñasco,1.0,True
+20.0,20169.0,San José Independencia,Oaxaca,20169,San José Independencia,1.0,True
+20.0,20170.0,San José Lachiguiri,Oaxaca,20170,San José Lachiguiri,1.0,True
+20.0,20171.0,San José Tenango,Oaxaca,20171,San José Tenango,1.0,True
+20.0,20174.0,Ánimas Trujano,Oaxaca,20174,Ánimas Trujano,1.0,True
+20.0,20175.0,San Juan Bautista Atatlahuca,Oaxaca,20175,San Juan Bautista Atatlahuca,1.0,True
+20.0,20176.0,San Juan Bautista Coixtlahuaca,Oaxaca,20176,San Juan Bautista Coixtlahuaca,1.0,True
+20.0,20177.0,San Juan Bautista Cuicatlán,Oaxaca,20177,San Juan Bautista Cuicatlán,1.0,True
+20.0,20179.0,San Juan Bautista Jayacatlán,Oaxaca,20179,San Juan Bautista Jayacatlán,1.0,True
+20.0,20180.0,San Juan Bautista Lo de Soto,Oaxaca,20180,San Juan Bautista Lo de Soto,1.0,True
+20.0,20181.0,San Juan Bautista Suchitepec,Oaxaca,20181,San Juan Bautista Suchitepec,1.0,True
+20.0,20183.0,San Juan Bautista Tlachichilco,Oaxaca,20183,San Juan Bautista Tlachichilco,1.0,True
+20.0,20184.0,San Juan Bautista Tuxtepec,Oaxaca,20184,San Juan Bautista Tuxtepec,1.0,True
+20.0,20185.0,San Juan Cacahuatepec,Oaxaca,20185,San Juan Cacahuatepec,1.0,True
+20.0,20186.0,San Juan Cieneguilla,Oaxaca,20186,San Juan Cieneguilla,1.0,True
+20.0,20187.0,San Juan Coatzóspam,Oaxaca,20187,San Juan Coatzóspam,1.0,True
+20.0,20188.0,San Juan Colorado,Oaxaca,20188,San Juan Colorado,1.0,True
+20.0,20189.0,San Juan Comaltepec,Oaxaca,20189,San Juan Comaltepec,1.0,True
+20.0,20190.0,San Juan Cotzocón,Oaxaca,20190,San Juan Cotzocón,1.0,True
+20.0,20192.0,San Juan Chilateca,Oaxaca,20192,San Juan Chilateca,1.0,True
+20.0,20194.0,San Juan del Río,Oaxaca,20194,San Juan del Río,1.0,True
+20.0,20195.0,San Juan Diuxi,Oaxaca,20195,San Juan Diuxi,1.0,True
+20.0,20198.0,San Juan Guichicovi,Oaxaca,20198,San Juan Guichicovi,1.0,True
+20.0,20199.0,San Juan Ihualtepec,Oaxaca,20199,San Juan Ihualtepec,1.0,True
+20.0,20200.0,San Juan Juquila Mixes,Oaxaca,20200,San Juan Juquila Mixes,1.0,True
+20.0,20201.0,San Juan Juquila Vijanos,Oaxaca,20201,San Juan Juquila Vijanos,1.0,True
+20.0,20202.0,San Juan Lachao,Oaxaca,20202,San Juan Lachao,1.0,True
+20.0,20203.0,San Juan Lachigalla,Oaxaca,20203,San Juan Lachigalla,1.0,True
+20.0,20204.0,San Juan Lajarcia,Oaxaca,20204,San Juan Lajarcia,1.0,True
+20.0,20205.0,San Juan Lalana,Oaxaca,20205,San Juan Lalana,1.0,True
+20.0,20206.0,San Juan de los Cués,Oaxaca,20206,San Juan de los Cués,1.0,True
+20.0,20207.0,San Juan Mazatlán,Oaxaca,20207,San Juan Mazatlán,1.0,True
+20.0,20210.0,San Juan Ñumí,Oaxaca,20210,San Juan Ñumí,1.0,True
+20.0,20211.0,San Juan Ozolotepec,Oaxaca,20211,San Juan Ozolotepec,1.0,True
+20.0,20212.0,San Juan Petlapa,Oaxaca,20212,San Juan Petlapa,1.0,True
+20.0,20213.0,San Juan Quiahije,Oaxaca,20213,San Juan Quiahije,1.0,True
+20.0,20214.0,San Juan Quiotepec,Oaxaca,20214,San Juan Quiotepec,1.0,True
+20.0,20217.0,San Juan Tamazola,Oaxaca,20217,San Juan Tamazola,1.0,True
+20.0,20221.0,San Juan Teposcolula,Oaxaca,20221,San Juan Teposcolula,1.0,True
+20.0,20224.0,San Juan Yucuita,Oaxaca,20224,San Juan Yucuita,1.0,True
+20.0,20225.0,San Lorenzo,Oaxaca,20225,San Lorenzo,1.0,True
+20.0,20227.0,San Lorenzo Cacaotepec,Oaxaca,20227,San Lorenzo Cacaotepec,1.0,True
+20.0,20229.0,San Lorenzo Texmelúcan,Oaxaca,20229,San Lorenzo Texmelúcan,1.0,True
+20.0,20230.0,San Lorenzo Victoria,Oaxaca,20230,San Lorenzo Victoria,1.0,True
+20.0,20231.0,San Lucas Camotlán,Oaxaca,20231,San Lucas Camotlán,1.0,True
+20.0,20232.0,San Lucas Ojitlán,Oaxaca,20232,San Lucas Ojitlán,1.0,True
+20.0,20233.0,San Lucas Quiaviní,Oaxaca,20233,San Lucas Quiaviní,1.0,True
+20.0,20234.0,San Lucas Zoquiápam,Oaxaca,20234,San Lucas Zoquiápam,1.0,True
+20.0,20235.0,San Luis Amatlán,Oaxaca,20235,San Luis Amatlán,1.0,True
+20.0,20236.0,San Marcial Ozolotepec,Oaxaca,20236,San Marcial Ozolotepec,1.0,True
+20.0,20237.0,San Marcos Arteaga,Oaxaca,20237,San Marcos Arteaga,1.0,True
+20.0,20239.0,San Martín Huamelúlpam,Oaxaca,20239,San Martín Huamelúlpam,1.0,True
+20.0,20240.0,San Martín Itunyoso,Oaxaca,20240,San Martín Itunyoso,1.0,True
+20.0,20241.0,San Martín Lachilá,Oaxaca,20241,San Martín Lachilá,1.0,True
+20.0,20242.0,San Martín Peras,Oaxaca,20242,San Martín Peras,1.0,True
+20.0,20243.0,San Martín Tilcajete,Oaxaca,20243,San Martín Tilcajete,1.0,True
+20.0,20244.0,San Martín Toxpalan,Oaxaca,20244,San Martín Toxpalan,1.0,True
+20.0,20246.0,San Mateo Cajonos,Oaxaca,20246,San Mateo Cajonos,1.0,True
+20.0,20247.0,Capulálpam de Méndez,Oaxaca,20247,Capulálpam de Méndez,1.0,True
+20.0,20248.0,San Mateo del Mar,Oaxaca,20248,San Mateo del Mar,1.0,True
+20.0,20249.0,San Mateo Yoloxochitlán,Oaxaca,20249,San Mateo Yoloxochitlán,1.0,True
+20.0,20250.0,San Mateo Etlatongo,Oaxaca,20250,San Mateo Etlatongo,1.0,True
+20.0,20252.0,San Mateo Peñasco,Oaxaca,20252,San Mateo Peñasco,1.0,True
+20.0,20253.0,San Mateo Piñas,Oaxaca,20253,San Mateo Piñas,1.0,True
+20.0,20254.0,San Mateo Río Hondo,Oaxaca,20254,San Mateo Río Hondo,1.0,True
+20.0,20259.0,San Miguel Ahuehuetitlán,Oaxaca,20259,San Miguel Ahuehuetitlán,1.0,True
+20.0,20261.0,San Miguel Amatitlán,Oaxaca,20261,San Miguel Amatitlán,1.0,True
+20.0,20262.0,San Miguel Amatlán,Oaxaca,20262,San Miguel Amatlán,1.0,True
+20.0,20263.0,San Miguel Coatlán,Oaxaca,20263,San Miguel Coatlán,1.0,True
+20.0,20264.0,San Miguel Chicahua,Oaxaca,20264,San Miguel Chicahua,1.0,True
+20.0,20265.0,San Miguel Chimalapa,Oaxaca,20265,San Miguel Chimalapa,1.0,True
+20.0,20266.0,San Miguel del Puerto,Oaxaca,20266,San Miguel del Puerto,1.0,True
+20.0,20268.0,San Miguel Ejutla,Oaxaca,20268,San Miguel Ejutla,1.0,True
+20.0,20269.0,San Miguel el Grande,Oaxaca,20269,San Miguel el Grande,1.0,True
+20.0,20271.0,San Miguel Mixtepec,Oaxaca,20271,San Miguel Mixtepec,1.0,True
+20.0,20272.0,San Miguel Panixtlahuaca,Oaxaca,20272,San Miguel Panixtlahuaca,1.0,True
+20.0,20273.0,San Miguel Peras,Oaxaca,20273,San Miguel Peras,1.0,True
+20.0,20274.0,San Miguel Piedras,Oaxaca,20274,San Miguel Piedras,1.0,True
+20.0,20275.0,San Miguel Quetzaltepec,Oaxaca,20275,San Miguel Quetzaltepec,1.0,True
+20.0,20277.0,Villa Sola de Vega,Oaxaca,20277,Villa Sola de Vega,1.0,True
+20.0,20278.0,San Miguel Soyaltepec,Oaxaca,20278,San Miguel Soyaltepec,1.0,True
+20.0,20282.0,San Miguel Tenango,Oaxaca,20282,San Miguel Tenango,1.0,True
+20.0,20284.0,San Miguel Tilquiápam,Oaxaca,20284,San Miguel Tilquiápam,1.0,True
+20.0,20285.0,San Miguel Tlacamama,Oaxaca,20285,San Miguel Tlacamama,1.0,True
+20.0,20286.0,San Miguel Tlacotepec,Oaxaca,20286,San Miguel Tlacotepec,1.0,True
+20.0,20289.0,San Nicolás,Oaxaca,20289,San Nicolás,1.0,True
+20.0,20291.0,San Pablo Coatlán,Oaxaca,20291,San Pablo Coatlán,1.0,True
+20.0,20292.0,San Pablo Cuatro Venados,Oaxaca,20292,San Pablo Cuatro Venados,1.0,True
+20.0,20293.0,San Pablo Etla,Oaxaca,20293,San Pablo Etla,1.0,True
+20.0,20294.0,San Pablo Huitzo,Oaxaca,20294,San Pablo Huitzo,1.0,True
+20.0,20295.0,San Pablo Huixtepec,Oaxaca,20295,San Pablo Huixtepec,1.0,True
+20.0,20297.0,San Pablo Tijaltepec,Oaxaca,20297,San Pablo Tijaltepec,1.0,True
+20.0,20298.0,San Pablo Villa de Mitla,Oaxaca,20298,San Pablo Villa de Mitla,1.0,True
+20.0,20299.0,San Pablo Yaganiza,Oaxaca,20299,San Pablo Yaganiza,1.0,True
+20.0,20300.0,San Pedro Amuzgos,Oaxaca,20300,San Pedro Amuzgos,1.0,True
+20.0,20301.0,San Pedro Apóstol,Oaxaca,20301,San Pedro Apóstol,1.0,True
+20.0,20302.0,San Pedro Atoyac,Oaxaca,20302,San Pedro Atoyac,1.0,True
+20.0,20303.0,San Pedro Cajonos,Oaxaca,20303,San Pedro Cajonos,1.0,True
+20.0,20305.0,San Pedro Comitancillo,Oaxaca,20305,San Pedro Comitancillo,1.0,True
+20.0,20306.0,San Pedro el Alto,Oaxaca,20306,San Pedro el Alto,1.0,True
+20.0,20307.0,San Pedro Huamelula,Oaxaca,20307,San Pedro Huamelula,1.0,True
+20.0,20308.0,San Pedro Huilotepec,Oaxaca,20308,San Pedro Huilotepec,1.0,True
+20.0,20309.0,San Pedro Ixcatlán,Oaxaca,20309,San Pedro Ixcatlán,1.0,True
+20.0,20310.0,San Pedro Ixtlahuaca,Oaxaca,20310,San Pedro Ixtlahuaca,1.0,True
+20.0,20312.0,San Pedro Jicayán,Oaxaca,20312,San Pedro Jicayán,1.0,True
+20.0,20314.0,San Pedro Juchatengo,Oaxaca,20314,San Pedro Juchatengo,1.0,True
+20.0,20315.0,San Pedro Mártir,Oaxaca,20315,San Pedro Mártir,1.0,True
+20.0,20316.0,San Pedro Mártir Quiechapa,Oaxaca,20316,San Pedro Mártir Quiechapa,1.0,True
+20.0,20317.0,San Pedro Mártir Yucuxaco,Oaxaca,20317,San Pedro Mártir Yucuxaco,1.0,True
+20.0,20318.0,San Pedro Mixtepec (Distrito 22),Oaxaca,20318,San Pedro Mixtepec,0.7619047619047619,True
+20.0,20319.0,San Pedro Mixtepec (Distrito 26),Oaxaca,20319,San Pedro Mixtepec,0.7619047619047619,True
+20.0,20320.0,San Pedro Molinos,Oaxaca,20320,San Pedro Molinos,1.0,True
+20.0,20323.0,San Pedro Ocotepec,Oaxaca,20323,San Pedro Ocotepec,1.0,True
+20.0,20324.0,San Pedro Pochutla,Oaxaca,20324,San Pedro Pochutla,1.0,True
+20.0,20325.0,San Pedro Quiatoni,Oaxaca,20325,San Pedro Quiatoni,1.0,True
+20.0,20326.0,San Pedro Sochiápam,Oaxaca,20326,San Pedro Sochiápam,1.0,True
+20.0,20327.0,San Pedro Tapanatepec,Oaxaca,20327,San Pedro Tapanatepec,1.0,True
+20.0,20328.0,San Pedro Taviche,Oaxaca,20328,San Pedro Taviche,1.0,True
+20.0,20329.0,San Pedro Teozacoalco,Oaxaca,20329,San Pedro Teozacoalco,1.0,True
+20.0,20330.0,San Pedro Teutila,Oaxaca,20330,San Pedro Teutila,1.0,True
+20.0,20332.0,San Pedro Topiltepec,Oaxaca,20332,San Pedro Topiltepec,1.0,True
+20.0,20333.0,San Pedro Totolápam,Oaxaca,20333,San Pedro Totolápam,1.0,True
+20.0,20334.0,Villa de Tututepec,Oaxaca,20334,Villa de Tututepec,1.0,True
+20.0,20337.0,San Pedro y San Pablo Ayutla,Oaxaca,20337,San Pedro y San Pablo Ayutla,1.0,True
+20.0,20338.0,Villa de Etla,Oaxaca,20338,Villa de Etla,1.0,True
+20.0,20339.0,San Pedro y San Pablo Teposcolula,Oaxaca,20339,San Pedro y San Pablo Teposcolula,1.0,True
+20.0,20344.0,San Sebastián Coatlán,Oaxaca,20344,San Sebastián Coatlán,1.0,True
+20.0,20345.0,San Sebastián Ixcapa,Oaxaca,20345,San Sebastián Ixcapa,1.0,True
+20.0,20347.0,San Sebastián Río Hondo,Oaxaca,20347,San Sebastián Río Hondo,1.0,True
+20.0,20348.0,San Sebastián Tecomaxtlahuaca,Oaxaca,20348,San Sebastián Tecomaxtlahuaca,1.0,True
+20.0,20350.0,San Sebastián Tutla,Oaxaca,20350,San Sebastián Tutla,1.0,True
+20.0,20353.0,Santa Ana,Oaxaca,20353,Santa Ana,1.0,True
+20.0,20354.0,Santa Ana Ateixtlahuaca,Oaxaca,20354,Santa Ana Ateixtlahuaca,1.0,True
+20.0,20355.0,Santa Ana Cuauhtémoc,Oaxaca,20355,Santa Ana Cuauhtémoc,1.0,True
+20.0,20357.0,Santa Ana Tavela,Oaxaca,20357,Santa Ana Tavela,1.0,True
+20.0,20358.0,Santa Ana Tlapacoyan,Oaxaca,20358,Santa Ana Tlapacoyan,1.0,True
+20.0,20360.0,Santa Ana Zegache,Oaxaca,20360,Santa Ana Zegache,1.0,True
+20.0,20361.0,Santa Catalina Quierí,Oaxaca,20361,Santa Catalina Quierí,1.0,True
+20.0,20362.0,Santa Catarina Cuixtla,Oaxaca,20362,Santa Catarina Cuixtla,1.0,True
+20.0,20363.0,Santa Catarina Ixtepeji,Oaxaca,20363,Santa Catarina Ixtepeji,1.0,True
+20.0,20364.0,Santa Catarina Juquila,Oaxaca,20364,Santa Catarina Juquila,1.0,True
+20.0,20365.0,Santa Catarina Lachatao,Oaxaca,20365,Santa Catarina Lachatao,1.0,True
+20.0,20366.0,Santa Catarina Loxicha,Oaxaca,20366,Santa Catarina Loxicha,1.0,True
+20.0,20367.0,Santa Catarina Mechoacán,Oaxaca,20367,Santa Catarina Mechoacán,1.0,True
+20.0,20368.0,Santa Catarina Minas,Oaxaca,20368,Santa Catarina Minas,1.0,True
+20.0,20369.0,Santa Catarina Quiané,Oaxaca,20369,Santa Catarina Quiané,1.0,True
+20.0,20370.0,Santa Catarina Tayata,Oaxaca,20370,Santa Catarina Tayata,1.0,True
+20.0,20374.0,Santa Cruz Acatepec,Oaxaca,20374,Santa Cruz Acatepec,1.0,True
+20.0,20376.0,Santa Cruz de Bravo,Oaxaca,20376,Santa Cruz de Bravo,1.0,True
+20.0,20377.0,Santa Cruz Itundujia,Oaxaca,20377,Santa Cruz Itundujia,1.0,True
+20.0,20378.0,Santa Cruz Mixtepec,Oaxaca,20378,Santa Cruz Mixtepec,1.0,True
+20.0,20379.0,Santa Cruz Nundaco,Oaxaca,20379,Santa Cruz Nundaco,1.0,True
+20.0,20382.0,Santa Cruz Tacahua,Oaxaca,20382,Santa Cruz Tacahua,1.0,True
+20.0,20383.0,Santa Cruz Tayata,Oaxaca,20383,Santa Cruz Tayata,1.0,True
+20.0,20385.0,Santa Cruz Xoxocotlán,Oaxaca,20385,Santa Cruz Xoxocotlán,1.0,True
+20.0,20386.0,Santa Cruz Zenzontepec,Oaxaca,20386,Santa Cruz Zenzontepec,1.0,True
+20.0,20388.0,Santa Inés del Monte,Oaxaca,20388,Santa Inés del Monte,1.0,True
+20.0,20389.0,Santa Inés Yatzeche,Oaxaca,20389,Santa Inés Yatzeche,1.0,True
+20.0,20390.0,Santa Lucía del Camino,Oaxaca,20390,Santa Lucía del Camino,1.0,True
+20.0,20391.0,Santa Lucía Miahuatlán,Oaxaca,20391,Santa Lucía Miahuatlán,1.0,True
+20.0,20392.0,Santa Lucía Monteverde,Oaxaca,20392,Santa Lucía Monteverde,1.0,True
+20.0,20393.0,Santa Lucía Ocotlán,Oaxaca,20393,Santa Lucía Ocotlán,1.0,True
+20.0,20394.0,Santa María Alotepec,Oaxaca,20394,Santa María Alotepec,1.0,True
+20.0,20396.0,Santa María la Asunción,Oaxaca,20396,Santa María la Asunción,1.0,True
+20.0,20397.0,Heroica Ciudad de Tlaxiaco,Oaxaca,20397,Heroica Ciudad de Tlaxiaco,1.0,True
+20.0,20398.0,Ayoquezco de Aldama,Oaxaca,20398,Ayoquezco de Aldama,1.0,True
+20.0,20399.0,Santa María Atzompa,Oaxaca,20399,Santa María Atzompa,1.0,True
+20.0,20401.0,Santa María Colotepec,Oaxaca,20401,Santa María Colotepec,1.0,True
+20.0,20402.0,Santa María Cortijo,Oaxaca,20402,Santa María Cortijo,1.0,True
+20.0,20403.0,Santa María Coyotepec,Oaxaca,20403,Santa María Coyotepec,1.0,True
+20.0,20405.0,Villa de Chilapa de Díaz,Oaxaca,20405,Villa de Chilapa de Díaz,1.0,True
+20.0,20406.0,Santa María Chilchotla,Oaxaca,20406,Santa María Chilchotla,1.0,True
+20.0,20407.0,Santa María Chimalapa,Oaxaca,20407,Santa María Chimalapa,1.0,True
+20.0,20409.0,Santa María del Tule,Oaxaca,20409,Santa María del Tule,1.0,True
+20.0,20410.0,Santa María Ecatepec,Oaxaca,20410,Santa María Ecatepec,1.0,True
+20.0,20412.0,Santa María Guienagati,Oaxaca,20412,Santa María Guienagati,1.0,True
+20.0,20413.0,Santa María Huatulco,Oaxaca,20413,Santa María Huatulco,1.0,True
+20.0,20414.0,Santa María Huazolotitlán,Oaxaca,20414,Santa María Huazolotitlán,1.0,True
+20.0,20415.0,Santa María Ipalapa,Oaxaca,20415,Santa María Ipalapa,1.0,True
+20.0,20417.0,Santa María Jacatepec,Oaxaca,20417,Santa María Jacatepec,1.0,True
+20.0,20418.0,Santa María Jalapa del Marqués,Oaxaca,20418,Santa María Jalapa del Marqués,1.0,True
+20.0,20420.0,Santa María Lachixío,Oaxaca,20420,Santa María Lachixío,1.0,True
+20.0,20421.0,Santa María Mixtequilla,Oaxaca,20421,Santa María Mixtequilla,1.0,True
+20.0,20422.0,Santa María Nativitas,Oaxaca,20422,Santa María Nativitas,1.0,True
+20.0,20424.0,Santa María Ozolotepec,Oaxaca,20424,Santa María Ozolotepec,1.0,True
+20.0,20426.0,Santa María Peñoles,Oaxaca,20426,Santa María Peñoles,1.0,True
+20.0,20427.0,Santa María Petapa,Oaxaca,20427,Santa María Petapa,1.0,True
+20.0,20428.0,Santa María Quiegolani,Oaxaca,20428,Santa María Quiegolani,1.0,True
+20.0,20429.0,Santa María Sola,Oaxaca,20429,Santa María Sola,1.0,True
+20.0,20430.0,Santa María Tataltepec,Oaxaca,20430,Santa María Tataltepec,1.0,True
+20.0,20431.0,Santa María Tecomavaca,Oaxaca,20431,Santa María Tecomavaca,1.0,True
+20.0,20433.0,Santa María Temaxcaltepec,Oaxaca,20433,Santa María Temaxcaltepec,1.0,True
+20.0,20435.0,Santa María Tepantlali,Oaxaca,20435,Santa María Tepantlali,1.0,True
+20.0,20436.0,Santa María Texcatitlán,Oaxaca,20436,Santa María Texcatitlán,1.0,True
+20.0,20437.0,Santa María Tlahuitoltepec,Oaxaca,20437,Santa María Tlahuitoltepec,1.0,True
+20.0,20439.0,Santa María Tonameca,Oaxaca,20439,Santa María Tonameca,1.0,True
+20.0,20440.0,Santa María Totolapilla,Oaxaca,20440,Santa María Totolapilla,1.0,True
+20.0,20441.0,Santa María Xadani,Oaxaca,20441,Santa María Xadani,1.0,True
+20.0,20444.0,Santa María Yolotepec,Oaxaca,20444,Santa María Yolotepec,1.0,True
+20.0,20445.0,Santa María Yosoyúa,Oaxaca,20445,Santa María Yosoyúa,1.0,True
+20.0,20446.0,Santa María Yucuhiti,Oaxaca,20446,Santa María Yucuhiti,1.0,True
+20.0,20447.0,Santa María Zacatepec,Oaxaca,20447,Santa María Zacatepec,1.0,True
+20.0,20448.0,Santa María Zaniza,Oaxaca,20448,Santa María Zaniza,1.0,True
+20.0,20449.0,Santa María Zoquitlán,Oaxaca,20449,Santa María Zoquitlán,1.0,True
+20.0,20450.0,Santiago Amoltepec,Oaxaca,20450,Santiago Amoltepec,1.0,True
+20.0,20452.0,Santiago Apóstol,Oaxaca,20452,Santiago Apóstol,1.0,True
+20.0,20453.0,Santiago Astata,Oaxaca,20453,Santiago Astata,1.0,True
+20.0,20454.0,Santiago Atitlán,Oaxaca,20454,Santiago Atitlán,1.0,True
+20.0,20455.0,Santiago Ayuquililla,Oaxaca,20455,Santiago Ayuquililla,1.0,True
+20.0,20457.0,Santiago Camotlán,Oaxaca,20457,Santiago Camotlán,1.0,True
+20.0,20458.0,Santiago Comaltepec,Oaxaca,20458,Santiago Comaltepec,1.0,True
+20.0,20459.0,Villa de Santiago Chazumba,Oaxaca,20459,Villa de Santiago Chazumba,1.0,True
+20.0,20460.0,Santiago Choápam,Oaxaca,20460,Santiago Choápam,1.0,True
+20.0,20462.0,Santiago Huajolotitlán,Oaxaca,20462,Santiago Huajolotitlán,1.0,True
+20.0,20464.0,Santiago Ihuitlán Plumas,Oaxaca,20464,Santiago Ihuitlán Plumas,1.0,True
+20.0,20466.0,Santiago Ixtayutla,Oaxaca,20466,Santiago Ixtayutla,1.0,True
+20.0,20467.0,Santiago Jamiltepec,Oaxaca,20467,Santiago Jamiltepec,1.0,True
+20.0,20468.0,Santiago Jocotepec,Oaxaca,20468,Santiago Jocotepec,1.0,True
+20.0,20469.0,Santiago Juxtlahuaca,Oaxaca,20469,Santiago Juxtlahuaca,1.0,True
+20.0,20470.0,Santiago Lachiguiri,Oaxaca,20470,Santiago Lachiguiri,1.0,True
+20.0,20472.0,Santiago Laollaga,Oaxaca,20472,Santiago Laollaga,1.0,True
+20.0,20473.0,Santiago Laxopa,Oaxaca,20473,Santiago Laxopa,1.0,True
+20.0,20474.0,Santiago Llano Grande,Oaxaca,20474,Santiago Llano Grande,1.0,True
+20.0,20475.0,Santiago Matatlán,Oaxaca,20475,Santiago Matatlán,1.0,True
+20.0,20476.0,Santiago Miltepec,Oaxaca,20476,Santiago Miltepec,1.0,True
+20.0,20477.0,Santiago Minas,Oaxaca,20477,Santiago Minas,1.0,True
+20.0,20478.0,Santiago Nacaltepec,Oaxaca,20478,Santiago Nacaltepec,1.0,True
+20.0,20480.0,Santiago Nundiche,Oaxaca,20480,Santiago Nundiche,1.0,True
+20.0,20481.0,Santiago Nuyoó,Oaxaca,20481,Santiago Nuyoó,1.0,True
+20.0,20482.0,Santiago Pinotepa Nacional,Oaxaca,20482,Santiago Pinotepa Nacional,1.0,True
+20.0,20483.0,Santiago Suchilquitongo,Oaxaca,20483,Santiago Suchilquitongo,1.0,True
+20.0,20485.0,Santiago Tapextla,Oaxaca,20485,Santiago Tapextla,1.0,True
+20.0,20486.0,Villa Tejúpam de la Unión,Oaxaca,20486,Villa Tejúpam de la Unión,1.0,True
+20.0,20487.0,Santiago Tenango,Oaxaca,20487,Santiago Tenango,1.0,True
+20.0,20488.0,Santiago Tepetlapa,Oaxaca,20488,Santiago Tepetlapa,1.0,True
+20.0,20489.0,Santiago Tetepec,Oaxaca,20489,Santiago Tetepec,1.0,True
+20.0,20490.0,Santiago Texcalcingo,Oaxaca,20490,Santiago Texcalcingo,1.0,True
+20.0,20491.0,Santiago Textitlán,Oaxaca,20491,Santiago Textitlán,1.0,True
+20.0,20492.0,Santiago Tilantongo,Oaxaca,20492,Santiago Tilantongo,1.0,True
+20.0,20494.0,Santiago Tlazoyaltepec,Oaxaca,20494,Santiago Tlazoyaltepec,1.0,True
+20.0,20495.0,Santiago Xanica,Oaxaca,20495,Santiago Xanica,1.0,True
+20.0,20496.0,Santiago Xiacuí,Oaxaca,20496,Santiago Xiacuí,1.0,True
+20.0,20497.0,Santiago Yaitepec,Oaxaca,20497,Santiago Yaitepec,1.0,True
+20.0,20498.0,Santiago Yaveo,Oaxaca,20498,Santiago Yaveo,1.0,True
+20.0,20500.0,Santiago Yosondúa,Oaxaca,20500,Santiago Yosondúa,1.0,True
+20.0,20501.0,Santiago Yucuyachi,Oaxaca,20501,Santiago Yucuyachi,1.0,True
+20.0,20502.0,Santiago Zacatepec,Oaxaca,20502,Santiago Zacatepec,1.0,True
+20.0,20505.0,Santo Domingo Ingenio,Oaxaca,20505,Santo Domingo Ingenio,1.0,True
+20.0,20506.0,Santo Domingo Albarradas,Oaxaca,20506,Santo Domingo Albarradas,1.0,True
+20.0,20507.0,Santo Domingo Armenta,Oaxaca,20507,Santo Domingo Armenta,1.0,True
+20.0,20508.0,Santo Domingo Chihuitán,Oaxaca,20508,Santo Domingo Chihuitán,1.0,True
+20.0,20509.0,Santo Domingo de Morelos,Oaxaca,20509,Santo Domingo de Morelos,1.0,True
+20.0,20510.0,Santo Domingo Ixcatlán,Oaxaca,20510,Santo Domingo Ixcatlán,1.0,True
+20.0,20511.0,Santo Domingo Nuxaá,Oaxaca,20511,Santo Domingo Nuxaá,1.0,True
+20.0,20512.0,Santo Domingo Ozolotepec,Oaxaca,20512,Santo Domingo Ozolotepec,1.0,True
+20.0,20513.0,Santo Domingo Petapa,Oaxaca,20513,Santo Domingo Petapa,1.0,True
+20.0,20515.0,Santo Domingo Tehuantepec,Oaxaca,20515,Santo Domingo Tehuantepec,1.0,True
+20.0,20516.0,Santo Domingo Teojomulco,Oaxaca,20516,Santo Domingo Teojomulco,1.0,True
+20.0,20517.0,Santo Domingo Tepuxtepec,Oaxaca,20517,Santo Domingo Tepuxtepec,1.0,True
+20.0,20520.0,Santo Domingo Tonalá,Oaxaca,20520,Santo Domingo Tonalá,1.0,True
+20.0,20523.0,Santo Domingo Yanhuitlán,Oaxaca,20523,Santo Domingo Yanhuitlán,1.0,True
+20.0,20525.0,Santo Domingo Zanatepec,Oaxaca,20525,Santo Domingo Zanatepec,1.0,True
+20.0,20526.0,Santos Reyes Nopala,Oaxaca,20526,Santos Reyes Nopala,1.0,True
+20.0,20529.0,Santos Reyes Yucuná,Oaxaca,20529,Santos Reyes Yucuná,1.0,True
+20.0,20530.0,Santo Tomás Jalieza,Oaxaca,20530,Santo Tomás Jalieza,1.0,True
+20.0,20531.0,Santo Tomás Mazaltepec,Oaxaca,20531,Santo Tomás Mazaltepec,1.0,True
+20.0,20532.0,Santo Tomás Ocotepec,Oaxaca,20532,Santo Tomás Ocotepec,1.0,True
+20.0,20533.0,Santo Tomás Tamazulapan,Oaxaca,20533,Santo Tomás Tamazulapan,1.0,True
+20.0,20534.0,San Vicente Coatlán,Oaxaca,20534,San Vicente Coatlán,1.0,True
+20.0,20535.0,San Vicente Lachixío,Oaxaca,20535,San Vicente Lachixío,1.0,True
+20.0,20536.0,San Vicente Nuñú,Oaxaca,20536,San Vicente Nuñú,1.0,True
+20.0,20537.0,Silacayoápam,Oaxaca,20537,Silacayoápam,1.0,True
+20.0,20538.0,Sitio de Xitlapehua,Oaxaca,20538,Sitio de Xitlapehua,1.0,True
+20.0,20539.0,Soledad Etla,Oaxaca,20539,Soledad Etla,1.0,True
+20.0,20540.0,Villa de Tamazulápam del Progreso,Oaxaca,20540,Villa de Tamazulápam del Progreso,1.0,True
+20.0,20542.0,Taniche,Oaxaca,20542,Taniche,1.0,True
+20.0,20543.0,Tataltepec de Valdés,Oaxaca,20543,Tataltepec de Valdés,1.0,True
+20.0,20544.0,Teococuilco de Marcos Pérez,Oaxaca,20544,Teococuilco de Marcos Pérez,1.0,True
+20.0,20545.0,Teotitlán de Flores Magón,Oaxaca,20545,Teotitlán de Flores Magón,1.0,True
+20.0,20547.0,Teotongo,Oaxaca,20547,Teotongo,1.0,True
+20.0,20548.0,Tepelmeme Villa de Morelos,Oaxaca,20548,Tepelmeme Villa de Morelos,1.0,True
+20.0,20551.0,Tlacolula de Matamoros,Oaxaca,20551,Tlacolula de Matamoros,1.0,True
+20.0,20554.0,Totontepec Villa de Morelos,Oaxaca,20554,Totontepec Villa de Morelos,1.0,True
+20.0,20555.0,Trinidad Zaachila,Oaxaca,20555,Trinidad Zaachila,1.0,True
+20.0,20556.0,La Trinidad Vista Hermosa,Oaxaca,20556,La Trinidad Vista Hermosa,1.0,True
+20.0,20557.0,Unión Hidalgo,Oaxaca,20557,Unión Hidalgo,1.0,True
+20.0,20559.0,San Juan Bautista Valle Nacional,Oaxaca,20559,San Juan Bautista Valle Nacional,1.0,True
+20.0,20560.0,Villa Díaz Ordaz,Oaxaca,20560,Villa Díaz Ordaz,1.0,True
+20.0,20561.0,Yaxe,Oaxaca,20561,Yaxe,1.0,True
+20.0,20563.0,Yogana,Oaxaca,20563,Yogana,1.0,True
+20.0,20565.0,Villa de Zaachila,Oaxaca,20565,Villa de Zaachila,1.0,True
+20.0,20566.0,San Mateo Yucutindoo,Oaxaca,20566,San Mateo Yucutindoo,1.0,True
+20.0,20567.0,Zapotitlán Lagunas,Oaxaca,20567,Zapotitlán Lagunas,1.0,True
+20.0,20569.0,Santa Inés de Zaragoza,Oaxaca,20569,Santa Inés de Zaragoza,1.0,True
+20.0,20570.0,Zimatlán de Álvarez,Oaxaca,20570,Zimatlán de Álvarez,1.0,True
+21.0,21001.0,Acajete,Puebla,21001,Acajete,1.0,True
+21.0,21003.0,Acatlán,Puebla,21003,Acatlán,1.0,True
+21.0,21004.0,Acatzingo,Puebla,21004,Acatzingo,1.0,True
+21.0,21005.0,Acteopan,Puebla,21005,Acteopan,1.0,True
+21.0,21006.0,Ahuacatlán,Puebla,21006,Ahuacatlán,1.0,True
+21.0,21008.0,Ahuazotepec,Puebla,21008,Ahuazotepec,1.0,True
+21.0,21009.0,Ahuehuetitla,Puebla,21009,Ahuehuetitla,1.0,True
+21.0,21010.0,Ajalpan,Puebla,21010,Ajalpan,1.0,True
+21.0,21015.0,Amozoc,Puebla,21015,Amozoc,1.0,True
+21.0,21016.0,Aquixtla,Puebla,21016,Aquixtla,1.0,True
+21.0,21019.0,Atlixco,Puebla,21019,Atlixco,1.0,True
+21.0,21028.0,Camocuautla,Puebla,21028,Camocuautla,1.0,True
+21.0,21029.0,Caxhuacan,Puebla,21029,Caxhuacan,1.0,True
+21.0,21030.0,Coatepec,Puebla,21030,Coatepec,1.0,True
+21.0,21032.0,Cohetzala,Puebla,21032,Cohetzala,1.0,True
+21.0,21034.0,Coronango,Puebla,21034,Coronango,1.0,True
+21.0,21036.0,Coyomeapan,Puebla,21036,Coyomeapan,1.0,True
+21.0,21038.0,Cuapiaxtla de Madero,Puebla,21038,Cuapiaxtla de Madero,1.0,True
+21.0,21039.0,Cuautempan,Puebla,21039,Cuautempan,1.0,True
+21.0,21041.0,Cuautlancingo,Puebla,21041,Cuautlancingo,1.0,True
+21.0,21043.0,Cuetzalan del Progreso,Puebla,21043,Cuetzalan del Progreso,1.0,True
+21.0,21045.0,Chalchicomula de Sesma,Puebla,21045,Chalchicomula de Sesma,1.0,True
+21.0,21046.0,Chapulco,Puebla,21046,Chapulco,1.0,True
+21.0,21047.0,Chiautla,Puebla,21047,Chiautla,1.0,True
+21.0,21048.0,Chiautzingo,Puebla,21048,Chiautzingo,1.0,True
+21.0,21050.0,Chichiquila,Puebla,21050,Chichiquila,1.0,True
+21.0,21051.0,Chietla,Puebla,21051,Chietla,1.0,True
+21.0,21052.0,Chigmecatitlán,Puebla,21052,Chigmecatitlán,1.0,True
+21.0,21053.0,Chignahuapan,Puebla,21053,Chignahuapan,1.0,True
+21.0,21055.0,Chila,Puebla,21055,Chila,1.0,True
+21.0,21056.0,Chila de la Sal,Puebla,21056,Chila de la Sal,1.0,True
+21.0,21058.0,Chilchotla,Puebla,21058,Chilchotla,1.0,True
+21.0,21061.0,Eloxochitlán,Puebla,21061,Eloxochitlán,1.0,True
+21.0,21063.0,Esperanza,Puebla,21063,Esperanza,1.0,True
+21.0,21068.0,Hermenegildo Galeana,Puebla,21068,Hermenegildo Galeana,1.0,True
+21.0,21069.0,Huaquechula,Puebla,21069,Huaquechula,1.0,True
+21.0,21070.0,Huatlatlauca,Puebla,21070,Huatlatlauca,1.0,True
+21.0,21071.0,Huauchinango,Puebla,21071,Huauchinango,1.0,True
+21.0,21072.0,Huehuetla,Puebla,21072,Huehuetla,1.0,True
+21.0,21073.0,Huehuetlán el Chico,Puebla,21073,Huehuetlán el Chico,1.0,True
+21.0,21074.0,Huejotzingo,Puebla,21074,Huejotzingo,1.0,True
+21.0,21075.0,Hueyapan,Puebla,21075,Hueyapan,1.0,True
+21.0,21081.0,Ixcamilpa de Guerrero,Puebla,21081,Ixcamilpa de Guerrero,1.0,True
+21.0,21082.0,Ixcaquixtla,Puebla,21082,Ixcaquixtla,1.0,True
+21.0,21084.0,Ixtepec,Puebla,21084,Ixtepec,1.0,True
+21.0,21085.0,Izúcar de Matamoros,Puebla,21085,Izúcar de Matamoros,1.0,True
+21.0,21087.0,Jolalpan,Puebla,21087,Jolalpan,1.0,True
+21.0,21090.0,Juan C. Bonilla,Puebla,21090,Juan C. Bonilla,1.0,True
+21.0,21093.0,Lafragua,Puebla,21093,Lafragua,1.0,True
+21.0,21096.0,Mazapiltepec de Juárez,Puebla,21096,Mazapiltepec de Juárez,1.0,True
+21.0,21097.0,Mixtla,Puebla,21097,Mixtla,1.0,True
+21.0,21098.0,Molcaxac,Puebla,21098,Molcaxac,1.0,True
+21.0,21100.0,Naupan,Puebla,21100,Naupan,1.0,True
+21.0,21105.0,Ocotepec,Puebla,21105,Ocotepec,1.0,True
+21.0,21107.0,Olintla,Puebla,21107,Olintla,1.0,True
+21.0,21108.0,Oriental,Puebla,21108,Oriental,1.0,True
+21.0,21109.0,Pahuatlán,Puebla,21109,Pahuatlán,1.0,True
+21.0,21110.0,Palmar de Bravo,Puebla,21110,Palmar de Bravo,1.0,True
+21.0,21112.0,Petlalcingo,Puebla,21112,Petlalcingo,1.0,True
+21.0,21113.0,Piaxtla,Puebla,21113,Piaxtla,1.0,True
+21.0,21114.0,Puebla,Puebla,21114,Puebla,1.0,True
+21.0,21115.0,Quecholac,Puebla,21115,Quecholac,1.0,True
+21.0,21116.0,Quimixtlán,Puebla,21116,Quimixtlán,1.0,True
+21.0,21117.0,Rafael Lara Grajales,Puebla,21117,Rafael Lara Grajales,1.0,True
+21.0,21118.0,Los Reyes de Juárez,Puebla,21118,Los Reyes de Juárez,1.0,True
+21.0,21119.0,San Andrés Cholula,Puebla,21119,San Andrés Cholula,1.0,True
+21.0,21127.0,San Jerónimo Xayacatlán,Puebla,21127,San Jerónimo Xayacatlán,1.0,True
+21.0,21129.0,San José Miahuatlán,Puebla,21129,San José Miahuatlán,1.0,True
+21.0,21130.0,San Juan Atenco,Puebla,21130,San Juan Atenco,1.0,True
+21.0,21132.0,San Martín Texmelucan,Puebla,21132,San Martín Texmelucan,1.0,True
+21.0,21134.0,San Matías Tlalancaleca,Puebla,21134,San Matías Tlalancaleca,1.0,True
+21.0,21135.0,San Miguel Ixitlán,Puebla,21135,San Miguel Ixitlán,1.0,True
+21.0,21137.0,San Nicolás Buenos Aires,Puebla,21137,San Nicolás Buenos Aires,1.0,True
+21.0,21142.0,San Salvador el Seco,Puebla,21142,San Salvador el Seco,1.0,True
+21.0,21144.0,San Salvador Huixcolotla,Puebla,21144,San Salvador Huixcolotla,1.0,True
+21.0,21154.0,Tecamachalco,Puebla,21154,Tecamachalco,1.0,True
+21.0,21156.0,Tehuacán,Puebla,21156,Tehuacán,1.0,True
+21.0,21157.0,Tehuitzingo,Puebla,21157,Tehuitzingo,1.0,True
+21.0,21163.0,Tepatlaxco de Hidalgo,Puebla,21163,Tepatlaxco de Hidalgo,1.0,True
+21.0,21164.0,Tepeaca,Puebla,21164,Tepeaca,1.0,True
+21.0,21170.0,Tepeyahualco,Puebla,21170,Tepeyahualco,1.0,True
+21.0,21172.0,Tetela de Ocampo,Puebla,21172,Tetela de Ocampo,1.0,True
+21.0,21174.0,Teziutlán,Puebla,21174,Teziutlán,1.0,True
+21.0,21175.0,Tianguismanalco,Puebla,21175,Tianguismanalco,1.0,True
+21.0,21176.0,Tilapa,Puebla,21176,Tilapa,1.0,True
+21.0,21178.0,Tlacuilotepec,Puebla,21178,Tlacuilotepec,1.0,True
+21.0,21180.0,Tlahuapan,Puebla,21180,Tlahuapan,1.0,True
+21.0,21182.0,Tlanepantla,Puebla,21182,Tlanepantla,1.0,True
+21.0,21187.0,Tlaxco,Puebla,21187,Tlaxco,1.0,True
+21.0,21188.0,Tochimilco,Puebla,21188,Tochimilco,1.0,True
+21.0,21191.0,Tulcingo,Puebla,21191,Tulcingo,1.0,True
+21.0,21193.0,Tzicatlacoyan,Puebla,21193,Tzicatlacoyan,1.0,True
+21.0,21195.0,Vicente Guerrero,Puebla,21195,Vicente Guerrero,1.0,True
+21.0,21197.0,Xicotepec,Puebla,21197,Xicotepec,1.0,True
+21.0,21203.0,Xochitlán Todos Santos,Puebla,21203,Xochitlán Todos Santos,1.0,True
+21.0,21205.0,Yehualtepec,Puebla,21205,Yehualtepec,1.0,True
+21.0,21207.0,Zacapoaxtla,Puebla,21207,Zacapoaxtla,1.0,True
+21.0,21208.0,Zacatlán,Puebla,21208,Zacatlán,1.0,True
+21.0,21209.0,Zapotitlán,Puebla,21209,Zapotitlán,1.0,True
+21.0,21211.0,Zaragoza,Puebla,21211,Zaragoza,1.0,True
+21.0,21213.0,Zihuateutla,Puebla,21213,Zihuateutla,1.0,True
+21.0,21216.0,Zoquiapan,Puebla,21216,Zoquiapan,1.0,True
+21.0,21217.0,Zoquitlán,Puebla,21217,Zoquitlán,1.0,True
+22.0,22002.0,Pinal de Amoles,Querétaro,22002,Pinal de Amoles,1.0,True
+22.0,22003.0,Arroyo Seco,Querétaro,22003,Arroyo Seco,1.0,True
+22.0,22004.0,Cadereyta de Montes,Querétaro,22004,Cadereyta de Montes,1.0,True
+22.0,22005.0,Colón,Querétaro,22005,Colón,1.0,True
+22.0,22006.0,Corregidora,Querétaro,22006,Corregidora,1.0,True
+22.0,22007.0,Ezequiel Montes,Querétaro,22007,Ezequiel Montes,1.0,True
+22.0,22009.0,Jalpan de Serra,Querétaro,22009,Jalpan de Serra,1.0,True
+22.0,22010.0,Landa de Matamoros,Querétaro,22010,Landa de Matamoros,1.0,True
+22.0,22011.0,El Marqués,Querétaro,22011,El Marqués,1.0,True
+22.0,22013.0,Peñamiller,Querétaro,22013,Peñamiller,1.0,True
+22.0,22014.0,Querétaro,Querétaro,22014,Querétaro,1.0,True
+22.0,22015.0,San Joaquín,Querétaro,22015,San Joaquín,1.0,True
+22.0,22016.0,San Juan del Río,Querétaro,22016,San Juan del Río,1.0,True
+22.0,22017.0,Tequisquiapan,Querétaro,22017,Tequisquiapan,1.0,True
+22.0,22018.0,Tolimán,Querétaro,22018,Tolimán,1.0,True
+23.0,23001.0,Cozumel,Quintana Roo,23001,Cozumel,1.0,True
+23.0,23002.0,Felipe Carrillo Puerto,Quintana Roo,23002,Felipe Carrillo Puerto,1.0,True
+23.0,23003.0,Isla Mujeres,Quintana Roo,23003,Isla Mujeres,1.0,True
+23.0,23004.0,Othón P. Blanco,Quintana Roo,23004,Othón P. Blanco,1.0,True
+23.0,23005.0,Benito Juárez,Quintana Roo,23005,Benito Juárez,1.0,True
+23.0,23006.0,José María Morelos,Quintana Roo,23006,José María Morelos,1.0,True
+23.0,23007.0,Lázaro Cárdenas,Quintana Roo,23007,Lázaro Cárdenas,1.0,True
+23.0,23008.0,Solidaridad,Quintana Roo,23008,Playa del Carmen,0.32,True
+23.0,23009.0,Tulum,Quintana Roo,23009,Tulum,1.0,True
+23.0,23011.0,Puerto Morelos,Quintana Roo,23011,Puerto Morelos,1.0,True
+24.0,24001.0,Ahualulco,San Luis Potosí,24001,Ahualulco del Sonido 13,0.6206896551724138,True
+24.0,24003.0,Aquismón,San Luis Potosí,24003,Aquismón,1.0,True
+24.0,24004.0,Armadillo de los Infante,San Luis Potosí,24004,Armadillo de los Infante,1.0,True
+24.0,24005.0,Cárdenas,San Luis Potosí,24005,Cárdenas,1.0,True
+24.0,24008.0,Cerritos,San Luis Potosí,24008,Cerritos,1.0,True
+24.0,24010.0,Ciudad del Maíz,San Luis Potosí,24010,Ciudad del Maíz,1.0,True
+24.0,24011.0,Ciudad Fernández,San Luis Potosí,24011,Ciudad Fernández,1.0,True
+24.0,24013.0,Ciudad Valles,San Luis Potosí,24013,Ciudad Valles,1.0,True
+24.0,24014.0,Coxcatlán,San Luis Potosí,24014,Coxcatlán,1.0,True
+24.0,24015.0,Charcas,San Luis Potosí,24015,Charcas,1.0,True
+24.0,24017.0,Guadalcázar,San Luis Potosí,24017,Guadalcázar,1.0,True
+24.0,24018.0,Huehuetlán,San Luis Potosí,24018,Huehuetlán,1.0,True
+24.0,24020.0,Matehuala,San Luis Potosí,24020,Matehuala,1.0,True
+24.0,24021.0,Mexquitic de Carmona,San Luis Potosí,24021,Mexquitic de Carmona,1.0,True
+24.0,24023.0,Rayón,San Luis Potosí,24023,Rayón,1.0,True
+24.0,24024.0,Rioverde,San Luis Potosí,24024,Rioverde,1.0,True
+24.0,24025.0,Salinas,San Luis Potosí,24025,Salinas,1.0,True
+24.0,24026.0,San Antonio,San Luis Potosí,24026,San Antonio,1.0,True
+24.0,24027.0,San Ciro de Acosta,San Luis Potosí,24027,San Ciro de Acosta,1.0,True
+24.0,24028.0,San Luis Potosí,San Luis Potosí,24028,San Luis Potosí,1.0,True
+24.0,24030.0,San Nicolás Tolentino,San Luis Potosí,24030,San Nicolás Tolentino,1.0,True
+24.0,24031.0,Santa Catarina,San Luis Potosí,24031,Santa Catarina,1.0,True
+24.0,24032.0,Santa María del Río,San Luis Potosí,24032,Santa María del Río,1.0,True
+24.0,24033.0,Santo Domingo,San Luis Potosí,24033,Santo Domingo,1.0,True
+24.0,24034.0,San Vicente Tancuayalab,San Luis Potosí,24034,San Vicente Tancuayalab,1.0,True
+24.0,24035.0,Soledad de Graciano Sánchez,San Luis Potosí,24035,Soledad de Graciano Sánchez,1.0,True
+24.0,24036.0,Tamasopo,San Luis Potosí,24036,Tamasopo,1.0,True
+24.0,24037.0,Tamazunchale,San Luis Potosí,24037,Tamazunchale,1.0,True
+24.0,24040.0,Tamuín,San Luis Potosí,24040,Tamuín,1.0,True
+24.0,24041.0,Tanlajás,San Luis Potosí,24041,Tanlajás,1.0,True
+24.0,24042.0,Tanquián de Escobedo,San Luis Potosí,24042,Tanquián de Escobedo,1.0,True
+24.0,24043.0,Tierra Nueva,San Luis Potosí,24043,Tierra Nueva,1.0,True
+24.0,24044.0,Vanegas,San Luis Potosí,24044,Vanegas,1.0,True
+24.0,24045.0,Venado,San Luis Potosí,24045,Venado,1.0,True
+24.0,24047.0,Villa de Guadalupe,San Luis Potosí,24047,Villa de Guadalupe,1.0,True
+24.0,24049.0,Villa de Ramos,San Luis Potosí,24049,Villa de Ramos,1.0,True
+24.0,24050.0,Villa de Reyes,San Luis Potosí,24050,Villa de Reyes,1.0,True
+24.0,24051.0,Villa Hidalgo,San Luis Potosí,24051,Villa Hidalgo,1.0,True
+24.0,24053.0,Axtla de Terrazas,San Luis Potosí,24053,Axtla de Terrazas,1.0,True
+24.0,24054.0,Xilitla,San Luis Potosí,24054,Xilitla,1.0,True
+24.0,24055.0,Zaragoza,San Luis Potosí,24055,Zaragoza,1.0,True
+24.0,24056.0,Villa de Arista,San Luis Potosí,24056,Villa de Arista,1.0,True
+25.0,25001.0,Ahome,Sinaloa,25001,Ahome,1.0,True
+25.0,25002.0,Angostura,Sinaloa,25002,Angostura,1.0,True
+25.0,25003.0,Badiraguato,Sinaloa,25003,Badiraguato,1.0,True
+25.0,25004.0,Concordia,Sinaloa,25004,Concordia,1.0,True
+25.0,25005.0,Cosalá,Sinaloa,25005,Cosalá,1.0,True
+25.0,25006.0,Culiacán,Sinaloa,25006,Culiacán,1.0,True
+25.0,25007.0,Choix,Sinaloa,25007,Choix,1.0,True
+25.0,25008.0,Elota,Sinaloa,25008,Elota,1.0,True
+25.0,25009.0,Escuinapa,Sinaloa,25009,Escuinapa,1.0,True
+25.0,25010.0,El Fuerte,Sinaloa,25010,El Fuerte,1.0,True
+25.0,25011.0,Guasave,Sinaloa,25011,Guasave,1.0,True
+25.0,25012.0,Mazatlán,Sinaloa,25012,Mazatlán,1.0,True
+25.0,25013.0,Mocorito,Sinaloa,25013,Mocorito,1.0,True
+25.0,25014.0,Rosario,Sinaloa,25014,Rosario,1.0,True
+25.0,25015.0,Salvador Alvarado,Sinaloa,25015,Salvador Alvarado,1.0,True
+25.0,25016.0,San Ignacio,Sinaloa,25016,San Ignacio,1.0,True
+25.0,25017.0,Sinaloa,Sinaloa,25017,Sinaloa,1.0,True
+25.0,25018.0,Navolato,Sinaloa,25018,Navolato,1.0,True
+26.0,26001.0,Aconchi,Sonora,26001,Aconchi,1.0,True
+26.0,26002.0,Agua Prieta,Sonora,26002,Agua Prieta,1.0,True
+26.0,26003.0,Álamos,Sonora,26003,Álamos,1.0,True
+26.0,26004.0,Altar,Sonora,26004,Altar,1.0,True
+26.0,26005.0,Arivechi,Sonora,26005,Arivechi,1.0,True
+26.0,26006.0,Arizpe,Sonora,26006,Arizpe,1.0,True
+26.0,26007.0,Atil,Sonora,26007,Atil,1.0,True
+26.0,26008.0,Bacadéhuachi,Sonora,26008,Bacadéhuachi,1.0,True
+26.0,26009.0,Bacanora,Sonora,26009,Bacanora,1.0,True
+26.0,26010.0,Bacerac,Sonora,26010,Bacerac,1.0,True
+26.0,26011.0,Bacoachi,Sonora,26011,Bacoachi,1.0,True
+26.0,26012.0,Bácum,Sonora,26012,Bácum,1.0,True
+26.0,26013.0,Banámichi,Sonora,26013,Banámichi,1.0,True
+26.0,26014.0,Baviácora,Sonora,26014,Baviácora,1.0,True
+26.0,26015.0,Bavispe,Sonora,26015,Bavispe,1.0,True
+26.0,26016.0,Benjamín Hill,Sonora,26016,Benjamín Hill,1.0,True
+26.0,26017.0,Caborca,Sonora,26017,Caborca,1.0,True
+26.0,26018.0,Cajeme,Sonora,26018,Cajeme,1.0,True
+26.0,26019.0,Cananea,Sonora,26019,Cananea,1.0,True
+26.0,26020.0,Carbó,Sonora,26020,Carbó,1.0,True
+26.0,26021.0,La Colorada,Sonora,26021,La Colorada,1.0,True
+26.0,26022.0,Cucurpe,Sonora,26022,Cucurpe,1.0,True
+26.0,26023.0,Cumpas,Sonora,26023,Cumpas,1.0,True
+26.0,26024.0,Divisaderos,Sonora,26024,Divisaderos,1.0,True
+26.0,26025.0,Empalme,Sonora,26025,Empalme,1.0,True
+26.0,26026.0,Etchojoa,Sonora,26026,Etchojoa,1.0,True
+26.0,26027.0,Fronteras,Sonora,26027,Fronteras,1.0,True
+26.0,26028.0,Granados,Sonora,26028,Granados,1.0,True
+26.0,26029.0,Guaymas,Sonora,26029,Guaymas,1.0,True
+26.0,26030.0,Hermosillo,Sonora,26030,Hermosillo,1.0,True
+26.0,26031.0,Huachinera,Sonora,26031,Huachinera,1.0,True
+26.0,26032.0,Huásabas,Sonora,26032,Huásabas,1.0,True
+26.0,26033.0,Huatabampo,Sonora,26033,Huatabampo,1.0,True
+26.0,26035.0,Imuris,Sonora,26035,Imuris,1.0,True
+26.0,26036.0,Magdalena,Sonora,26036,Magdalena,1.0,True
+26.0,26037.0,Mazatán,Sonora,26037,Mazatán,1.0,True
+26.0,26038.0,Moctezuma,Sonora,26038,Moctezuma,1.0,True
+26.0,26039.0,Naco,Sonora,26039,Naco,1.0,True
+26.0,26040.0,Nácori Chico,Sonora,26040,Nácori Chico,1.0,True
+26.0,26041.0,Nacozari de García,Sonora,26041,Nacozari de García,1.0,True
+26.0,26042.0,Navojoa,Sonora,26042,Navojoa,1.0,True
+26.0,26043.0,Nogales,Sonora,26043,Nogales,1.0,True
+26.0,26044.0,Ónavas,Sonora,26044,Ónavas,1.0,True
+26.0,26045.0,Opodepe,Sonora,26045,Opodepe,1.0,True
+26.0,26046.0,Oquitoa,Sonora,26046,Oquitoa,1.0,True
+26.0,26047.0,Pitiquito,Sonora,26047,Pitiquito,1.0,True
+26.0,26048.0,Puerto Peñasco,Sonora,26048,Puerto Peñasco,1.0,True
+26.0,26049.0,Quiriego,Sonora,26049,Quiriego,1.0,True
+26.0,26050.0,Rayón,Sonora,26050,Rayón,1.0,True
+26.0,26051.0,Rosario,Sonora,26051,Rosario,1.0,True
+26.0,26052.0,Sahuaripa,Sonora,26052,Sahuaripa,1.0,True
+26.0,26053.0,San Felipe de Jesús,Sonora,26053,San Felipe de Jesús,1.0,True
+26.0,26054.0,San Javier,Sonora,26054,San Javier,1.0,True
+26.0,26055.0,San Luis Río Colorado,Sonora,26055,San Luis Río Colorado,1.0,True
+26.0,26056.0,San Miguel de Horcasitas,Sonora,26056,San Miguel de Horcasitas,1.0,True
+26.0,26057.0,San Pedro de la Cueva,Sonora,26057,San Pedro de la Cueva,1.0,True
+26.0,26058.0,Santa Ana,Sonora,26058,Santa Ana,1.0,True
+26.0,26059.0,Santa Cruz,Sonora,26059,Santa Cruz,1.0,True
+26.0,26060.0,Sáric,Sonora,26060,Sáric,1.0,True
+26.0,26061.0,Soyopa,Sonora,26061,Soyopa,1.0,True
+26.0,26062.0,Suaqui Grande,Sonora,26062,Suaqui Grande,1.0,True
+26.0,26063.0,Tepache,Sonora,26063,Tepache,1.0,True
+26.0,26064.0,Trincheras,Sonora,26064,Trincheras,1.0,True
+26.0,26065.0,Tubutama,Sonora,26065,Tubutama,1.0,True
+26.0,26066.0,Ures,Sonora,26066,Ures,1.0,True
+26.0,26067.0,Villa Hidalgo,Sonora,26067,Villa Hidalgo,1.0,True
+26.0,26068.0,Villa Pesqueira,Sonora,26068,Villa Pesqueira,1.0,True
+26.0,26069.0,Yécora,Sonora,26069,Yécora,1.0,True
+26.0,26070.0,General Plutarco Elías Calles,Sonora,26070,General Plutarco Elías Calles,1.0,True
+26.0,26072.0,San Ignacio Río Muerto,Sonora,26072,San Ignacio Río Muerto,1.0,True
+27.0,27001.0,Balancán,Tabasco,27001,Balancán,1.0,True
+27.0,27002.0,Cárdenas,Tabasco,27002,Cárdenas,1.0,True
+27.0,27003.0,Centla,Tabasco,27003,Centla,1.0,True
+27.0,27004.0,Centro,Tabasco,27004,Centro,1.0,True
+27.0,27005.0,Comalcalco,Tabasco,27005,Comalcalco,1.0,True
+27.0,27006.0,Cunduacán,Tabasco,27006,Cunduacán,1.0,True
+27.0,27007.0,Emiliano Zapata,Tabasco,27007,Emiliano Zapata,1.0,True
+27.0,27008.0,Huimanguillo,Tabasco,27008,Huimanguillo,1.0,True
+27.0,27010.0,Jalpa de Méndez,Tabasco,27010,Jalpa de Méndez,1.0,True
+27.0,27012.0,Macuspana,Tabasco,27012,Macuspana,1.0,True
+27.0,27013.0,Nacajuca,Tabasco,27013,Nacajuca,1.0,True
+27.0,27014.0,Paraíso,Tabasco,27014,Paraíso,1.0,True
+27.0,27015.0,Tacotalpa,Tabasco,27015,Tacotalpa,1.0,True
+27.0,27016.0,Teapa,Tabasco,27016,Teapa,1.0,True
+27.0,27017.0,Tenosique,Tabasco,27017,Tenosique,1.0,True
+28.0,28001.0,Abasolo,Tamaulipas,28001,Abasolo,1.0,True
+28.0,28002.0,Aldama,Tamaulipas,28002,Aldama,1.0,True
+28.0,28003.0,Altamira,Tamaulipas,28003,Altamira,1.0,True
+28.0,28004.0,Antiguo Morelos,Tamaulipas,28004,Antiguo Morelos,1.0,True
+28.0,28007.0,Camargo,Tamaulipas,28007,Camargo,1.0,True
+28.0,28008.0,Casas,Tamaulipas,28008,Casas,1.0,True
+28.0,28009.0,Ciudad Madero,Tamaulipas,28009,Ciudad Madero,1.0,True
+28.0,28010.0,Cruillas,Tamaulipas,28010,Cruillas,1.0,True
+28.0,28011.0,Gómez Farías,Tamaulipas,28011,Gómez Farías,1.0,True
+28.0,28012.0,González,Tamaulipas,28012,González,1.0,True
+28.0,28013.0,Güémez,Tamaulipas,28013,Güémez,1.0,True
+28.0,28014.0,Guerrero,Tamaulipas,28014,Guerrero,1.0,True
+28.0,28015.0,Gustavo Díaz Ordaz,Tamaulipas,28015,Gustavo Díaz Ordaz,1.0,True
+28.0,28016.0,Hidalgo,Tamaulipas,28016,Hidalgo,1.0,True
+28.0,28018.0,Jiménez,Tamaulipas,28018,Jiménez,1.0,True
+28.0,28019.0,Llera,Tamaulipas,28019,Llera,1.0,True
+28.0,28020.0,Mainero,Tamaulipas,28020,Mainero,1.0,True
+28.0,28021.0,El Mante,Tamaulipas,28021,El Mante,1.0,True
+28.0,28022.0,Matamoros,Tamaulipas,28022,Matamoros,1.0,True
+28.0,28023.0,Méndez,Tamaulipas,28023,Méndez,1.0,True
+28.0,28024.0,Mier,Tamaulipas,28024,Mier,1.0,True
+28.0,28025.0,Miguel Alemán,Tamaulipas,28025,Miguel Alemán,1.0,True
+28.0,28027.0,Nuevo Laredo,Tamaulipas,28027,Nuevo Laredo,1.0,True
+28.0,28032.0,Reynosa,Tamaulipas,28032,Reynosa,1.0,True
+28.0,28033.0,Río Bravo,Tamaulipas,28033,Río Bravo,1.0,True
+28.0,28035.0,San Fernando,Tamaulipas,28035,San Fernando,1.0,True
+28.0,28037.0,Soto la Marina,Tamaulipas,28037,Soto la Marina,1.0,True
+28.0,28038.0,Tampico,Tamaulipas,28038,Tampico,1.0,True
+28.0,28039.0,Tula,Tamaulipas,28039,Tula,1.0,True
+28.0,28040.0,Valle Hermoso,Tamaulipas,28040,Valle Hermoso,1.0,True
+28.0,28041.0,Victoria,Tamaulipas,28041,Victoria,1.0,True
+29.0,29002.0,Apetatitlán de Antonio Carvajal,Tlaxcala,29002,Apetatitlán de Antonio Carvajal,1.0,True
+29.0,29003.0,Atlangatepec,Tlaxcala,29003,Atlangatepec,1.0,True
+29.0,29005.0,Apizaco,Tlaxcala,29005,Apizaco,1.0,True
+29.0,29006.0,Calpulalpan,Tlaxcala,29006,Calpulalpan,1.0,True
+29.0,29007.0,El Carmen Tequexquitla,Tlaxcala,29007,El Carmen Tequexquitla,1.0,True
+29.0,29008.0,Cuapiaxtla,Tlaxcala,29008,Cuapiaxtla,1.0,True
+29.0,29010.0,Chiautempan,Tlaxcala,29010,Chiautempan,1.0,True
+29.0,29011.0,Muñoz de Domingo Arenas,Tlaxcala,29011,Muñoz de Domingo Arenas,1.0,True
+29.0,29012.0,Españita,Tlaxcala,29012,Españita,1.0,True
+29.0,29013.0,Huamantla,Tlaxcala,29013,Huamantla,1.0,True
+29.0,29015.0,Ixtacuixtla de Mariano Matamoros,Tlaxcala,29015,Ixtacuixtla de Mariano Matamoros,1.0,True
+29.0,29020.0,Sanctórum de Lázaro Cárdenas,Tlaxcala,29020,Sanctórum de Lázaro Cárdenas,1.0,True
+29.0,29023.0,Natívitas,Tlaxcala,29023,Natívitas,1.0,True
+29.0,29024.0,Panotla,Tlaxcala,29024,Panotla,1.0,True
+29.0,29025.0,San Pablo del Monte,Tlaxcala,29025,San Pablo del Monte,1.0,True
+29.0,29026.0,Santa Cruz Tlaxcala,Tlaxcala,29026,Santa Cruz Tlaxcala,1.0,True
+29.0,29027.0,Tenancingo,Tlaxcala,29027,Tenancingo,1.0,True
+29.0,29029.0,Tepeyanco,Tlaxcala,29029,Tepeyanco,1.0,True
+29.0,29030.0,Terrenate,Tlaxcala,29030,Terrenate,1.0,True
+29.0,29033.0,Tlaxcala,Tlaxcala,29033,Tlaxcala,1.0,True
+29.0,29034.0,Tlaxco,Tlaxcala,29034,Tlaxco,1.0,True
+29.0,29038.0,Tzompantepec,Tlaxcala,29038,Tzompantepec,1.0,True
+29.0,29039.0,Xaloztoc,Tlaxcala,29039,Xaloztoc,1.0,True
+29.0,29041.0,Papalotla de Xicohténcatl,Tlaxcala,29041,Papalotla de Xicohténcatl,1.0,True
+29.0,29042.0,Xicohtzinco,Tlaxcala,29042,Xicohtzinco,1.0,True
+29.0,29043.0,Yauhquemehcan,Tlaxcala,29043,Yauhquemehcan,1.0,True
+29.0,29048.0,La Magdalena Tlaltelulco,Tlaxcala,29048,La Magdalena Tlaltelulco,1.0,True
+30.0,30001.0,Acajete,Veracruz de Ignacio de la Llave,30001,Acajete,1.0,True
+30.0,30002.0,Acatlán,Veracruz de Ignacio de la Llave,30002,Acatlán,1.0,True
+30.0,30003.0,Acayucan,Veracruz de Ignacio de la Llave,30003,Acayucan,1.0,True
+30.0,30004.0,Actopan,Veracruz de Ignacio de la Llave,30004,Actopan,1.0,True
+30.0,30005.0,Acula,Veracruz de Ignacio de la Llave,30005,Acula,1.0,True
+30.0,30007.0,Camarón de Tejeda,Veracruz de Ignacio de la Llave,30007,Camarón de Tejeda,1.0,True
+30.0,30008.0,Alpatláhuac,Veracruz de Ignacio de la Llave,30008,Alpatláhuac,1.0,True
+30.0,30009.0,Alto Lucero de Gutiérrez Barrios,Veracruz de Ignacio de la Llave,30009,Alto Lucero de Gutiérrez Barrios,1.0,True
+30.0,30010.0,Altotonga,Veracruz de Ignacio de la Llave,30010,Altotonga,1.0,True
+30.0,30011.0,Alvarado,Veracruz de Ignacio de la Llave,30011,Alvarado,1.0,True
+30.0,30012.0,Amatitlán,Veracruz de Ignacio de la Llave,30012,Amatitlán,1.0,True
+30.0,30013.0,Naranjos Amatlán,Veracruz de Ignacio de la Llave,30013,Naranjos Amatlán,1.0,True
+30.0,30015.0,Angel R. Cabada,Veracruz de Ignacio de la Llave,30015,Angel R. Cabada,1.0,True
+30.0,30016.0,La Antigua,Veracruz de Ignacio de la Llave,30016,La Antigua,1.0,True
+30.0,30017.0,Apazapan,Veracruz de Ignacio de la Llave,30017,Apazapan,1.0,True
+30.0,30018.0,Aquila,Veracruz de Ignacio de la Llave,30018,Aquila,1.0,True
+30.0,30021.0,Atoyac,Veracruz de Ignacio de la Llave,30021,Atoyac,1.0,True
+30.0,30022.0,Atzacan,Veracruz de Ignacio de la Llave,30022,Atzacan,1.0,True
+30.0,30023.0,Atzalan,Veracruz de Ignacio de la Llave,30023,Atzalan,1.0,True
+30.0,30024.0,Tlaltetela,Veracruz de Ignacio de la Llave,30024,Tlaltetela,1.0,True
+30.0,30025.0,Ayahualulco,Veracruz de Ignacio de la Llave,30025,Ayahualulco,1.0,True
+30.0,30026.0,Banderilla,Veracruz de Ignacio de la Llave,30026,Banderilla,1.0,True
+30.0,30027.0,Benito Juárez,Veracruz de Ignacio de la Llave,30027,Benito Juárez,1.0,True
+30.0,30028.0,Boca del Río,Veracruz de Ignacio de la Llave,30028,Boca del Río,1.0,True
+30.0,30029.0,Calcahualco,Veracruz de Ignacio de la Llave,30029,Calcahualco,1.0,True
+30.0,30030.0,Camerino Z. Mendoza,Veracruz de Ignacio de la Llave,30030,Camerino Z. Mendoza,1.0,True
+30.0,30032.0,Catemaco,Veracruz de Ignacio de la Llave,30032,Catemaco,1.0,True
+30.0,30033.0,Cazones de Herrera,Veracruz de Ignacio de la Llave,30033,Cazones de Herrera,1.0,True
+30.0,30034.0,Cerro Azul,Veracruz de Ignacio de la Llave,30034,Cerro Azul,1.0,True
+30.0,30036.0,Coacoatzintla,Veracruz de Ignacio de la Llave,30036,Coacoatzintla,1.0,True
+30.0,30038.0,Coatepec,Veracruz de Ignacio de la Llave,30038,Coatepec,1.0,True
+30.0,30039.0,Coatzacoalcos,Veracruz de Ignacio de la Llave,30039,Coatzacoalcos,1.0,True
+30.0,30040.0,Coatzintla,Veracruz de Ignacio de la Llave,30040,Coatzintla,1.0,True
+30.0,30041.0,Coetzala,Veracruz de Ignacio de la Llave,30041,Coetzala,1.0,True
+30.0,30042.0,Colipa,Veracruz de Ignacio de la Llave,30042,Colipa,1.0,True
+30.0,30043.0,Comapa,Veracruz de Ignacio de la Llave,30043,Comapa,1.0,True
+30.0,30044.0,Córdoba,Veracruz de Ignacio de la Llave,30044,Córdoba,1.0,True
+30.0,30045.0,Cosamaloapan de Carpio,Veracruz de Ignacio de la Llave,30045,Cosamaloapan de Carpio,1.0,True
+30.0,30046.0,Cosautlán de Carvajal,Veracruz de Ignacio de la Llave,30046,Cosautlán de Carvajal,1.0,True
+30.0,30047.0,Coscomatepec,Veracruz de Ignacio de la Llave,30047,Coscomatepec,1.0,True
+30.0,30048.0,Cosoleacaque,Veracruz de Ignacio de la Llave,30048,Cosoleacaque,1.0,True
+30.0,30049.0,Cotaxtla,Veracruz de Ignacio de la Llave,30049,Cotaxtla,1.0,True
+30.0,30050.0,Coxquihui,Veracruz de Ignacio de la Llave,30050,Coxquihui,1.0,True
+30.0,30052.0,Cuichapa,Veracruz de Ignacio de la Llave,30052,Cuichapa,1.0,True
+30.0,30053.0,Cuitláhuac,Veracruz de Ignacio de la Llave,30053,Cuitláhuac,1.0,True
+30.0,30056.0,Chiconamel,Veracruz de Ignacio de la Llave,30056,Chiconamel,1.0,True
+30.0,30057.0,Chiconquiaco,Veracruz de Ignacio de la Llave,30057,Chiconquiaco,1.0,True
+30.0,30058.0,Chicontepec,Veracruz de Ignacio de la Llave,30058,Chicontepec,1.0,True
+30.0,30059.0,Chinameca,Veracruz de Ignacio de la Llave,30059,Chinameca,1.0,True
+30.0,30061.0,Las Choapas,Veracruz de Ignacio de la Llave,30061,Las Choapas,1.0,True
+30.0,30063.0,Chontla,Veracruz de Ignacio de la Llave,30063,Chontla,1.0,True
+30.0,30064.0,Chumatlán,Veracruz de Ignacio de la Llave,30064,Chumatlán,1.0,True
+30.0,30065.0,Emiliano Zapata,Veracruz de Ignacio de la Llave,30065,Emiliano Zapata,1.0,True
+30.0,30066.0,Espinal,Veracruz de Ignacio de la Llave,30066,Espinal,1.0,True
+30.0,30067.0,Filomeno Mata,Veracruz de Ignacio de la Llave,30067,Filomeno Mata,1.0,True
+30.0,30068.0,Fortín,Veracruz de Ignacio de la Llave,30068,Fortín,1.0,True
+30.0,30069.0,Gutiérrez Zamora,Veracruz de Ignacio de la Llave,30069,Gutiérrez Zamora,1.0,True
+30.0,30070.0,Hidalgotitlán,Veracruz de Ignacio de la Llave,30070,Hidalgotitlán,1.0,True
+30.0,30071.0,Huatusco,Veracruz de Ignacio de la Llave,30071,Huatusco,1.0,True
+30.0,30073.0,Hueyapan de Ocampo,Veracruz de Ignacio de la Llave,30073,Hueyapan de Ocampo,1.0,True
+30.0,30074.0,Huiloapan de Cuauhtémoc,Veracruz de Ignacio de la Llave,30074,Huiloapan de Cuauhtémoc,1.0,True
+30.0,30077.0,Isla,Veracruz de Ignacio de la Llave,30077,Isla,1.0,True
+30.0,30078.0,Ixcatepec,Veracruz de Ignacio de la Llave,30078,Ixcatepec,1.0,True
+30.0,30079.0,Ixhuacán de los Reyes,Veracruz de Ignacio de la Llave,30079,Ixhuacán de los Reyes,1.0,True
+30.0,30080.0,Ixhuatlán del Café,Veracruz de Ignacio de la Llave,30080,Ixhuatlán del Café,1.0,True
+30.0,30081.0,Ixhuatlancillo,Veracruz de Ignacio de la Llave,30081,Ixhuatlancillo,1.0,True
+30.0,30082.0,Ixhuatlán del Sureste,Veracruz de Ignacio de la Llave,30082,Ixhuatlán del Sureste,1.0,True
+30.0,30086.0,Jalacingo,Veracruz de Ignacio de la Llave,30086,Jalacingo,1.0,True
+30.0,30087.0,Xalapa,Veracruz de Ignacio de la Llave,30087,Xalapa,1.0,True
+30.0,30088.0,Jalcomulco,Veracruz de Ignacio de la Llave,30088,Jalcomulco,1.0,True
+30.0,30089.0,Jáltipan,Veracruz de Ignacio de la Llave,30089,Jáltipan,1.0,True
+30.0,30090.0,Jamapa,Veracruz de Ignacio de la Llave,30090,Jamapa,1.0,True
+30.0,30091.0,Jesús Carranza,Veracruz de Ignacio de la Llave,30091,Jesús Carranza,1.0,True
+30.0,30093.0,Jilotepec,Veracruz de Ignacio de la Llave,30093,Jilotepec,1.0,True
+30.0,30094.0,Juan Rodríguez Clara,Veracruz de Ignacio de la Llave,30094,Juan Rodríguez Clara,1.0,True
+30.0,30095.0,Juchique de Ferrer,Veracruz de Ignacio de la Llave,30095,Juchique de Ferrer,1.0,True
+30.0,30096.0,Landero y Coss,Veracruz de Ignacio de la Llave,30096,Landero y Coss,1.0,True
+30.0,30097.0,Lerdo de Tejada,Veracruz de Ignacio de la Llave,30097,Lerdo de Tejada,1.0,True
+30.0,30098.0,Magdalena,Veracruz de Ignacio de la Llave,30098,Magdalena,1.0,True
+30.0,30099.0,Maltrata,Veracruz de Ignacio de la Llave,30099,Maltrata,1.0,True
+30.0,30100.0,Manlio Fabio Altamirano,Veracruz de Ignacio de la Llave,30100,Manlio Fabio Altamirano,1.0,True
+30.0,30102.0,Martínez de la Torre,Veracruz de Ignacio de la Llave,30102,Martínez de la Torre,1.0,True
+30.0,30104.0,Mecayapan,Veracruz de Ignacio de la Llave,30104,Mecayapan,1.0,True
+30.0,30105.0,Medellín de Bravo,Veracruz de Ignacio de la Llave,30105,Medellín de Bravo,1.0,True
+30.0,30106.0,Miahuatlán,Veracruz de Ignacio de la Llave,30106,Miahuatlán,1.0,True
+30.0,30107.0,Las Minas,Veracruz de Ignacio de la Llave,30107,Las Minas,1.0,True
+30.0,30108.0,Minatitlán,Veracruz de Ignacio de la Llave,30108,Minatitlán,1.0,True
+30.0,30109.0,Misantla,Veracruz de Ignacio de la Llave,30109,Misantla,1.0,True
+30.0,30110.0,Mixtla de Altamirano,Veracruz de Ignacio de la Llave,30110,Mixtla de Altamirano,1.0,True
+30.0,30111.0,Moloacán,Veracruz de Ignacio de la Llave,30111,Moloacán,1.0,True
+30.0,30112.0,Naolinco,Veracruz de Ignacio de la Llave,30112,Naolinco,1.0,True
+30.0,30114.0,Nautla,Veracruz de Ignacio de la Llave,30114,Nautla,1.0,True
+30.0,30116.0,Oluta,Veracruz de Ignacio de la Llave,30116,Oluta,1.0,True
+30.0,30117.0,Omealca,Veracruz de Ignacio de la Llave,30117,Omealca,1.0,True
+30.0,30118.0,Orizaba,Veracruz de Ignacio de la Llave,30118,Orizaba,1.0,True
+30.0,30121.0,Ozuluama de Mascareñas,Veracruz de Ignacio de la Llave,30121,Ozuluama de Mascareñas,1.0,True
+30.0,30123.0,Pánuco,Veracruz de Ignacio de la Llave,30123,Pánuco,1.0,True
+30.0,30124.0,Papantla,Veracruz de Ignacio de la Llave,30124,Papantla,1.0,True
+30.0,30125.0,Paso del Macho,Veracruz de Ignacio de la Llave,30125,Paso del Macho,1.0,True
+30.0,30126.0,Paso de Ovejas,Veracruz de Ignacio de la Llave,30126,Paso de Ovejas,1.0,True
+30.0,30127.0,La Perla,Veracruz de Ignacio de la Llave,30127,La Perla,1.0,True
+30.0,30128.0,Perote,Veracruz de Ignacio de la Llave,30128,Perote,1.0,True
+30.0,30129.0,Platón Sánchez,Veracruz de Ignacio de la Llave,30129,Platón Sánchez,1.0,True
+30.0,30130.0,Playa Vicente,Veracruz de Ignacio de la Llave,30130,Playa Vicente,1.0,True
+30.0,30131.0,Poza Rica de Hidalgo,Veracruz de Ignacio de la Llave,30131,Poza Rica de Hidalgo,1.0,True
+30.0,30132.0,Las Vigas de Ramírez,Veracruz de Ignacio de la Llave,30132,Las Vigas de Ramírez,1.0,True
+30.0,30134.0,Puente Nacional,Veracruz de Ignacio de la Llave,30134,Puente Nacional,1.0,True
+30.0,30135.0,Rafael Delgado,Veracruz de Ignacio de la Llave,30135,Rafael Delgado,1.0,True
+30.0,30137.0,Los Reyes,Veracruz de Ignacio de la Llave,30137,Los Reyes,1.0,True
+30.0,30140.0,San Andrés Tenejapan,Veracruz de Ignacio de la Llave,30140,San Andrés Tenejapan,1.0,True
+30.0,30141.0,San Andrés Tuxtla,Veracruz de Ignacio de la Llave,30141,San Andrés Tuxtla,1.0,True
+30.0,30142.0,San Juan Evangelista,Veracruz de Ignacio de la Llave,30142,San Juan Evangelista,1.0,True
+30.0,30143.0,Santiago Tuxtla,Veracruz de Ignacio de la Llave,30143,Santiago Tuxtla,1.0,True
+30.0,30144.0,Sayula de Alemán,Veracruz de Ignacio de la Llave,30144,Sayula de Alemán,1.0,True
+30.0,30145.0,Soconusco,Veracruz de Ignacio de la Llave,30145,Soconusco,1.0,True
+30.0,30148.0,Soledad de Doblado,Veracruz de Ignacio de la Llave,30148,Soledad de Doblado,1.0,True
+30.0,30149.0,Soteapan,Veracruz de Ignacio de la Llave,30149,Soteapan,1.0,True
+30.0,30150.0,Tamalín,Veracruz de Ignacio de la Llave,30150,Tamalín,1.0,True
+30.0,30151.0,Tamiahua,Veracruz de Ignacio de la Llave,30151,Tamiahua,1.0,True
+30.0,30152.0,Tampico Alto,Veracruz de Ignacio de la Llave,30152,Tampico Alto,1.0,True
+30.0,30156.0,Tatatila,Veracruz de Ignacio de la Llave,30156,Tatatila,1.0,True
+30.0,30158.0,Tecolutla,Veracruz de Ignacio de la Llave,30158,Tecolutla,1.0,True
+30.0,30159.0,Tehuipango,Veracruz de Ignacio de la Llave,30159,Tehuipango,1.0,True
+30.0,30160.0,Álamo Temapache,Veracruz de Ignacio de la Llave,30160,Álamo Temapache,1.0,True
+30.0,30162.0,Tenampa,Veracruz de Ignacio de la Llave,30162,Tenampa,1.0,True
+30.0,30163.0,Tenochtitlán,Veracruz de Ignacio de la Llave,30163,Tenochtitlán,1.0,True
+30.0,30164.0,Teocelo,Veracruz de Ignacio de la Llave,30164,Teocelo,1.0,True
+30.0,30165.0,Tepatlaxco,Veracruz de Ignacio de la Llave,30165,Tepatlaxco,1.0,True
+30.0,30166.0,Tepetlán,Veracruz de Ignacio de la Llave,30166,Tepetlán,1.0,True
+30.0,30167.0,Tepetzintla,Veracruz de Ignacio de la Llave,30167,Tepetzintla,1.0,True
+30.0,30169.0,José Azueta,Veracruz de Ignacio de la Llave,30169,José Azueta,1.0,True
+30.0,30172.0,Texistepec,Veracruz de Ignacio de la Llave,30172,Texistepec,1.0,True
+30.0,30173.0,Tezonapa,Veracruz de Ignacio de la Llave,30173,Tezonapa,1.0,True
+30.0,30174.0,Tierra Blanca,Veracruz de Ignacio de la Llave,30174,Tierra Blanca,1.0,True
+30.0,30175.0,Tihuatlán,Veracruz de Ignacio de la Llave,30175,Tihuatlán,1.0,True
+30.0,30177.0,Tlacolulan,Veracruz de Ignacio de la Llave,30177,Tlacolulan,1.0,True
+30.0,30181.0,Tlalixcoyan,Veracruz de Ignacio de la Llave,30181,Tlalixcoyan,1.0,True
+30.0,30182.0,Tlalnelhuayocan,Veracruz de Ignacio de la Llave,30182,Tlalnelhuayocan,1.0,True
+30.0,30183.0,Tlapacoyan,Veracruz de Ignacio de la Llave,30183,Tlapacoyan,1.0,True
+30.0,30186.0,Tomatlán,Veracruz de Ignacio de la Llave,30186,Tomatlán,1.0,True
+30.0,30187.0,Tonayán,Veracruz de Ignacio de la Llave,30187,Tonayán,1.0,True
+30.0,30188.0,Totutla,Veracruz de Ignacio de la Llave,30188,Totutla,1.0,True
+30.0,30189.0,Tuxpan,Veracruz de Ignacio de la Llave,30189,Tuxpan,1.0,True
+30.0,30190.0,Tuxtilla,Veracruz de Ignacio de la Llave,30190,Tuxtilla,1.0,True
+30.0,30191.0,Ursulo Galván,Veracruz de Ignacio de la Llave,30191,Ursulo Galván,1.0,True
+30.0,30192.0,Vega de Alatorre,Veracruz de Ignacio de la Llave,30192,Vega de Alatorre,1.0,True
+30.0,30193.0,Veracruz,Veracruz de Ignacio de la Llave,30193,Veracruz,1.0,True
+30.0,30194.0,Villa Aldama,Veracruz de Ignacio de la Llave,30194,Villa Aldama,1.0,True
+30.0,30195.0,Xoxocotla,Veracruz de Ignacio de la Llave,30195,Xoxocotla,1.0,True
+30.0,30197.0,Yecuatla,Veracruz de Ignacio de la Llave,30197,Yecuatla,1.0,True
+30.0,30198.0,Zacualpan,Veracruz de Ignacio de la Llave,30198,Zacualpan,1.0,True
+30.0,30199.0,Zaragoza,Veracruz de Ignacio de la Llave,30199,Zaragoza,1.0,True
+30.0,30200.0,Zentla,Veracruz de Ignacio de la Llave,30200,Zentla,1.0,True
+30.0,30201.0,Zongolica,Veracruz de Ignacio de la Llave,30201,Zongolica,1.0,True
+30.0,30202.0,Zontecomatlán de López y Fuentes,Veracruz de Ignacio de la Llave,30202,Zontecomatlán de López y Fuentes,1.0,True
+30.0,30203.0,Zozocolco de Hidalgo,Veracruz de Ignacio de la Llave,30203,Zozocolco de Hidalgo,1.0,True
+30.0,30204.0,Agua Dulce,Veracruz de Ignacio de la Llave,30204,Agua Dulce,1.0,True
+30.0,30205.0,El Higo,Veracruz de Ignacio de la Llave,30205,El Higo,1.0,True
+30.0,30206.0,Nanchital de Lázaro Cárdenas del Río,Veracruz de Ignacio de la Llave,30206,Nanchital de Lázaro Cárdenas del Río,1.0,True
+30.0,30207.0,Tres Valles,Veracruz de Ignacio de la Llave,30207,Tres Valles,1.0,True
+31.0,31002.0,Acanceh,Yucatán,31002,Acanceh,1.0,True
+31.0,31003.0,Akil,Yucatán,31003,Akil,1.0,True
+31.0,31009.0,Cansahcab,Yucatán,31009,Cansahcab,1.0,True
+31.0,31010.0,Cantamayec,Yucatán,31010,Cantamayec,1.0,True
+31.0,31019.0,Chemax,Yucatán,31019,Chemax,1.0,True
+31.0,31020.0,Chicxulub Pueblo,Yucatán,31020,Chicxulub Pueblo,1.0,True
+31.0,31023.0,Chocholá,Yucatán,31023,Chocholá,1.0,True
+31.0,31031.0,Dzoncauich,Yucatán,31031,Dzoncauich,1.0,True
+31.0,31033.0,Halachó,Yucatán,31033,Halachó,1.0,True
+31.0,31038.0,Hunucmá,Yucatán,31038,Hunucmá,1.0,True
+31.0,31040.0,Izamal,Yucatán,31040,Izamal,1.0,True
+31.0,31041.0,Kanasín,Yucatán,31041,Kanasín,1.0,True
+31.0,31046.0,Mama,Yucatán,31046,Mama,1.0,True
+31.0,31048.0,Maxcanú,Yucatán,31048,Maxcanú,1.0,True
+31.0,31050.0,Mérida,Yucatán,31050,Mérida,1.0,True
+31.0,31052.0,Motul,Yucatán,31052,Motul,1.0,True
+31.0,31056.0,Oxkutzcab,Yucatán,31056,Oxkutzcab,1.0,True
+31.0,31058.0,Peto,Yucatán,31058,Peto,1.0,True
+31.0,31059.0,Progreso,Yucatán,31059,Progreso,1.0,True
+31.0,31061.0,Río Lagartos,Yucatán,31061,Río Lagartos,1.0,True
+31.0,31072.0,Suma,Yucatán,31072,Suma,1.0,True
+31.0,31079.0,Tekax,Yucatán,31079,Tekax,1.0,True
+31.0,31083.0,Telchac Puerto,Yucatán,31083,Telchac Puerto,1.0,True
+31.0,31085.0,Temozón,Yucatán,31085,Temozón,1.0,True
+31.0,31087.0,Tetiz,Yucatán,31087,Tetiz,1.0,True
+31.0,31089.0,Ticul,Yucatán,31089,Ticul,1.0,True
+31.0,31096.0,Tizimín,Yucatán,31096,Tizimín,1.0,True
+31.0,31101.0,Umán,Yucatán,31101,Umán,1.0,True
+31.0,31102.0,Valladolid,Yucatán,31102,Valladolid,1.0,True
+32.0,32001.0,Apozol,Zacatecas,32001,Apozol,1.0,True
+32.0,32002.0,Apulco,Zacatecas,32002,Apulco,1.0,True
+32.0,32003.0,Atolinga,Zacatecas,32003,Atolinga,1.0,True
+32.0,32004.0,Benito Juárez,Zacatecas,32004,Benito Juárez,1.0,True
+32.0,32005.0,Calera,Zacatecas,32005,Calera,1.0,True
+32.0,32007.0,Concepción del Oro,Zacatecas,32007,Concepción del Oro,1.0,True
+32.0,32008.0,Cuauhtémoc,Zacatecas,32008,Cuauhtémoc,1.0,True
+32.0,32009.0,Chalchihuites,Zacatecas,32009,Chalchihuites,1.0,True
+32.0,32010.0,Fresnillo,Zacatecas,32010,Fresnillo,1.0,True
+32.0,32011.0,Trinidad García de la Cadena,Zacatecas,32011,Trinidad García de la Cadena,1.0,True
+32.0,32012.0,Genaro Codina,Zacatecas,32012,Genaro Codina,1.0,True
+32.0,32013.0,General Enrique Estrada,Zacatecas,32013,General Enrique Estrada,1.0,True
+32.0,32014.0,General Francisco R. Murguía,Zacatecas,32014,General Francisco R. Murguía,1.0,True
+32.0,32015.0,El Plateado de Joaquín Amaro,Zacatecas,32015,El Plateado de Joaquín Amaro,1.0,True
+32.0,32016.0,General Pánfilo Natera,Zacatecas,32016,General Pánfilo Natera,1.0,True
+32.0,32017.0,Guadalupe,Zacatecas,32017,Guadalupe,1.0,True
+32.0,32018.0,Huanusco,Zacatecas,32018,Huanusco,1.0,True
+32.0,32019.0,Jalpa,Zacatecas,32019,Jalpa,1.0,True
+32.0,32020.0,Jerez,Zacatecas,32020,Jerez,1.0,True
+32.0,32021.0,Jiménez del Teul,Zacatecas,32021,Jiménez del Teul,1.0,True
+32.0,32022.0,Juan Aldama,Zacatecas,32022,Juan Aldama,1.0,True
+32.0,32023.0,Juchipila,Zacatecas,32023,Juchipila,1.0,True
+32.0,32024.0,Loreto,Zacatecas,32024,Loreto,1.0,True
+32.0,32025.0,Luis Moya,Zacatecas,32025,Luis Moya,1.0,True
+32.0,32026.0,Mazapil,Zacatecas,32026,Mazapil,1.0,True
+32.0,32027.0,Melchor Ocampo,Zacatecas,32027,Melchor Ocampo,1.0,True
+32.0,32028.0,Mezquital del Oro,Zacatecas,32028,Mezquital del Oro,1.0,True
+32.0,32029.0,Miguel Auza,Zacatecas,32029,Miguel Auza,1.0,True
+32.0,32030.0,Momax,Zacatecas,32030,Momax,1.0,True
+32.0,32031.0,Monte Escobedo,Zacatecas,32031,Monte Escobedo,1.0,True
+32.0,32032.0,Morelos,Zacatecas,32032,Morelos,1.0,True
+32.0,32033.0,Moyahua de Estrada,Zacatecas,32033,Moyahua de Estrada,1.0,True
+32.0,32034.0,Nochistlán de Mejía,Zacatecas,32034,Nochistlán de Mejía,1.0,True
+32.0,32036.0,Ojocaliente,Zacatecas,32036,Ojocaliente,1.0,True
+32.0,32038.0,Pinos,Zacatecas,32038,Pinos,1.0,True
+32.0,32039.0,Río Grande,Zacatecas,32039,Río Grande,1.0,True
+32.0,32040.0,Sain Alto,Zacatecas,32040,Sain Alto,1.0,True
+32.0,32041.0,El Salvador,Zacatecas,32041,El Salvador,1.0,True
+32.0,32042.0,Sombrerete,Zacatecas,32042,Sombrerete,1.0,True
+32.0,32043.0,Susticacán,Zacatecas,32043,Susticacán,1.0,True
+32.0,32044.0,Tabasco,Zacatecas,32044,Tabasco,1.0,True
+32.0,32045.0,Tepechitlán,Zacatecas,32045,Tepechitlán,1.0,True
+32.0,32046.0,Tepetongo,Zacatecas,32046,Tepetongo,1.0,True
+32.0,32047.0,Teúl de González Ortega,Zacatecas,32047,Teúl de González Ortega,1.0,True
+32.0,32048.0,Tlaltenango de Sánchez Román,Zacatecas,32048,Tlaltenango de Sánchez Román,1.0,True
+32.0,32049.0,Valparaíso,Zacatecas,32049,Valparaíso,1.0,True
+32.0,32051.0,Villa de Cos,Zacatecas,32051,Villa de Cos,1.0,True
+32.0,32052.0,Villa García,Zacatecas,32052,Villa García,1.0,True
+32.0,32053.0,Villa González Ortega,Zacatecas,32053,Villa González Ortega,1.0,True
+32.0,32054.0,Villa Hidalgo,Zacatecas,32054,Villa Hidalgo,1.0,True
+32.0,32055.0,Villanueva,Zacatecas,32055,Villanueva,1.0,True
+32.0,32056.0,Zacatecas,Zacatecas,32056,Zacatecas,1.0,True
+32.0,32057.0,Trancoso,Zacatecas,32057,Trancoso,1.0,True
+32.0,32058.0,Santa María de la Paz,Zacatecas,32058,Santa María de la Paz,1.0,True
+1.0,,No Especificado,Aguascalientes,,,0.23529411764705882,False
+2.0,,No Especificado,Baja California,,,0.23529411764705882,False
+2.0,,Sin Datos,Baja California,,,0.36363636363636365,False
+3.0,,No Especificado,Baja California Sur,,,0.23529411764705882,False
+4.0,,No Especificado,Campeche,,,0.23529411764705882,False
+5.0,,No Especificado,Coahuila de Zaragoza,,,0.23529411764705882,False
+6.0,,No Especificado,Colima,,,0.23529411764705882,False
+7.0,,Comitán de Dominguez,Chiapas,,,0.19047619047619047,False
+7.0,,No Especificado,Chiapas,,,0.23529411764705882,False
+8.0,,No Especificado,Chihuahua,,,0.23529411764705882,False
+9.0,,No Especificado,Ciudad de México,,,0.23529411764705882,False
+10.0,,No Especificado,Durango,,,0.23529411764705882,False
+11.0,,No Especificado,Guanajuato,,,0.23529411764705882,False
+12.0,,Costa Grande,Guerrero,,,0.2857142857142857,False
+12.0,,No Especificado,Guerrero,,,0.23529411764705882,False
+13.0,,No Especificado,Hidalgo,,,0.23529411764705882,False
+14.0,,No Especificado,Jalisco,,,0.23529411764705882,False
+15.0,,No Especificado,México,,,0.23529411764705882,False
+16.0,,Compostela,Michoacán de Ocampo,,,0.15384615384615385,False
+16.0,,No Especificado,Michoacán de Ocampo,,,0.23529411764705882,False
+17.0,,No Especificado,Morelos,,,0.23529411764705882,False
+18.0,,Compostela    ,Nayarit,,,0.15384615384615385,False
+18.0,,No Especificado,Nayarit,,,0.23529411764705882,False
+19.0,,Cadereyta de Jiménez,Nuevo León,,,0.19047619047619047,False
+19.0,,Ciénega de las Flores,Nuevo León,,,0.19047619047619047,False
+19.0,,No Especificado,Nuevo León,,,0.23529411764705882,False
+20.0,,No Especificado,Oaxaca,,,0.23529411764705882,False
+20.0,,San Juan Mixtepec,Oaxaca,,,0.2222222222222222,False
+20.0,,San Pedro Mixtepec,Oaxaca,,,0.21052631578947367,False
+21.0,,No Especificado,Puebla,,,0.23529411764705882,False
+22.0,,No Especificado,Querétaro,,,0.23529411764705882,False
+23.0,,Aposallen,Quintana Roo,,,0.3333333333333333,False
+23.0,,Majahual,Quintana Roo,,,0.18181818181818182,False
+23.0,,No Especificado,Quintana Roo,,,0.23529411764705882,False
+24.0,,No Especificado,San Luis Potosí,,,0.23529411764705882,False
+25.0,,Concordia ,Sinaloa,,,0.3333333333333333,False
+25.0,,Escuinapa ,Sinaloa,,,0.3333333333333333,False
+25.0,,No Especificada,Sinaloa,,,0.23529411764705882,False
+25.0,,No Especificado,Sinaloa,,,0.23529411764705882,False
+25.0,,Puerto Peñasco,Sinaloa,,,0.25,False
+26.0,,No Especificado,Sonora,,,0.23529411764705882,False
+27.0,,No Especificado,Tabasco,,,0.23529411764705882,False
+28.0,,,Tamaulipas,,,1.0,False
+28.0,,No Especificado,Tamaulipas,,,0.23529411764705882,False
+29.0,,No Especificado,Tlaxcala,,,0.23529411764705882,False
+30.0,,No Especificado,Veracruz de Ignacio de la Llave,,,0.23529411764705882,False
+30.0,,Orizab,Veracruz de Ignacio de la Llave,,,0.2222222222222222,False
+31.0,,No Especificado,Yucatán,,,0.23529411764705882,False
+32.0,,No Especificado,Zacatecas,,,0.23529411764705882,False
+,,Comundu,Baja California,,,0.2,False
+,,No Especificado,No Especificada,,,0.23529411764705882,False
+,,No Especificado,Baja California,,,0.23529411764705882,False
+,,Sin Registro,Michoacán de Ocampo,,,0.14285714285714285,False
+,,Subtotal,No Especificada,,,0.18181818181818182,False

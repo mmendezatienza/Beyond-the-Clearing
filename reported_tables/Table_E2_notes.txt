@@ -1,0 +1,3 @@
+Table E2 Estimation support and numerical convergence
+
+LP zeros are additional observations removed by linear-programming separation checks after zero-event groups. Municipal slopes remove no deaths. Maximum normalized score includes structural, municipal/state-year, and unit-trend conditions. All 32 states remain in these models. Independent dense-design GLM checks verify the estimator and the weighted absorption; source and output hashes are retained in the audit.

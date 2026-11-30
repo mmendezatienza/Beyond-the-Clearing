@@ -1,0 +1,15 @@
+﻿Specification,"Homicide
+β (SE)",Score p,"Firearm
+β (SE)",Score p
+Profiles × year,"2.672
+(0.872)",0.002,"3.875
+(1.056)",0.004
+Profiles × year + trends,"1.958
+(0.933)",0.069,"3.114
+(1.071)",0.037
+Pair–year,"0.206
+(1.118)",0.908,"0.867
+(1.489)",0.629
+Pair–year + trends,"0.669
+(1.475)",0.761,"2.211
+(2.556)",0.493

@@ -1,0 +1,3 @@
+Table G1 Prior forest change and recorded crop eradication
+
+PPML, 2011–2022; +0.1 pp prior-year forest exposure. All models include municipal and state-year effects, a land-area offset, log population and log(1+gross legal sown area) at t−2 from SIAP (2026). Hansen models control logging, remaining non-fire and fire loss; MapBiomas models control conversion to perennial crops, pasture and urban land, plus fire loss. Trends are municipal linear terms in the log mean. Intervals cluster by state; p-values use 19,999 restricted state-level sign draws. Separation determines retained samples. The MapBiomas extraction covers all 885 units with any recorded operation in either source; all-zero outcome units are absorbed/separated by municipality effects.

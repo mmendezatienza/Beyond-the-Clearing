@@ -1,0 +1,42 @@
+[
+  {
+    "scale": 1.0,
+    "beta": [
+      0.26495230497132355,
+      1.2420400188226757,
+      -6.088282142939547
+    ],
+    "diagnostics": {
+      "initial_n": 29676,
+      "separated_n": 21685,
+      "lp_separated_zeros": 961,
+      "iterations": 17,
+      "structural_score": 8.279198790968184e-15,
+      "effect_score": 9.823371227899275e-13,
+      "trend_score": 1.5705991303452485e-12,
+      "loglik_without_constant": 228473.65826763288,
+      "min_mu": 1.0884389857718535e-55,
+      "max_mu": 1465.0333837217843
+    }
+  },
+  {
+    "scale": 100.0,
+    "beta": [
+      0.26495230497132155,
+      1.2420400188226757,
+      -6.088282142939548
+    ],
+    "diagnostics": {
+      "initial_n": 29676,
+      "separated_n": 21685,
+      "lp_separated_zeros": 961,
+      "iterations": 17,
+      "structural_score": 8.280144308615918e-15,
+      "effect_score": 9.82677038956362e-13,
+      "trend_score": 1.5706721196566253e-12,
+      "loglik_without_constant": 50048219.080152825,
+      "min_mu": 1.0884389857717708e-53,
+      "max_mu": 146503.33837217954
+    }
+  }
+]

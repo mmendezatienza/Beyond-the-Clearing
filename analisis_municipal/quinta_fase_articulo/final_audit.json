@@ -1,0 +1,84 @@
+{
+  "score_contrasts": 108,
+  "state_omission_fits": 128,
+  "convergence": [
+    {
+      "file": "aligned_convergence.csv",
+      "models": 12,
+      "max_score": 8.356739196459578e-13
+    },
+    {
+      "file": "aligned_influence_convergence.csv",
+      "models": 128,
+      "max_score": 4.186159399896693e-12
+    },
+    {
+      "file": "aligned_recording_convergence.csv",
+      "models": 16,
+      "max_score": 3.0162433021193926e-12
+    },
+    {
+      "file": "aligned_spatial_convergence.csv",
+      "models": 16,
+      "max_score": 2.4332032846185792e-14
+    },
+    {
+      "file": "processing_convergence.csv",
+      "models": 8,
+      "max_score": 4.3722814137888925e-15
+    },
+    {
+      "file": "reverse_logging_convergence.csv",
+      "models": 8,
+      "max_score": 2.015825985923332e-08
+    },
+    {
+      "file": "shape_convergence.csv",
+      "models": 12,
+      "max_score": 3.75861947251262e-14
+    },
+    {
+      "file": "temporal_convergence.csv",
+      "models": 20,
+      "max_score": 9.644789667806592e-13
+    }
+  ],
+  "analysis_is_exploratory": true,
+  "counts_by_family": {
+    "historical_comparisons": 20,
+    "spatial_and_sources": 20,
+    "recording_support": 16,
+    "direct_and_intensity": 16,
+    "reverse_logging": 16,
+    "aligned_logging_history": 12,
+    "processing_context": 8
+  },
+  "role": "The complete current-stage register includes replications of previously observed baseline associations as well as new follow-ups. Family and stage adjustments are sensitivity summaries, not a correction for every adaptive decision in the research process.",
+  "sources": [
+    {
+      "file": "analisis_municipal\\quinta_fase_articulo\\fuentes\\denue_manufacturing_2016_01.zip",
+      "bytes": 39939374,
+      "sha256": "20267bfea35515332d14387866f2faada28e3b74323b057b8a04fd94d66c1173"
+    },
+    {
+      "file": "analisis_municipal\\quinta_fase_articulo\\logging_nonfire_2001_2025.csv.gz",
+      "bytes": 2148291,
+      "sha256": "2c54070699321e8cdf35e08c208f992b5ca447b0019f6ea2c05baeb552ede175"
+    },
+    {
+      "file": "analisis_municipal\\quinta_fase_articulo\\denue2016_municipal.csv",
+      "bytes": 160389,
+      "sha256": "6008e5e79708a3c51a1acbe968b938148f423289438aea971a6b7342fa98e046"
+    },
+    {
+      "file": "analisis_municipal\\quinta_fase_articulo\\aligned_panel_2011_2025.csv.gz",
+      "bytes": 9800609,
+      "sha256": "8f21aa375af820686042608e4a27efe093cde14086db874b3868aa0a84a15986"
+    },
+    {
+      "file": "analisis_municipal\\quinta_fase_articulo\\full_inference_register.csv",
+      "bytes": 44258,
+      "sha256": "4aa3e999ce1834b3a6e291eaf931ea064cf9b5140a72186e5b44a423de021aa0"
+    }
+  ]
+}

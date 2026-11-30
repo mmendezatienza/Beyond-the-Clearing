@@ -1,0 +1,7 @@
+﻿Specification and Gaussian scale,Homicide interval,Firearm interval
+Baseline 50 km,"[0.915, 4.053]","[1.720, 5.385]"
+Baseline 100 km,"[0.766, 4.207]","[1.595, 5.515]"
+Baseline 200 km,"[0.819, 4.152]","[1.762, 5.342]"
+Trends 50 km,"[0.238, 3.662]","[1.067, 5.130]"
+Trends 100 km,"[-0.003, 3.911]","[1.030, 5.169]"
+Trends 200 km,"[0.049, 3.857]","[1.299, 4.889]"

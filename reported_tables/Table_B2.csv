@@ -1,0 +1,7 @@
+﻿Contrast,Homicide Δβ,Score p,Firearm Δβ,Score p
+Recent–early aggregate,0.621,0.035,0.837,0.058
+Recent–early logging,8.112,0.036,9.542,0.040
+"Logging minus other, baseline",1.963,0.004,2.935,0.019
+"Logging minus other, trends",1.872,0.061,3.094,0.030
+Neighbor minus local logging,2.091,0.014,2.887,0.037
+"Neighbor minus local, trends",1.835,0.105,2.767,0.052

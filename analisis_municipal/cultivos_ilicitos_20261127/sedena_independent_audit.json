@@ -1,0 +1,10 @@
+{
+  "document": "ANEXO FOLIO 330026423000179.xlsx",
+  "matching": "Unique exact municipality/state names; unique documented source aliases; General abbreviation; exact state-municipality swaps. No fuzzy geography.",
+  "parsed_source_aliases": 772,
+  "records": 71751,
+  "located_records": 69386,
+  "unresolved_ha": 121882.38300000002,
+  "amounts": "All original fumigation+manual hectares summed; no scaling to the curated CSV.",
+  "reason": "Original national totals differ from curated CSV. This measurement followup was initiated from source reconciliation, before viewing its model estimates."
+}
