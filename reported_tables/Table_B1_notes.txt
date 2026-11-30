@@ -1,3 +1,0 @@
-Table B1 Historical neighboring associations
-
-Entries are percent associations with score p-values. All are conditional spatial PPML models. Trend models add municipal linear terms in the log mean. The logging-setting family contains 12 contrasts, including the recent trend and period-difference tests; corresponding q-values are in the full register.

@@ -1,5 +1,0 @@
-record_id,year,month,state,municipio,exact_recovered,poppy_manual_ha,poppy_fumigation_ha,poppy_ha,poppy_plots,poppy_navy_ha,poppy_agency_sum_ha,cannabis_manual_ha,cannabis_fumigation_ha,cannabis_ha,cannabis_plots,cannabis_navy_ha,cannabis_agency_sum_ha,cocaine_kg,meth_kg,meth_labs,cannabis_seized_kg,opium_seized_kg
-58789,2012,5.0,7.0,Comitán de Dominguez,07019,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
-59819,2013,2.0,18.0,Compostela    ,18004,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
-60265,2013,3.0,25.0,Concordia ,25004,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,0.8875,0.8875,0.0,0.0,0,0.0,0.0
-60266,2013,3.0,25.0,Escuinapa ,25009,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0,1.51,1.51,0.0,0.0,0,0.0,0.0

@@ -1,3 +1,0 @@
-Table 1 Municipal panel descriptive statistics
-
-Unweighted municipality–year statistics for the common 2,456-municipality spatial sample, 2018–2025; N=19,648. Forest exposures are lagged one year and measured in percentage points of fixed land area. Logging-setting loss excludes the same annual fire footprint as the aggregate measure. Neighboring exposures use combined neighboring land area.

@@ -1,3 +1,0 @@
-Table F1 Neighboring logging-setting coefficients under additional controls
-
-Raw PPML coefficients per 1 pp; multiply by 0.01 before exponentiating for the reported increment. State-cluster SEs are in parentheses. With unit slopes, profile-year interactions omit an additional reference date to remove the exactly redundant linear component. The eight profile models include both aggregate and logging-setting specifications; full outputs retain all local, complementary and fire coefficients.

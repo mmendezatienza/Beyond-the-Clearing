@@ -1,50 +1,36 @@
-# Beyond the Clearing: replication data and code
+# Beyond the Clearing
 
-Replication materials for *Beyond the Clearing: Regional Associations between Forest Loss and Lethal Violence in Mexico*.
+Replication materials for **Beyond the Clearing: Regional Associations between Forest Loss and Lethal Violence in Mexico**.
 
-**Marco Méndez-Atienza** — Tecnologico de Monterrey, School of Social Sciences and Government, Mexico City, Mexico.  
-**Job Garcia-Vara** — Universidad Panamericana, Facultad de Ingeniería, Mexico City, Mexico.
+Marco Méndez-Atienza — Tecnologico de Monterrey, School of Social Sciences and Government.  
+Job Garcia-Vara — Universidad Panamericana, Facultad de Ingeniería.  
+Correspondence: marco.mendez@tec.mx.
 
-Replication package **1.0.0**, prepared 30 November 2026. Correspondence: marco.mendez@tec.mx.
+## Contents
 
-## Download and verify
+- `analisis_municipal/`: prepared municipal data and estimation code for the reported models and robustness checks. Original folder names are retained because the programs resolve their inputs relative to these folders.
+- `tables/`: the four main tables and fifteen appendix tables, in CSV format.
+- `figures/`: the four article figures, in PDF format.
+- `working_paper/`: programs that draw the figures from saved estimates.
 
-Clone this repository or select **Code → Download ZIP** on GitHub and extract it. All replication inputs and programs are included directly in the repository; no separate release download is required. Preserve the directory structure.
+## Run
 
-From the repository's root directory:
+Use Python 3.12. From the repository root:
 
 ```sh
-python tools/verify_release.py
-python tools/export_reported_tables.py
+python -m pip install -r requirements.txt
+python replicate.py main
+python replicate.py spatial
+python replicate.py cultivation
+python replicate.py figures
 ```
 
-These commands use the Python standard library. The first checks every file against SHA-256 checksums; the second exports the four main tables and fifteen appendix tables from the saved article assets. Neither command re-estimates models.
+Each command can be run separately. `main` estimates the historical, logging-setting, processing, geographic, recording and reverse-direction models; `spatial` estimates the adjacent-pair and historical-profile comparisons; `cultivation` estimates the eradication checks. These programs write unrounded estimates beside the corresponding scripts. `tables/` contains the formatted tables reported in the article. Figure generation uses saved coefficient outputs and does not require refitting all models first. State-level score inference uses 19,999 draws, so full estimation can take substantial time.
 
-For estimation and figure generation, use Python 3.12 and the environment listed in `requirements.txt`. See [REPLICATION.md](REPLICATION.md) for commands and their inputs.
+The prepared panels preserve five-digit municipality identifiers (`cvegeo`), which should be read as strings. The balanced spatial panel covers 2,456 municipalities in 2011–2025; the wider temporal universe contains 2,473. Estimation samples vary with the specification and separation checks. Cultivation comparisons cover 2011–2022. Loss measures are percentage points of fixed land area; `n_` denotes neighboring exposure and `_lag` the previous year. The compressed municipal geometry is unpacked automatically when needed.
 
-## What is included
+## Sources
 
-- Derived municipal panels with forest loss, fire attribution, loss settings, homicide outcomes, population and spatial exposures.
-- PPML estimation programs, state-level score inference, spatial and measurement diagnostics, saved estimates and convergence checks.
-- Historical-profile and adjacent-pair comparisons, including alternative specifications and retained exploratory results.
-- Cultivation diagnostics using integrated and independently reconstructed eradication records and annual land transitions.
-- The reported table assets, current figures, figure-generation programs and municipal geometry used in the maps, stored as a lossless gzip file and reconstructed automatically by the figure wrapper.
-- Source references, variable inventories and checksums.
+The panels combine [Hansen Global Forest Change](https://glad.earthengine.app/view/global-forest-change), [GLAD fire attribution](https://glad.umd.edu/dataset/landsat-based-forest-loss-due-fire), [WRI forest-loss drivers](https://datasets.wri.org/datasets/dominant-drivers-of-tree-cover-loss-at-1km), [INEGI mortality records](https://www.inegi.org.mx/programas/mortalidad/), [SESNSP](https://www.gob.mx/sesnsp/acciones-y-programas/datos-abiertos-de-incidencia-delictiva), [CONAPO](https://www.gob.mx/conapo), the [January 2016 DENUE directory](https://www.inegi.org.mx/rnm/index.php/catalog/335), [SEDENA records distributed by MUCD](https://datosabiertosdrogas.mucd.org.mx/descarga), [MapBiomas México](https://mexico.mapbiomas.org/descargas/mapas-de-la-coleccion/) and [SIAP](https://nube.agricultura.gob.mx/datosAbiertos/Agricola.php). Product versions and harmonization are described in the article and appendices.
 
-The principal balanced panel covers 2,473 municipalities in 2011–2025; complete neighboring exposures leave 2,456. Estimation samples vary with the specification and separation checks. The cultivation diagnostic covers 2011–2022. Read municipal identifiers as strings to preserve leading zeros.
-
-## Scope of replication
-
-This release supports re-estimation from the derived municipal inputs. It does not rebuild every raw satellite extraction or original agency release from the internet. Large source rasters, third-party full texts and individual mortality records are not redistributed. Source-acquisition programs retained in the archive may require additional original inputs. The included geometry supports regeneration of the maps.
-
-The study reports observational associations. The archive preserves null and sensitivity results alongside the reported estimates. Saved outputs allow inspection without rerunning the computationally intensive inference procedures. No models were refitted merely to package this release.
-
-## Files and provenance
-
-See [DATA_SOURCES.md](DATA_SOURCES.md), [DATA_DICTIONARY.md](DATA_DICTIONARY.md), [FILE_INVENTORY.csv](FILE_INVENTORY.csv) and `docs/panel_columns.csv`. The inventory distinguishes new release documentation from the previously frozen scientific files. `SHA256_MANIFEST.json` verifies the complete extracted release; `SOURCE_SNAPSHOT_MANIFEST.json` records the earlier anonymous estimation package. Historical analysis audits concern their original computation dates.
-
-Source data retain their providers' terms and attribution requirements. This repository does not grant rights over third-party inputs. Cite the source products as well as this replication package when using the derived data.
-
-## Citation
-
-Méndez-Atienza, Marco, and Job Garcia-Vara (2026). *Beyond the Clearing: Replication Data and Code*. Version 1.0.0. GitHub. https://github.com/mmendezatienza/Beyond-the-Clearing. See `CITATION.cff`.
+Replication starts from the prepared municipal panels. Large source rasters, individual mortality records, internal audits and the broader exploratory work are not included. Original inputs retain their providers' terms. The estimates describe observational associations; mapped logging settings do not identify illegal harvesting or criminal actors.

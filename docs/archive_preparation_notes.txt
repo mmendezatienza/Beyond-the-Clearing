@@ -1,7 +1,0 @@
-ANONYMOUS SUPPLEMENTARY ESTIMATION MATERIALS
-
-Derived municipal panels, estimation programs, numerical outputs and exploration registers supporting the main article and Appendices A–G. No individual-level mortality records are included. Public raw satellite archives, original agency workbooks and third-party full texts are not redistributed here; see source metadata and article references. This is an estimation-stage archive, not a complete raw-data rebuild.
-
-Preserve the directory hierarchy after extraction. Programs resolve their inputs relative to their own locations. Main extension: analisis_municipal/quinta_fase_articulo; measurement checks: cuarta_fase_diagnosticos; spatial and historical diagnostics: curiosity_causal_20261127; cultivation diagnostic: cultivos_ilicitos_20261127. Saved outputs retain exploratory and null results as well as reported estimates. The article and appendices identify the principal specifications. Some source-extraction programs require the separately downloaded raw sources; analysis programs use the enclosed derived panels.
-
-Analysis environment at preparation: Python 3.12, numpy 2.5.4, pandas 3.1.1, scipy 1.18.1, statsmodels 0.15.0. Computationally intensive refits and source extraction were not rerun for submission formatting. Historical audit records refer to earlier computation dates. SHA256_MANIFEST.json verifies this archive, not older path-bearing audit reports.

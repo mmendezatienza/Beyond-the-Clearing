@@ -1,3 +1,0 @@
-Table 3 Does pre-period processing presence distinguish the association
-
-Δβ is the difference in the neighboring logging-setting coefficient between municipalities with at least one listed January 2016 sawmilling or wood-preservation establishment and other municipalities. All six exposures are interacted with processing presence. Adjusted models also interact neighboring logging loss with standardized baseline forest cover, log 2015 population, and log(1+other manufacturing establishments). Differences are raw coefficient contrasts, not percentage-point changes in homicides. Group estimates are evaluated at centered adjustment covariates. Directory coverage does not establish the absence of rural or informal processing.

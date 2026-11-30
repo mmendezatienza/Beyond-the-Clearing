@@ -1,9 +1,0 @@
-cultivo,medida_forestal,tendencias_municipales,diferencia_porcentual_por_01pp,ic95_estado_inferior,ic95_estado_superior,p_puntuacion_estatal,q_familia_BH,municipios,observaciones,fuente,modelo
-Amapola,Pérdida sin fuego en entornos agrícolas,False,4.0898490849578195,-3.686194011411316,12.493702967287943,0.5402,0.8350588235294119,563,6367,Excel original SEDENA; geocodificación independiente,original_settings
-Amapola,Pérdida sin fuego en entornos agrícolas,True,-2.172612562158435,-10.51813477071158,6.951254406587047,0.57985,0.8350588235294119,563,5899,Excel original SEDENA; geocodificación independiente,original_settings_trends
-Amapola,Transición bosque a cultivos anuales,False,1.5571917498448626,-1.2559137915485585,4.450439435349199,0.28525,0.7645333333333333,564,6385,Excel original SEDENA; geocodificación independiente,mapped_conversion_lag
-Amapola,Transición bosque a cultivos anuales,True,2.402334938190013,-0.49779177550140236,5.386989775483369,0.16455,0.62048,564,5916,Excel original SEDENA; geocodificación independiente,mapped_conversion_lag_trends
-Marihuana,Pérdida sin fuego en entornos agrícolas,False,5.097324096364635,-9.39774626226996,21.911399292450323,0.5915,0.8350588235294119,786,8940,Excel original SEDENA; geocodificación independiente,original_settings
-Marihuana,Pérdida sin fuego en entornos agrícolas,True,5.477558836562866,-6.439318020199937,18.912295022845196,0.5282,0.8350588235294119,786,7979,Excel original SEDENA; geocodificación independiente,original_settings_trends
-Marihuana,Transición bosque a cultivos anuales,False,-0.4466269522657637,-1.7715740241758802,0.896191573105241,0.6447,0.8838,788,8963,Excel original SEDENA; geocodificación independiente,mapped_conversion_lag
-Marihuana,Transición bosque a cultivos anuales,True,-0.4794501142594381,-2.822694555901985,1.9202971753288902,0.69935,0.8838,788,8001,Excel original SEDENA; geocodificación independiente,mapped_conversion_lag_trends

@@ -1,3 +1,0 @@
-Table D1 Composition of injury-location pairability
-
-Occurrence years 2020–2024; registration lag zero or one. Pairable means both municipalities link to analytical geography. Of 158,182 analytical deaths, 99,498 are pairable; 58,656 have unknown/unmatched injury codes and 28 valid injury codes outside the analytical geography. The same located count is 59.0% of the 168,613 nationally eligible deaths. Groups overlap.

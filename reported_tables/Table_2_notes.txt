@@ -1,3 +1,0 @@
-Table 2 Fire-aligned forest-loss settings and lethal violence
-
-PPML coefficients per full percentage point, with state-clustered standard errors in parentheses. All models include municipal and state-year effects and population exposure; trends are municipality-specific linear terms in the log mean. Score p-values use 19,999 restricted sign draws. For logging-setting loss the text applies 100[exp(0.01β)−1]. Local and neighboring components sum exactly to non-fire loss plus fire; no aggregate non-fire regressor is included alongside its components.

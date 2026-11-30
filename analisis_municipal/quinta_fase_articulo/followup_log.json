@@ -1,9 +1,0 @@
-{
-  "date": "2026-11-27",
-  "status": "Adaptive follow-ups after observing the aligned forward models; not preregistered",
-  "direct_comparisons": "Test logging versus other non-fire coefficients, and neighboring versus local logging coefficients, directly rather than comparing significance labels.",
-  "intensity": "Add an indicator of any annual neighboring logging-setting loss to distinguish the continuous slope from the extensive margin.",
-  "reverse_direction": "Apply the user's original bidirectional question to the new fire-aligned logging outcome; recent and full windows, with and without municipal trajectories, both local and neighboring violence predictors.",
-  "numerical_change": "Sparse reverse area-outcome fits exposed premature log-likelihood convergence at the previous absorption tolerance. The engine now uses 1e-12 absorption tolerance and requires nuisance-score convergence as well as likelihood convergence. Independent GLM and separation checks were rerun, followed by all focused estimates. Inferential thresholds were not relaxed.",
-  "directory_metadata": "The national January 2016 manufacturing archive contains a generic metadata text with a stale Colima-specific record-count sentence. The source download catalogue, 524717 manufacturing records, all national coordinates, and maximum registration date January 2016 identify the edition actually used. The original metadata is preserved unedited."
-}

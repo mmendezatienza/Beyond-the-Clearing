@@ -1,6 +1,8 @@
 __pycache__/
 *.py[cod]
 .venv/
-venv/
-.DS_Store
+.Rhistory
 analisis_municipal/segunda_fase/municipios_2025.gpkg
+**/*audit*.json
+**/*convergence.csv
+**/*failures.json

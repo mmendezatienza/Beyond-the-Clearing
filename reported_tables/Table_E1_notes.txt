@@ -1,3 +1,0 @@
-Table E1 Multiplicity sensitivity of the highlighted contrasts
-
-The current-stage register retains 108 dependent score contrasts, including baseline replications and adaptive follow-ups in seven recorded families. Logging-history family=12 contrasts; processing=8; recording=16. Stage corrections cover all 108 current-stage contrasts. Earlier stages remain separately archived. These adjustments summarize sensitivity and do not correct every adaptive decision or establish independent confirmation.
